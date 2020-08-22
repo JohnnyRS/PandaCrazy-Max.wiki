@@ -3,8 +3,8 @@
 The extension places 4 buttons on every post with a hit.
 1. Panda button will add a panda job quickly.
 2. Once button will add a panda job quickly but only accepts one hit.
-3. Search button will add a gid search job quickly. This will constantly watch for a hit with this group ID on mturk search page and will try to collect it once the a hit is posted.
-4. S* button will add a rid search job quickly. This will constantly watch for any hits from this specific requester on mturk search page and will try to collect them once a hit is posted.
+3. Search button will add a gid search job quickly. This will constantly watch for a hit with this group ID on mturk search page and will try to collect it only once when a hit is posted.
+4. S* button will add a rid search job quickly. This will constantly watch for any hits from this specific requester on mturk search page and will try to collect as many as possible when a hit is posted.
 
 These buttons are added to: turkerview, mturkcrowd, ourhitstop, discord, slack and mturkforum.
 
