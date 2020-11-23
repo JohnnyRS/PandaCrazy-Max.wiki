@@ -4,7 +4,7 @@ The buttons at the top can be clicked on to do the basic function or click on th
 [Vol:](#vol---volume-button-for-alarms) [Jobs](#jobs---button-to-display-all-jobs-added) [Display] [Groupings] [Timer Numbers] [Options]
 
 ---
-### [Vol:] - ***Volume button for alarms***
+### [Vol:] - ***Volume button for alarms*** {#vol-button-pandaui}
 The volume button will show the volume slider vertically be default. You can move the slider handle to the volume setting you want for the alarms. The volume setting will be saved.
 
 ***
