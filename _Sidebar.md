@@ -1,9 +1,9 @@
 # PandaCrazy Max Overview
 * [Home](home)
-* [PandaCrazy Max][pandacrazymax]
-  * [differences][differences]
-* [PandaUI][pandaui]
-* [SearchUI][searchui]
+* [PandaCrazy Max](Panda-Crazy-Max)
+  * [differences](Differences)
+* [PandaUI](PandaUI)
+* [SearchUI](SearchUI)
 
 [home]: https://github.com/JohnnyRS/PandaCrazy-Max/wiki/Home
 [pandacrazymax]: https://github.com/JohnnyRS/PandaCrazy-Max/wiki/Panda-Crazy-Max
