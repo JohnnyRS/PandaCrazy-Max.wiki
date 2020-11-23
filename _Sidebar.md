@@ -12,11 +12,11 @@
   * [Quick Menu]
     * [Buttons]
   * [Panda Job Cards]
+    * [Adding Panda Cards]
+    * [List Added Jobs]
+    * [Deleting Panda Cards]
     * [Panda Job Tabs]
-    * [Panda Job Collect]
-    * [Panda Job GoHam]
-    * [Panda Job Details]
-    * [Panda Job Removal]
+    * [Panda Job Buttons]
     * [Panda Job Colors]
   * [Search Job Cards]
   * [Bottom Tabs]
@@ -27,6 +27,7 @@
   * [Timers]
   * [Card Display]
   * [Alarms]
+  * [Import/Export Files]
 * [SearchUI Page](SearchUI)
   * [Search Triggers](Search-Triggers)
   * [Top Menu]
