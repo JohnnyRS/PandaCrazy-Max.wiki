@@ -7,7 +7,7 @@
 # Full Documentation
 * [PandaUI Page](PandaUI)
   * [Top Menu]
-    * [Buttons]
+    * [Buttons](PandaUI-TopButtons)
     * [Stats]
   * [Quick Menu]
     * [Buttons]
@@ -17,6 +17,7 @@
     * [Panda Job GoHam]
     * [Panda Job Details]
     * [Panda Job Removal]
+    * [Panda Job Colors]
   * [Search Job Cards]
   * [Bottom Tabs]
     * [Accepted Tab]
@@ -25,6 +26,7 @@
   * [Groupings]
   * [Timers]
   * [Card Display]
+  * [Alarms]
 * [SearchUI Page](SearchUI)
   * [Search Triggers](Search-Triggers)
   * [Top Menu]
@@ -36,6 +38,8 @@
     * [Group ID Tab]
     * [Custom Search Tab]
     * [Custom Triggered Hits Tab]
+    * [Triggers Removal]
+  * [Blocked ID's]
 * [External Helpers]
   * [Forum Interactions](Forum-Interactions)
   * [Mturk Queue Helper]
