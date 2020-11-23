@@ -1,6 +1,7 @@
 ## PandaUI - Top Menu - Buttons
 
 The buttons at the top can be clicked on to do the basic function or click on the down arrow to show more menu functions.
+[Vol:](PandaUI-TopButtons#vol---volume-button-for-alarms) [Jobs] [Display] [Groupings] [Timer Numbers] [Options]
 
 ---
 ### [Vol:] - ***Volume button for alarms***
@@ -12,3 +13,4 @@ The Jobs button will open up a dialog modal where it shows all the jobs you have
 
 ***
 ### [Display] - ***Job card size display***
+
