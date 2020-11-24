@@ -12,9 +12,9 @@ Under the top menu buttons you will see the stats being displayed. Each stat can
    * <code>[***Queue Timer set at***]</code> - This will display the current QUEUE timer that the extension is using set up in the timer options. 
 
 ***
-### [<code><a name='hits-accepted' class='anchor'></a>Accepted</code>] - ***Shows the number of hits accepted***
-* This stat shows the number of hits accepted by the extension. This will not show the accepted hits you manually accepted outside of the extension. Clicking on the text will show the next similar stat in order:
-   * <code>[***Fetched***]</code> - This shows the number of fetches which is when the extension uses a panda link to try to collect a hit. This number will be larger or equal to the accepted value. 
+### [<code><a name='hits-accepted' class='anchor'></a>Accepted</code>] - ***Shows the number of HITs accepted***
+* This stat shows the number of HITs accepted by the extension. This will not show the accepted HITs you manually accepted outside of the extension. Clicking on the text will show the next similar stat in order:
+   * <code>[***Fetched***]</code> - This shows the number of fetches which is when the extension uses a panda link to try to collect a HIT. This number will be larger or equal to the accepted value. 
    * <code>[***Errors***]</code> - If the extension receives any errors from mturk it will display the number of errors it has received here. Should be zero but if mturk is running slow or your connection is slowed down there may be errors.
 
 ***
@@ -27,11 +27,11 @@ Under the top menu buttons you will see the stats being displayed. Each stat can
 ### [<code><a name='panda-jobs' class='anchor'></a>Panda Jobs</code>] - ***Shows the number of panda jobs created***
 * This stat shows the amount of panda jobs added to the extension in any of the tabs. Clicking on the text will show the next similar stat in order:
   * <code>[***Search Jobs***]</code> - This displays the search jobs added to the panda page in any of the tabs. The search triggers on the searchUI will not be counted here because it is being controlled on the searchUI page.
-  * <code>[***Submitted***]</code> - This shows the detected hits that has been submitted on the mturk page.
-  * <code>[***Returned***]</code> - This shows the detected hits that has been returned on the mturk page.
-  * <code>[***Abandoned***]</code> - This shows the detected abandoned hits that ran out of time in the queue.
+  * <code>[***Submitted***]</code> - This shows the detected HITs that has been submitted on the mturk page.
+  * <code>[***Returned***]</code> - This shows the detected HITs that has been returned on the mturk page.
+  * <code>[***Abandoned***]</code> - This shows the detected abandoned HITs that ran out of time in the queue.
 ***
 ### [<code><a name='total-earnings' class='anchor'></a>Total Earnings</code>] - ***Shows your potential earnings today***
 * When you open the pandaUI page first it will go to mturk dashboard and collect your potential earnings for the day. The number displayed here will be the potential earnings calculated plus the amount you have in your queue. If you think this number may be wrong during the day you can click on the text and hold it for a second to have the extension go out and calculate your earnings again. Clicking on the text will show the next similar stat in order:
   * <code>[***Potential***]</code> - This will display the potential earnings the extension calculated from your mturk dashboard.
-  * <code>[***Queue Earnings***]</code> - This will display the earnings you would get if you submitted all the hits in your queue.
+  * <code>[***Queue Earnings***]</code> - This will display the earnings you would get if you submitted all the HITs in your queue.

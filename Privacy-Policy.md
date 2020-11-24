@@ -5,7 +5,7 @@
 * I reserve the right to make changes to this policy if things change in the future. To make sure you are up to date on any changes you can visit this page later. If there are any changes I make I will try to post it in the extension description or on [github page](https://github.com/JohnnyRS/PandaCrazy-Max) where the source code is kept.
 
 ## Information the Extension Collects:
-1. The extension will not operate on MTURK pages that show any personal payment information. I have placed an "exclude_matches" statement in the manifest for this extension for pages dealing with your payment information.
+1. The extension will not operate on MTURK pages that show any personal payment information. I have placed an "exclude_matches" statement in the extension manifest for pages dealing with your payment information.
 2. The extension does not save or use your personal MTURK Worker ID or Real Name that is shown on MTURK pages.
 3. The extension does operate on worker.mturk.com and some specific forums. At this time the forums that it operates on are: forum.turkerview.com, mturkforum.com, ourhitstop.com, slack.com/client/TDBT14TPY, mturkcrowd.com, discord.com (Specifically for mturkcrowd.com).
 4. Any pages used in the background are specifically for panda links, search links and your dashboard pages to calculate your earnings for the day. Any earnings for the day are not saved at this time but may be saved in a database on your computer for future use.
@@ -32,3 +32,5 @@
 ## Contact Info
 1. Creator email: ***<code>johnnyrs@allbyjohn.com</code>***
 2. Forum Username: ***<code></code>JohnnyRS</code>*** on most of the MTURK related forums.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>

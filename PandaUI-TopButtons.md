@@ -19,7 +19,7 @@ The buttons at the top can be clicked on to do the basic function or click on th
 ***
 ### [<code><a name='display' class='anchor'></a>Display</code>] - ***Job Card Size Display***
 * Clicking on the button will reset the card display to normal. There are three ways for job details to be displayed in a card. Click the down arrow to show the submenu with the following actions:
-   * [<code>***Normal***</code>] - The normal way shows the Requester Name, Group ID, Price, Title and stats. The stats shown are the amount of hits accepted and the amount of tries it made to fetch those hits. Normal buttons displayed on the bottom.
+   * [<code>***Normal***</code>] - The normal way shows the Requester Name, Group ID, Price, Title and stats. The stats shown are the amount of HITs accepted and the amount of tries it made to fetch those HITs. Normal buttons displayed on the bottom.
    * [<code>***Minimal Info***</code>] - This shows the Requester Name, Group ID and the stats. Normal buttons displayed on the bottom.
    * [<code>***One Line Info***</code>] - This will only show the Requester Name and then the Normal buttons on the right with just one letter. C = Collect, H = GoHam, D = Details, X = Delete. Clicking on the card will toggle between displaying the stats and the requester name.
 
