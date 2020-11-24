@@ -1,10 +1,10 @@
 ## PandaUI - Top Menu - Buttons
 
 The buttons at the top can be clicked on to do the basic function or click on the down arrow to show more menu functions.  
-## Menu Buttons: [[Vol:](#vol---volume-for-alarms)] [[Jobs](#jobs---display-all-jobs-added)] [[Display](#display---job-card-size-display)] [[Groupings](#groupings---start-jobs-in-a-group)] [[Timer Numbers](#timer-numbers---timer-select-buttons)] [[Options](#options---change-options)]
+## Menu Buttons: [[Vol:](#the-volume)] [[Jobs](#jobs---display-all-jobs-added)] [[Display](#display---job-card-size-display)] [[Groupings](#groupings---start-jobs-in-a-group)] [[Timer Numbers](#timer-numbers---timer-select-buttons)] [[Options](#options---change-options)]
 
 ---
-### [Vol:] - ***Volume For Alarms***
+### [<a name='the-volume' class='anchor'></a>Vol:] - ***Volume For Alarms***
 * The volume button will show the volume slider vertically by default. You can move the slider handle to the volume setting you want for the alarms. The volume setting will be saved.
 
 ***
