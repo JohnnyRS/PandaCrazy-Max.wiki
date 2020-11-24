@@ -3,8 +3,8 @@
   * This is an extension written in javascript for chrome and Microsoft Edge to help people who are working on MTURK, [Amazon Mechanical Turk](https://worker.mturk.com/), collect HITs so can work on and make money. The full source code is here on Github for anyone to look at and check. You may create your own fork but I can not support or be responsible for any changes you make. It's best to request a change or new feature in the issues area so I can add it in if it's appropriate. The issues area of Github can be used to inform me of bugs also. This wiki should have the full documentation on how the extension will work for new users and advanced users.
 
   * You can use these main links to read more documentation or use the sidebar links to find exactly what you need. There is also links to areas of the wiki in the footer at the bottom of the page as well.
-    * #### [[<code>About PandaCrazy Max</code>](#welcome-to-the-pandacrazy-max-wiki)] [[<code>Differences from Original](#major-differences-between-previous-userscript)</code>] [[<code>Quick Start(#quick-start)</code>]] [[<code>Privacy Policy(privacy-policy)</code>]]
-    * #### [[<code>PandaUI Page](PandaUI)</code>] [[<code>SearchUI Page](SearchUI)</code>] [<code>External Helpers</code>] [<code>Advanced Options</code>] 
+    * ##### [[<code>About PandaCrazy Max</code>](#welcome-to-the-pandacrazy-max-wiki)] [[<code>Differences from Original</code>](#major-differences-between-previous-userscript)] [[<code>Quick Start</code>](#quick-start)] [[<code>Privacy Policy</code>](privacy-policy)]
+    * ##### [[<code>PandaUI Page</code>](PandaUI)] [[<code>SearchUI Page</code>](SearchUI)] [<code>External Helpers</code>] [<code>Advanced Options</code>] 
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
