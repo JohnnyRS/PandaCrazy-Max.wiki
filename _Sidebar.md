@@ -3,7 +3,7 @@
 * [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
 * [Differences from Original](home#differences)
 * [Quick Start](home#quick-start)
-* [Privacy Policy]
+* [Privacy Policy](privacy-policy)
 # Full Documentation
 * [PandaUI Page](PandaUI)
   * [Top Menu]
