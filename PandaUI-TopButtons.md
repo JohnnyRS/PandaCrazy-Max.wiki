@@ -40,7 +40,7 @@ The buttons at the top can be clicked on to do the basic function or click on th
   * [***Reset Timer***] - This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.
 
 ***
-### [<a name='pandaui-options' class='anchor'></a>Options] - ***Change Options***
+### [<a name='options' class='anchor'></a>Options] - ***Change Options***
 * The option button will show the general options you can change. Click the down arrow to show the submenu with the following actions:
   * [***General***] - Here you can change the general options for the pandaUI page.
   * [***Edit Timers***] - Edit your timer options. This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.

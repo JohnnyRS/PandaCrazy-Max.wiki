@@ -6,7 +6,7 @@ The extension uses 3 timers instead of just 1.
 2. The search timer handles the search jobs by searching the mturk hit page.
 3. The queue timer handles the amount of time to check your mturk queue.
 
-The reason why there are more timers is because mturk changed the way PRE's work in 2018. Collecting panda's won't interfere with the search page on mturk or the queue page. They all have different PRE rates.Because the search timer is separate the script uses it to search for all search jobs at once instead of each individually. This allows a user to have dozens of search jobs without affecting the panda jobs.
+The reason why there are more timers is because mturk changed the way PRE's worked in 2018. Collecting panda's won't interfere with the search page on mturk or the queue page. They all have different PRE rates. Because the search timer is separate the script uses it to search for all search jobs at once instead of each individually. This allows a user to have hundreds of search jobs without affecting the panda jobs.
 
 ---
 ### Hit weights removed
