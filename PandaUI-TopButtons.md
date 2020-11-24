@@ -45,3 +45,36 @@ The buttons at the top can be clicked on to do the basic function or click on th
   * [<code>***General***</code>] - Here you can change the general options for the pandaUI page.
   * [<code>***Edit Timers***</code>] - Edit your timer options. This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.
   * [<code>***Edit Alarms***</code>] - Edit your alarm options. This is where you may change the default alarm sounds to a custom sound you create. You can also mute any alarm or change the alarm to use text to speech with the TTS button.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+## PandaUI - Quick Menu - Buttons
+
+These buttons give easy and quick access to functions that users will use a lot.
+## Menu Buttons: [[Pause](#pause)] [[Start Group](#start-group)] [[Stop All](#stop-all)] [[Add Job](#add-job)] [[Reset Timer](#reset-timer)] [[Search Jobs](#search-jobs)]
+
+***
+### [<code><a name='pause' class='anchor'></a>Pause</code>] - ***Pause Extension Timer***
+  * This button will pause or unpause the timer so any panda jobs will pause collecting. This does not pause the search triggers on the SearchCrazy page. 
+
+***
+### [<code><a name='start-group' class='anchor'></a>Start Group</code>] - ***Displays the Groupings for Starting***
+* This button will list all the groupings created and allow users to start or stop HITs in a group. You can also edit Groupings also.
+
+***
+### [<code><a name='stop-all' class='anchor'></a>Stop All</code>] - ***Stops All the Jobs Collecting***
+* This button will stop any jobs that are collecting now in any of the tabs. This will not disable the search triggers on the search page.  
+
+***
+### [<code><a name='add-job' class='anchor'></a>Add Job</code>] - ***Add a Job***
+* This button allows users to add panda or search jobs to the PandaCrazy page. You may add a panda with the panda link url or just the group ID. You may also add search jobs here too but I recommend adding search triggers to the SearchCrazy page instead.
+
+***
+### [<code><a name='reset-timer' class='anchor'></a>Reset Timer</code>] - ***Resets Timer Value***
+* This button will reset the timer value to the normal timer value which is set in the timer options. This is used mostly when you have to increase or add to the timer due to a lot of PRE's being added and then have to reset it back. It's probably better to use the 3 buttons at top to change the current timer value to different settings rather than having to reset it all the time. Just set the second and third timers to a higher value from the main and use them at relevant times.
+
+***
+### [<code><a name='search-jobs' class='anchor'></a>Search Jobs</code>] - ***Display All Jobs Added***
+* This button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. This function is the same as the clicking the jobs button at the top.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
