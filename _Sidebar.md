@@ -8,7 +8,7 @@
 * [PandaUI Page](PandaUI)
   * [Top Menu]
     * [Buttons](PandaUI-TopButtons)
-    * [Stats]
+    * [Stats](PandaUI-Stats)
   * [Quick Menu]
     * [Buttons]
   * [Panda Job Cards]
