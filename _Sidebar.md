@@ -1,8 +1,8 @@
 # PandaCrazy Max Overview
 * [Home](home)
 * [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
-* [Differences from Original](Differences)
-* [Quick Explanation]
+* [Differences from Original](home#differences)
+* [Quick Start](home#quick-start)
 * [Privacy Policy]
 # Full Documentation
 * [PandaUI Page](PandaUI)

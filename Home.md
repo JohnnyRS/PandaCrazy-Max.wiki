@@ -3,10 +3,10 @@
   * This is an extension written in javascript for chrome and Microsoft Edge to help people who are working on MTURK, [Amazon Mechanical Turk](https://worker.mturk.com/), collect HITs so can work on and make money. The full source code is here on Github for anyone to look at and check. You may create your own fork but I can not support or be responsible for any changes you make. It's best to request a change or new feature in the issues area so I can add it in if it's appropriate. The issues area of Github can be used to inform me of bugs also. This wiki should have the full documentation on how the extension will work for new users and advanced users.
 
   * You can use these main links to read more documentation or use the sidebar links to find exactly what you need. There is also links to areas of the wiki in the footer at the bottom of the page as well.
-    * #### [[<code>About PandaCrazy Max</code>](#welcome-to-the-pandacrazy-max-wiki)] [[<code>Differences from Original](Differences)</code>] [<code>Quick Explanation</code>] [<code>Privacy Policy</code>]
+    * #### [[<code>About PandaCrazy Max</code>](#welcome-to-the-pandacrazy-max-wiki)] [[<code>Differences from Original](#major-differences-between-previous-userscript)</code>] [[<code>Quick Start(#quick-start)</code>]] [[<code>Privacy Policy(privacy-policy)</code>]]
     * #### [[<code>PandaUI Page](PandaUI)</code>] [[<code>SearchUI Page](SearchUI)</code>] [<code>External Helpers</code>] [<code>Advanced Options</code>] 
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 # Welcome to the PandaCrazy Max wiki!
 
@@ -17,3 +17,32 @@
   * The searchUI page which is called SearchCrazy is where all search jobs will be placed. Any search jobs on this page are called search triggers. The extension will monitor the MTURK search page for any of these triggers you have set. You can have triggers look for a requester ID, group ID or a term in the title/description of a HIT. Once the script finds a HIT it will create or start a panda job on the pandaUI page according to options set for the trigger. Any HITs found from a custom trigger with a term and price will sound an alarm and be shown on a tab where you can start collecting it. There is a way to auto collect some HITs too but with limits so your queue won't get filled up with HITs you don't have time to finish.
 
   * The extension does save stats and HITs history in a database on your computer for future use. You may also export all of your job and trigger data to a file so you can transfer it to another computer or have a backup for emergencies. The alarm sounds can all be changed to a mp3 sound you want if you don't like the default sounds.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+# Major differences between previous userscript.
+
+* The extension uses 3 timers instead of just 1.
+  1. There is a panda timer where all the jobs you have collecting will take turns trying to grab HITs.
+  2. The search timer handles the search jobs by searching the mturk HIT page.
+  3. The queue timer handles the amount of time to check your mturk queue.
+
+* The reason why there are more timers is because mturk changed the way PRE's worked in 2018. Collecting panda's won't interfere with the search page on mturk or the queue page. They all have different PRE rates. Because the search timer is separate the script uses it to search for all search jobs at once instead of each individually. This allows a user to have hundreds of search jobs without affecting the panda jobs.
+
+## Hit weights removed
+* Weights are no longer needed due to the search job changes. Weights were a way to have a rare HIT skip their turns to give other jobs more chances to grab a HIT. This can be done with a GID, Group ID Search, job and it won't affect the other panda jobs.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+# Quick Start.
+
+* This will be a quick start for any new users to get collecting HITs as soon as possible. Once you have the extension installed you should see an icon on the extension bar that have the letters 'PC MAX' on it. Click on that icon and then click on the Start PandaCrazy button. It should open up a page for you with many buttons at the top. In the middle you will see a tab area where there should be one panda job shown for an example. At the bottom shows your HITs in MTURK queue.
+
+* If you have a HIT you want to collect then you can either copy that link or get the group ID. To add it to the panda job area just click on the Add Job button at the top. When the dialog modal opens up all you have to do is paste the link or group ID to the top text input area. Then click on the Add new Panda Info button on the bottom. You should now see your new panda job in the middle area. No jobs are working until you press the collect button on the panda job card. So press that collect button and let it try to collect any HITs it finds. If it finds a HIT you will see it the queue watch on the bottom.
+
+* Now that you have a HIT in your queue you can either go to MTURK page and start working on that HIT or click on the Continue Work link to the right of the HIT info in the queue watch. This will open up a window where you can complete the HIT and submit it.
+
+* That was the quick steps to get you started to collect HITs. You may delete the HIT that was added by example by clicking on the X button on the panda job card. For more functions the extension can do please click on the documentation links on the sidebar or footer area of this page. There is a lot more this extension can do for you and you have many options that can be changed to fir your style of work.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
