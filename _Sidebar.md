@@ -1,6 +1,6 @@
 # PandaCrazy Max Overview
 * [Home](home)
-* [About PandaCrazy Max](welcome-to-the-pandacrazy-max-wiki)
+* [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
 * [Differences from Original](Differences)
 * [Quick Explanation]
 * [Privacy Policy]
