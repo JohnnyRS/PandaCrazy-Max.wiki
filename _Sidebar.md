@@ -6,11 +6,11 @@
 * [Privacy Policy](privacy-policy)
 # Full Documentation
 * [PandaUI Page](PandaUI)
-  * [Top Menu]
+  * [Top Menu](PandaUI#top-menu)
     * [Buttons](PandaUI-TopButtons)
     * [Stats](PandaUI-Stats)
-  * [Quick Menu]
-    * [Buttons]
+  * [Quick Menu](PandaUI#quick-menu)
+    * [Buttons](pandaUI-TopButtons#Quick-Menu)
   * [Panda Job Cards]
     * [Adding Panda Cards]
     * [List Added Jobs]

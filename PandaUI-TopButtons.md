@@ -48,7 +48,7 @@ The buttons at the top can be clicked on to do the basic function or click on th
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-## PandaUI - Quick Menu - Buttons
+## <a name='quick-menu' class='anchor'></a>PandaUI - Quick Menu - Buttons
 
 These buttons give easy and quick access to functions that users will use a lot.
 ## Menu Buttons: [[Pause](#pause)] [[Start Group](#start-group)] [[Stop All](#stop-all)] [[Add Job](#add-job)] [[Reset Timer](#reset-timer)] [[Search Jobs](#search-jobs)]
