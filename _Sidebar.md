@@ -7,10 +7,10 @@
 # Full Documentation
 * [PandaUI Page](PandaUI#pandacrazy-page---pandaui--)
   * [Top Menu](PandaUI#top-menu---main-buttons-and-status-displayed)
-    * [Buttons](PandaUI-TopButtons#go-to-top)
+    * [Buttons](PandaUI-TopButtons#pandaui---top-menu---buttons)
     * [Stats](PandaUI-Stats#go-to-top)
   * [Quick Menu](PandaUI#quick-menu---function-buttons-for-quick-access)
-    * [Buttons](pandaUI-TopButtons#Quick-Menu)
+    * [Buttons](PandaUI-TopButtons#pandaui---quick-menu---buttons)
   * [Panda Job Cards](PandaUI#panda-job-cards---a-tabbed-area-showing-all-jobs-added)
     * [Working with tabs](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)
     * [Adding Job Cards](Panda-Cards#adding-job-cards---how-to-add-new-job-cards)

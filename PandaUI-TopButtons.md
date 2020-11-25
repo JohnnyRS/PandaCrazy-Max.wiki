@@ -1,7 +1,7 @@
 ## PandaUI - Top Menu - Buttons
 
 The buttons at the top can be clicked on to do the basic function or click on the down arrow to show more menu functions.  
-## Menu Buttons: [[Vol:](#volume)] [[Jobs](#jobs)] [[Display](#display)] [[Groupings](#groupings)] [[Timer Numbers](#timers)] [[Options](#options)]
+## Menu Buttons: [[Vol:](#vol---volume-for-alarms)] [[Jobs](#jobs---display-all-jobs-added)] [[Display](#display---job-card-size-display)] [[Groupings](#groupings---start-jobs-in-a-group)] [[Timer Numbers](#timer-numbers---timer-select-buttons)] [[Options](#options---change-options)]
 
 ---
 ### [<code>Vol:</code>] - ***Volume For Alarms***
