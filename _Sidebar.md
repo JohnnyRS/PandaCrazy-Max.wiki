@@ -11,9 +11,9 @@
     * [Stats](PandaUI-Stats#go-to-top)
   * [Quick Menu](PandaUI#quick-menu)
     * [Buttons](pandaUI-TopButtons#Quick-Menu)
-  * [Panda Job Cards]
-    * [Adding Panda Cards]
-    * [List Added Jobs]
+  * [Panda Job Cards](Panda-Cards#pandaui---panda-job-cards)
+    * [Working with tabs](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)
+    * [Adding More Job Cards](Panda-Cards#adding-more-job-cards---how-to-add-new-job-cards)
     * [Deleting Panda Cards]
     * [Panda Job Tabs]
     * [Panda Job Buttons]
