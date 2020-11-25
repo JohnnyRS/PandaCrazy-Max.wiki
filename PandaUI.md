@@ -38,3 +38,20 @@
   * <code>[***Captcha Count***]</code> - This shows a counter to the next captcha for users who still see captcha's. This counter can be changed in the options but by default it is at 35. This only helps the user know when a captcha may appear but it can sometimes be hard to predict. You can turn off this text in the general options if you don't need it or don't see captcha's.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+***
+### [<code>Groupings</code>] - ***Groups Jobs for easy collecting.***
+* The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all hits accepted by the extension. The statu log tab shows the current status of each job collecting now.
+  * <code>[***Creating Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+  * <code>[***Start/Stop Groupings***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
+  * <code>[***Auto Start Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+***
+### [<code>Timers</code>] - ***How Timers Work***
+* The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all hits accepted by the extension. The statu log tab shows the current status of each job collecting now.
+  * <code>[***Panda Timers***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
+  * <code>[***Search Timer***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+  * <code>[***Queue Timer***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+  

@@ -1,7 +1,7 @@
 ## PandaUI - Options
 * There are 3 options in the options sub menu at the top of the page. General options deal with basic functions of the script. Timer options deal with the timer that grabs the MTURK pages looking for hits. Alarms Options deal with what alarms are being sounded and when they sound.
 
-## Page Areas: [[Top Menu](#top-menu)] [[Quick Menu](#quick-menu)] [[Panda Job Cards](#panda-cards)] [[Status Log Area](#log-tabs)]
+## Page Areas: [[General Options](#general-options--)] [[Timer Options](#timer-options--)] [[Alarms Options](#alarms-options--)]
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -48,3 +48,4 @@
    * <code>[***Captcha Alert***]</code> - 
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+

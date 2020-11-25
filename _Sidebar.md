@@ -20,11 +20,11 @@
     * [Card Color Meanings](Panda-Cards#card-color-meanings---what-do-the-colors-represent)
     * [What About Search Jobs?](Panda-Cards#what-about-search-jobs---search-jobs-are-now-search-triggers)
   * [Status Log Tabs](PandaUI#status-log-area---shows-queue-watch-accepted-hits-and-job-statuses)
-  * [Options]
+  * [Options](PandaUI-Options#pandaui---options)
   * [Groupings]
   * [Timers]
-  * [Card Display]
-  * [Alarms]
+  * [Card Display](PandaUI-TopButtons#jobs---display-all-jobs-added)
+  * [Alarms](PandaUI-Options#alarms-options--)
   * [Import/Export Files]
 * [SearchUI Page](SearchUI)
   * [Search Triggers](Search-Triggers)
