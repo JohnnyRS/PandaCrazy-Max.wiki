@@ -8,7 +8,7 @@
 * [PandaUI Page](PandaUI#pandacrazy-page---pandaui--)
   * [Top Menu](PandaUI#top-menu---main-buttons-and-status-displayed)
     * [Buttons](PandaUI-TopButtons#pandaui---top-menu---buttons)
-    * [Stats](PandaUI-Stats#go-to-top)
+    * [Stats](PandaUI-Stats#pandaui---top-menu---stats)
   * [Quick Menu](PandaUI#quick-menu---function-buttons-for-quick-access)
     * [Buttons](PandaUI-TopButtons#pandaui---quick-menu---buttons)
   * [Panda Job Cards](PandaUI#panda-job-cards---a-tabbed-area-showing-all-jobs-added)
@@ -19,10 +19,8 @@
     * [Deleting Job Cards](Panda-Cards#deleting-job-cards---how-to-delete-job-cards)
     * [Card Color Meanings](Panda-Cards#card-color-meanings---what-do-the-colors-represent)
     * [What About Search Jobs?](Panda-Cards#what-about-search-jobs---search-jobs-are-now-search-triggers)
-  * [Status Log Area](PandaUI#status-log-area---shows-queue-watch-accepted-hits-and-job-statuses)
-    * [Accepted Tab]
-    * [Status Log Tab]
-    * [Queue Watch Tab]
+  * [Status Log Tabs](PandaUI#status-log-area---shows-queue-watch-accepted-hits-and-job-statuses)
+  * [Options]
   * [Groupings]
   * [Timers]
   * [Card Display]
@@ -40,6 +38,7 @@
     * [Custom Search Tab]
     * [Custom Triggered Hits Tab]
     * [Triggers Removal]
+  * [Search Options]
   * [Blocked ID's]
 * [External Helpers]
   * [Forum Interactions](Forum-Interactions)
