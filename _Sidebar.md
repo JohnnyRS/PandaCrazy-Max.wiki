@@ -13,11 +13,12 @@
     * [Buttons](pandaUI-TopButtons#Quick-Menu)
   * [Panda Job Cards](PandaUI#panda-job-cards---a-tabbed-area-showing-all-jobs-added)
     * [Working with tabs](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)
-    * [Adding More Job Cards](Panda-Cards#adding-more-job-cards---how-to-add-new-job-cards)
+    * [Adding Job Cards](Panda-Cards#adding-job-cards---how-to-add-new-job-cards)
+    * [Card Buttons and Details](Panda-Cards#card-buttons-and-details---how-to-get-the-card-to-work)
     * [Listing All Job Cards](Panda-Cards#listing-all-job-cards---show-all-job-cards-created)
     * [Deleting Job Cards](Panda-Cards#deleting-job-cards---how-to-delete-job-cards)
-    * [Panda Job Buttons]
-    * [Panda Job Colors]
+    * [Card Color Meanings](Panda-Cards#card-color-meanings---what-do-the-colors-represent)
+    * [What About Search Jobs?](Panda-Cards#what-about-search-jobs---search-jobs-are-now-search-triggers)
   * [Status Log Area](PandaUI#status-log-area---shows-queue-watch-accepted-hits-and-job-statuses)
     * [Accepted Tab]
     * [Status Log Tab]
