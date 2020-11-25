@@ -1,7 +1,6 @@
 ## PandaUI - Panda Job Cards
-
-When you add panda jobs to the extension it will create what is called cards in the middle tabbed area of the page. Cards are just a way for the extension to know the contents inside is separate from other contents. This allows the user to move cards in different positions and drop it in other tabs. I may refer panda job cards as just panda jobs, panda cards or job cards. They all mean the same thing. Each of these cards will represent a panda job with HIT info and stats displayed. On the bottom of the card will be buttons for a user to collect, delete or make it go ham. 
-#### Panda Job Card Contents: [[Working with Tabs:](#working-with-tabs---how-tabs-work-with-cards)] [[Adding More Job Cards](#adding-more-job-cards---how-to-add-new-job-cards)] [[Deleting Job Cards](#display)] [[Listing All Job Cards](#groupings)] [[Card Color Meanings](#timers)] [[What About Search Jobs?](#options)]
+*This is the area which you will be watching a lot because all your jobs added will be stored here. Each panda job you see here is called a job card. Think of them like cards which you can move around in different positions. Cards are just a way for the extension to know the contents inside is separate from other contents. This allows the user to move cards in different positions and drop it in other tabs. By default two tabs are set up and one job card is added for example. You may add, rename or delete tabs when you want. The main tab is permanent and may not be renamed or deleted. I may refer panda job cards as just panda jobs, panda cards or job cards. They all mean the same thing. Each of these cards will represent a panda job with HIT info and stats displayed. On the bottom of the card will be buttons for a user to collect, delete or make it go ham. 
+### Panda Job Card Contents: [[Working with Tabs:](#working-with-tabs---how-tabs-work-with-cards)] [[Adding More Job Cards](#adding-more-job-cards---how-to-add-new-job-cards)] [[Card Buttons and Uses]()] [[Listing All Job Cards](#listing-all-job-cards---show-all-job-cards-created)] [[Deleting Job Cards](#deleting-job-cards---how-to-delete-job-cards)] [[Card Color Meanings](#timers)] [[What About Search Jobs?](#options)]
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -27,14 +26,42 @@ When you add panda jobs to the extension it will create what is called cards in 
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
+### [<code>Card Buttons and Uses</code>] - ***How To Get the Card to Work.***
+*  If you want to see all the jobs you have created even if they are in different tabs there is an easy way of doing this.
+   1. [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search term for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search term. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ### [<code>Listing All Job Cards</code>] - ***Show all Job Cards Created***
 *  If you want to see all the jobs you have created even if they are in different tabs there is an easy way of doing this.
    1. [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search term for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search term. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
 
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ### [<code>Deleting Job Cards</code>] - ***How to Delete Job Cards***
 *  There will be times you may need to delete a job card. This will remove all data and stats for this HIT. There are 3 ways to delete a job card. You can also delete multiple cards at once too.
-   1. [<code>***Delete 1 card***</code>] - You can easily delete any job card by clicking on the <code>***X***</code> button on the card you don't want anymore. This will open up a dialog modal asking if you are sure you want to delete this job card. Just click the <code>***Yes***</code> button and it will be removed. Any other button will cancel deleting.
-   2. [<code>***Delete From Job Listings***</code>] - One way of deleting multiple card fast and easy would be from the job listings dialog modal. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastes way of deleting in some instances.**)
-   3. [<code>***Delete Multiple Cards***</code>] - A quick way of deleting multiple cards is by pushing the [CTRL] key while clicking on a card. This will select the card by changing the delete button's background color to red. Do this with every card you want deleted. Click on any of the delete boxes in red to delete all the selected cards. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. If you want to unselect a card then just push the [CTRL] key while clicking on the card again. You can also unselect all jobs by pushing the [ALT] key while clicking on any card. There is also an <code>***Unselect All***</code> button on the delete dialog.
+   * [<code>***Delete 1 card***</code>] - You can easily delete any job card by clicking on the <code>***X***</code> button on the card you don't want anymore. This will open up a dialog modal asking if you are sure you want to delete this job card. Just click the <code>***Yes***</code> button and it will be removed. Any other button will cancel deleting.
+   * [<code>***Delete From Job Listings***</code>] - One way of deleting multiple card fast and easy would be from the job listings dialog modal. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastes way of deleting in some instances.**)
+   * [<code>***Delete Multiple Cards***</code>] - A quick way of deleting multiple cards is by pushing the [CTRL] key while clicking on a card. This will select the card by changing the delete button's background color to red. Do this with every card you want deleted. Click on any of the delete boxes in red to delete all the selected cards. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. If you want to unselect a card then just push the [CTRL] key while clicking on the card again. You can also unselect all jobs by pushing the [ALT] key while clicking on any card. There is also an <code>***Unselect All***</code> button on the delete dialog.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+### [<code>Card Color Meanings</code>] - ***What Do The Colors Represent?***
+*  Sometimes you will see the background of the panda card change colors. Each one means something different. The border of the card may change also. Obviously if you are using a theme these colors may have changed so refer to the theme documents.
+   * [<code>***Cyan Color***</code>] - This is the color when the panda job is in normal mode.
+   * [<code>***Darker Cyan Color***</code>] - This jobs is a search job. It can be a RID or GID search job.
+   * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one hit is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
+   * [<code>***Yellow Color***</code>] - This means that a hit has been collected and it will fade back to the normal color in a few seconds.
+   * [<code>***Purple Color***</code>] - This means that you do not have the qualification to this HIT. Maybe it was revoked or you have to qualify for it first.
+   * [<code>***Black Color***</code>] - You have been blocked from this HIT or requester. I haven't been able to test this but it should work.
+   * [<code>***Dashed border***</code>] - This hit has been muted so no alarms will be used. Right click on the card to unmute it.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+### [<code>What About Search Jobs?</code>] - ***Search Jobs are now Search Triggers***
+*  This extension will accept search jobs but they function differently than in the older script. The search triggers on the SearchCrazy page are more powerful and easier to use. There are two types of Search Jobs allowed now.
+   * [<code>***GID Search Job***</code>] - 
+   * [<code>***RID Search Job***</code>] - 
+   * [<code>***Search Job Collections***</code>] - 
+   * [<code>***Disabling a Search Job***</code>] - 
+   * [<code>***Convert to Search Triggers***</code>] - 

@@ -6,20 +6,19 @@
 * [Privacy Policy](privacy-policy#privacy-and-security-policy)
 # Full Documentation
 * [PandaUI Page](PandaUI#pandacrazy-page---pandaui--)
-  * [Top Menu](PandaUI#top-menu)
+  * [Top Menu](PandaUI#top-menu---main-buttons-and-status-displayed)
     * [Buttons](PandaUI-TopButtons#go-to-top)
     * [Stats](PandaUI-Stats#go-to-top)
-  * [Quick Menu](PandaUI#quick-menu)
+  * [Quick Menu](PandaUI#quick-menu---function-buttons-for-quick-access)
     * [Buttons](pandaUI-TopButtons#Quick-Menu)
-  * [Panda Job Cards](Panda-Cards#pandaui---panda-job-cards)
+  * [Panda Job Cards](PandaUI#panda-job-cards---a-tabbed-area-showing-all-jobs-added)
     * [Working with tabs](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)
     * [Adding More Job Cards](Panda-Cards#adding-more-job-cards---how-to-add-new-job-cards)
-    * [Deleting Panda Cards]
-    * [Panda Job Tabs]
+    * [Listing All Job Cards](Panda-Cards#listing-all-job-cards---show-all-job-cards-created)
+    * [Deleting Job Cards](Panda-Cards#deleting-job-cards---how-to-delete-job-cards)
     * [Panda Job Buttons]
     * [Panda Job Colors]
-  * [Search Job Cards]
-  * [Bottom Tabs]
+  * [Status Log Area](PandaUI#status-log-area---shows-queue-watch-accepted-hits-and-job-statuses)
     * [Accepted Tab]
     * [Status Log Tab]
     * [Queue Watch Tab]
