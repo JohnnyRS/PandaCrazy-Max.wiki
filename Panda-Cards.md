@@ -35,8 +35,8 @@
    * [<code>***Delete Button***</code>] - The <code>***X***</code> button is the delete button where you can delete this job.
    * [<code>***Disable A Job Card***</code>] - You can now disable a panda job by clicking and holding the <code>***Collect***</code> button for a second. The button will change the text to -Disabled- on the button to show it is disabled. This is useful if you need to quickly disable a job that was created by a search job/trigger. To enable a panda job just click and hold the <code>***-Disabled-***</code> button and it should change back to the <code>***Collect***</code> button. You will also see search jobs on the pandaUI page with the <code>***-Disabled-***</code> button which just shows that it's not searching.
    * [<code>***Search Job Functions***</code>] - Search jobs do things differently in this extension. I recommend to move search jobs to the SearchCrazy page and convert them to search triggers instead. Search jobs are all Disabled at first. Click on the <code>***-Disabled-***</code> button to enable the search job.
-      1. If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
-      2. If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
+      * If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
+      * If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -57,7 +57,7 @@
 ### [<code>Card Color Meanings</code>] - ***What Do The Colors Represent?***
 *  Sometimes you will see the background of the panda card change colors. Each one means something different. The border of the card may change also. Obviously if you are using a theme these colors may have changed so refer to the theme documents.
    * [<code>***Cyan Color***</code>] - This is the color when the panda job is in normal mode.
-   * [<code>***Darker Cyan Color***</code>] - This jobs is a search job. It can be a RID or GID search job.
+   * [<code>***Darker Cyan Color***</code>] - This job is a search job. It can be a RID or GID search job.
    * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one hit is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
    * [<code>***Yellow Color***</code>] - This means that a hit has been collected and it will fade back to the normal color in a few seconds.
    * [<code>***Purple Color***</code>] - This means that you do not have the qualification to this HIT. Maybe it was revoked or you have to qualify for it first.
@@ -68,8 +68,10 @@
 
 ### [<code>What About Search Jobs?</code>] - ***Search Jobs are now Search Triggers***
 *  This extension will accept search jobs but they function differently than in the older script. The search triggers on the SearchCrazy page are more powerful and easier to use. There are two types of Search Jobs allowed now.
-   * [<code>***GID Search Job***</code>] - 
-   * [<code>***RID Search Job***</code>] - 
-   * [<code>***Search Job Collections***</code>] - 
-   * [<code>***Disabling a Search Job***</code>] - 
-   * [<code>***Convert to Search Triggers***</code>] - 
+   * [<code>***GID Search Job***</code>] - This refers to a search job that uses a group ID to find HITs on the MTURK search page.
+   * [<code>***RID Search Job***</code>] - This referes to a search job that uses a requester ID to find any HITs they drop on the MTURK search page. This is the same thing as the search jobs in the original script.
+   * [<code>***Search Job Collections***</code>] - Search job or triggers will now create a panda job for each HIT it finds if not created before. If the panda job is already created then it will start collecting it. This allows you full control of the HITs being collected by disabling HITs you don't want collected or changing the details for each HIT. This works fine for requesters who only drop 1 or 2 HITs at a time but when there are dozens of HITs dropped at once it can add a lot of jobs at once which may be a problem.
+   * [<code>***Convert to Search Triggers***</code>] - In the details dialog modal there will be a button at the bottom to quickly move this job to searchUI page and create a search trigger.
+Search triggers are more powerful and is organized better on the searchUI page. But they are basically the same as search triggers anyway.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
