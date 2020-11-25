@@ -18,7 +18,7 @@
 
   * The extension does save stats and HITs history in a database on your computer for future use. You may also export all of your job and trigger data to a file so you can transfer it to another computer or have a backup for emergencies. The alarm sounds can all be changed to a mp3 sound you want if you don't like the default sounds.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 # Major differences between previous userscript.
 
@@ -41,7 +41,7 @@
 ## Hit weights removed
 * Weights are no longer needed due to the search job changes. Weights were a way to have a rare HIT skip their turns to give other jobs more chances to grab a HIT. This can be done with a GID, Group ID Search, job and it won't affect the other panda jobs.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 # Quick Start.
 
