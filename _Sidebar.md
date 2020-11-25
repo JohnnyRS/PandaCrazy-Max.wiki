@@ -1,11 +1,11 @@
 # PandaCrazy Max Overview
-* [Home](home#go-to-top)
+* [Home](wiki#panda-crazy-max-home)
 * [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
 * [Differences from Original](home#differences)
 * [Quick Start](home#quick-start)
 * [Privacy Policy](privacy-policy#go-to-top)
 # Full Documentation
-* [PandaUI Page](PandaUI#go-to-top)
+* [PandaUI Page](PandaUI#pandacrazy-page---pandaui--)
   * [Top Menu](PandaUI#top-menu)
     * [Buttons](PandaUI-TopButtons#go-to-top)
     * [Stats](PandaUI-Stats#go-to-top)

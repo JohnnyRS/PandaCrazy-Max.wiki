@@ -1,4 +1,4 @@
-## <a name='go-to-top' class='anchor'></a>PandaCrazy Page - PandaUI - 
+## PandaCrazy Page - PandaUI - 
 
 * The PandaCrazy Page, PandaUI, is what you see when you click on the PandaCrazy button in the popup icon extension menu. I often will refer to this page as the PandaUI, Panda User Interface. This page is the major workforce of the extension. You must have this page up for anything to work. There are operations being done in the background but everything is shutdown until this page is opened.
 
