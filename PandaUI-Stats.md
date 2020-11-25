@@ -1,4 +1,4 @@
-## PandaUI - Top Menu - Stats
+## <a name='go-to-top' class='anchor'></a>PandaUI - Top Menu - Stats
 
 Under the top menu buttons you will see the stats being displayed. Each stat can be clicked on to toggle through other similar stats.
 ## Stats: [[Elapsed Time](#elapsed-time)] [[Accepted](#hits-accepted)] [[PRE's](#pre-stat)] [[Panda Jobs](#panda-jobs)] [[Total Earnings](#total-earnings)]

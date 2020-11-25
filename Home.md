@@ -1,4 +1,4 @@
-# Panda Crazy Max Home
+# <a name='go-to-top' class='anchor'></a>Panda Crazy Max Home
 
   * This is an extension written in javascript for chrome and Microsoft Edge to help people who are working on MTURK, [Amazon Mechanical Turk](https://worker.mturk.com/), collect HITs so can work on and make money. The full source code is here on Github for anyone to look at and check. You may create your own fork but I can not support or be responsible for any changes you make. It's best to request a change or new feature in the issues area so I can add it in if it's appropriate. The issues area of Github can be used to inform me of bugs also. This wiki should have the full documentation on how the extension will work for new users and advanced users.
 

@@ -1,14 +1,14 @@
 # PandaCrazy Max Overview
-* [Home](home)
+* [Home](home#go-to-top)
 * [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
 * [Differences from Original](home#differences)
 * [Quick Start](home#quick-start)
-* [Privacy Policy](privacy-policy)
+* [Privacy Policy](privacy-policy#go-to-top)
 # Full Documentation
-* [PandaUI Page](PandaUI)
+* [PandaUI Page](PandaUI#go-to-top)
   * [Top Menu](PandaUI#top-menu)
-    * [Buttons](PandaUI-TopButtons)
-    * [Stats](PandaUI-Stats)
+    * [Buttons](PandaUI-TopButtons#go-to-top)
+    * [Stats](PandaUI-Stats#go-to-top)
   * [Quick Menu](PandaUI#quick-menu)
     * [Buttons](pandaUI-TopButtons#Quick-Menu)
   * [Panda Job Cards]

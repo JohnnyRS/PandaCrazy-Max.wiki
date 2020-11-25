@@ -1,4 +1,4 @@
-# Privacy and Security Policy:
+# <a name='go-to-top' class='anchor'></a>Privacy and Security Policy:
 
 * Panda Crazy Max (PC Max) and it's creator values it's users privacy. This Policy page will help you understand how this extension collects and uses personal information. This policy should show the obligation I feel to not only meet, but to exceed, most existing privacy standards.
 
