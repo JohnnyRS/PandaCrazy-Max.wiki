@@ -1,5 +1,5 @@
 # PandaCrazy Max Overview
-* [Home](wiki#panda-crazy-max-home)
+* [Home](home#panda-crazy-max-home)
 * [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
 * [Differences from Original](home#differences)
 * [Quick Start](home#quick-start)
