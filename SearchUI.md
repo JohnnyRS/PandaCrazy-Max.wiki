@@ -7,39 +7,56 @@
 
 ***
 ### [<code>Top Menu</code>]
-* The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. To the right of the top buttons are the stats for the search page. Below the top row are more buttons which lets you control filters, control sorting, add triggers and allow auto accepting of HITs. The background color will be red to show searching is not working and green to show it is now searching.
-  #### <code>[***Menu Buttons***]</code>
-  > The buttons on this page are a bit different than the panda page. Some will be a regular button and others will show a submenu. The filters and sorting button will show a submenu where you can change how the triggers are shown in the trigger card area.
-      * <code>[***Start Search Button***]</code> - This button is very important to the operation of the search triggers. You must start the search with this button so the extension can check the MTURK search page for any enabled triggers. The searching will not start unless you have the PandaCrazy page opened in another tab. When the button is clicked you will see the button text changed to Stop Search, the status text next to it will show ON and the background color of the top menu changes to green. This is to make it perfectly clear that it is now working.
-      * <code>[***Searching Status Text***]</code> - This is not a button and only shows the current status of the search page. If it shows OFF then it is not doing anything. If it shows ON then it is actively checking the MTURK search page for any enabled triggers it can find.
-      * <code>[***Options Button***]</code> -
-      * <code>[***Add Triggers Button***]</code> -
-      * <code>[***Add Custom Trigger Button***]</code> -
-      * <code>[***Groupings Button***]</code> -
-      * <code>[***Filters Button***]</code> -
-      * <code>[***Sorting Button***]</code> -
-      * <code>[***Allow Auto Button***]</code> -
-  #### <code>[***Search Status***]</code>
-    * Status of the searching.
-      * <code>[***Elapsed***]</code> -
-      * <code>[***Fetched***]</code> -
-      * <code>[***Search PRE's***]</code> -
-      * <code>[***HITs Available***]</code> -
+> The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. To the right of the top buttons are the stats for the search page. Below the top row are more buttons which lets you control filters, control sorting, add triggers and allow auto accepting of HITs. The background color will be red to show searching is not working and green to show it is now searching.  
+
+---
+#### &nbsp;&nbsp; 1. <code>[***Menu Buttons***]</code>  
+> The buttons on this page are a bit different than the panda page. Some will be a regular button and others will show a submenu. The filters and sorting button will show a submenu where you can change how the triggers are shown in the trigger card area.  
+
+---
+
+  * <code>[***Start Search Button***]</code> - This button is very important to the operation of the search triggers. You must start the search with this button so the extension can check the MTURK search page for any enabled triggers. The searching will not start unless you have the PandaCrazy page opened in another tab. When the button is clicked you will see the button text changed to Stop Search, the status text next to it will show ON and the background color of the top menu changes to green. This is to make it perfectly clear that it is now working.  
+  * <code>[***Searching Status Text***]</code> - This is not a button and only shows the current status of the search page. If it shows OFF then it is not doing anything. If it shows ON then it is actively checking the MTURK search page for any enabled triggers it can find.  
+  * <code>[***Options Button***]</code> - This button will show a submenu of all the different options available for search triggers. General options deal with how the searching is done and some default values for triggers. The alarms options will give you a way to change the alarm sounded when a custom search trigger is found. The advanced option deals with the memory being used for HITs found and your history. The blocked ID's is where you can add or remove requester and group ID's to be added so they won't be triggered.
+  * <code>[***Add Triggers Button***]</code> -
+  * <code>[***Add Custom Trigger Button***]</code> -
+  * <code>[***Groupings Button***]</code> -
+  * <code>[***Filters Button***]</code> -
+  * <code>[***Sorting Button***]</code> -
+  * <code>[***Allow Auto Button***]</code> -
+#### &nbsp;&nbsp; 2. <code>[***Search Status***]</code>  
+> Status of the searching.
+  * <code>[***Elapsed***]</code> -
+  * <code>[***Fetched***]</code> -
+  * <code>[***Search PRE's***]</code> -
+  * <code>[***HITs Available***]</code> -
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### [<code>Search Trigger Cards</code>]
-> A tabbed area showing all the triggers added. The triggers will be shown according to the filtered and sorting status from the buttons at top. There are 3 permanent tabs to organize the triggers better and one permanent tab to show any triggered hits that are found from custom triggers.  
+> A tabbed area showing all the triggers added. The triggers will be shown according to the filtered and sorting status from the buttons at top. There are 3 permanent tabs to organize the triggers better and one permanent tab to show any triggered hits that are found from custom triggers. Each trigger card has two buttons on the right side. The first is the details button which will alow changing the options and the name of the trigger. The second is the delete button which allows you to delete triggers similar to the way you delete panda jobs. You may also us the [CTRL] mouse click to select multiple cards for deletion and then click on any of the delete buttons. [ALT] mouse click will deselect all selected cards.  
 
+---
 ##### &nbsp;&nbsp; 1. <code>[***Trigger Tabs***]</code>  
-   &nbsp;&nbsp;&nbsp;&nbsp; The tabs show the number of enabled triggers in each tab over the number of triggers added for that type.
+* There are 3 tabs for each type of trigger that can be created. The first is for requester ID's, the second is for group ID's and the third is for custom triggers. The number shown in the tab on the right side is the number of enabled triggers and the number of triggers in total of that type. You may not add, delete or rename any of these tabs. You may not move any card around in different positions or different tabs. 
+
+---
 ##### &nbsp;&nbsp; 2. <code>[***Requester ID Triggers***]</code>  
-   &nbsp;&nbsp;&nbsp;&nbsp; These triggers are also called RID triggers. They will trigger on any HIT from the requester ID it is looking for. This is very similar to the original search job but it will be using the MTURK search page instead of the requester page. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.
-##### &nbsp;&nbsp; 3. <code>[***Group ID Triggers***]</code> -  
-   &nbsp;&nbsp;&nbsp;&nbsp; These triggers are also called GID triggers. They will trigger on any HIT that has the group ID it is looking for. This is useful for taking the place of a panda job which may not be needed. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.
-##### &nbsp;&nbsp; 4. <code>[***Custom Search Triggers***]</code> -  
-##### &nbsp;&nbsp; 5. <code>[***Custom Triggered HITs Tab***]</code> -  
-##### &nbsp;&nbsp; 6. <code>[***Deleting Triggers***]</code> - 
+* These triggers are also called RID triggers. They will trigger on any HIT from the requester ID it is looking for. This is very similar to the original search job but it will be using the MTURK search page instead of the requester page. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.
+
+---
+##### &nbsp;&nbsp; 3. <code>[***Group ID Triggers***]</code>  
+* These triggers are also called GID triggers. They will trigger on any HIT that has the group ID it is looking for. This is useful for taking the place of a panda job which may not be needed. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.  
+
+---
+##### &nbsp;&nbsp; 4. <code>[***Custom Search Triggers***]</code>  
+* These triggers are new and a very powerful way to find HITs. They will trigger on any HIT that has the added terms in the title or description of any HITs which has the price above the set minimum price for the trigger. These triggers act differently than the other triggers because it won't automatically create or collect panda jobs. Any triggered HITs from these triggers will sound an alarm and add the HIT details to the Custom Triggered HITs Tab. You can add any HIT found to the PandaCrazy page from that tab if you would like. There is also an automatic way of adding HITs with limits but that will be explained in the advanced section. 
+
+---
+##### &nbsp;&nbsp; 5. <code>[***Custom Triggered HITs Tab***]</code>  
+* When HITs are found from custom search triggers it will be added in this tab at the top. Each HIT will have the requester name, title and price shown in a row. In the front of the title there will be a word in brackets and in a different color that shows which triggered term was found. The term may also be highlighted in the title if it was found in the title but the term may be in the description which isn't shown. At the left side of each HIT there will be a link to the turkerview requester page showing any reviews or ratings other turk users have shared. If you hover over the requester name it will show a tooltip with the MTURK supplied activity level, approval rate and review time of the requester. The buttons on the right side are the panda, once only, search once and search multiple buttons. These buttons will create a panda job on the PandaCrazy page and start collecting. If you want more details for this HIT you can double click on that row to bring up a dialog modal with information for the HIT. From this dialog you can also block this HIT from future triggers with the buttons on the bottom.
+---
+##### &nbsp;&nbsp; 6. <code>[***Deleting Triggers***]</code>  
 
 ##### Adding a RID or GID trigger:
 * To add a trigger you click on the Triggers button at the top after the Add: word. The two input that need to be filled in is the group ID or the requester ID value for the job and the name of the trigger you want. The options below are optional and will be set with default values.
