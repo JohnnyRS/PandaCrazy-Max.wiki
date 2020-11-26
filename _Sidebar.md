@@ -25,7 +25,7 @@
   * [Timers](PandaUI#timers---how-timers-work)
   * [Card Display](PandaUI-TopButtons#jobs---display-all-jobs-added)
   * [Alarms](PandaUI-Options#alarms-options--)
-  * [Import/Export Files]
+  * [Import/Export Files](PandaUI#import-and-export-data---backup-your-data)
 * [SearchUI Page](SearchUI)
   * [Search Triggers](Search-Triggers)
   * [Top Menu]
