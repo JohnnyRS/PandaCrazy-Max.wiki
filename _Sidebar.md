@@ -37,11 +37,11 @@
     * [Custom Search Triggers](SearchUI#-4-custom-search-triggers)
     * [Custom Triggered HITs Tab](SearchUI#-5-custom-triggered-hits-tab)
     * [Deleting Triggers](SearchUI#-6-deleting-triggers)
-  * [Search Options]
-  * [Blocked ID's]
-* [External Helpers]
-  * [Forum Interactions](Forum-Interactions)
-  * [Mturk Queue Helper]
+  * [Search Options](SearchUI#search-options)
+  * [Blocked ID's](SearchUI#blocked-ids)
+* [External Helpers](External-Helpers#external-helpers--)
+  * [Queue Helper Commands](External-Helpers#queue-helper-commands)
+  * [Forums and MTURK Pages Buttons](External-Helpers#forums-and-mturk-pages-buttons)
 # Advanced Options
 * [Search Trigger Automation]
 * [Custom Themes]
