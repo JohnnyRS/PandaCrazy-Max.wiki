@@ -25,10 +25,10 @@
 ---
 #### &nbsp;&nbsp; 2. <code>[***Search Status***]</code>  
 > Status of the searching.
-  * <code>[***Elapsed***]</code> -
-  * <code>[***Fetched***]</code> -
-  * <code>[***Search PRE's***]</code> -
-  * <code>[***HITs Available***]</code> -
+  * <code>[***Elapsed***]</code> - This shows the amount of time elapsed the last time it went to check the MTURK search page in milliseconds. 1000 milliseconds is equal to 1 second. By default this is set at 950 milliseconds. You can change this value in the options if you are getting too many search PRE's. Search triggers share the PRE's with other scripts that use the MTURK search page like Hit Finder, Hit Scraper, or Hit Forker so the timer value may have to be higher if you are using other scripts.
+  * <code>[***Fetched***]</code> - This is the amount of times the extension has checked the MTURK search page for any triggered HITs
+  * <code>[***Search PRE's***]</code> - Any search PRE's that the extension receives from MTURK will be added here. You may get a lot if you are using other scripts that use the MTURK search page. It is your responsibility to make sure you don't get a lot of PRE's because MTURK would not be pleased if your search timer is too low. Can always change the search timer in the options to make sure you are not bombarding the MTURK servers.
+  * <code>[***HITs Available***]</code> - This will show the amount of HITs available on the MTURK search page last time it checked. This can be useful to see what days are busier than others.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
