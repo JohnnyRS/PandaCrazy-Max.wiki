@@ -41,7 +41,7 @@
 
 ***
 ### [<code>Groupings</code>] - ***Groups Jobs for easy collecting.***
-* The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all hits accepted by the extension. The statu log tab shows the current status of each job collecting now.
+* Groupings are a way for users to group panda jobs together so they can start and stop at once. You can have many groupings with the same jobs too. I like to group HITs that have a low time so I can stop those when I have to step away from my computer. You can also have a group start at a specific time and stop after a certain amount of time has elapsed.
   * <code>[***Creating Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
   * <code>[***Start/Stop Groupings***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
   * <code>[***Auto Start Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
@@ -50,8 +50,8 @@
 
 ***
 ### [<code>Timers</code>] - ***How Timers Work***
-* The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all hits accepted by the extension. The statu log tab shows the current status of each job collecting now.
-  * <code>[***Panda Timers***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
-  * <code>[***Search Timer***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
-  * <code>[***Queue Timer***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+* Timers are the most important part of the extension. There are three timers used because of the way MTURK has their PRE limits separate for the panda links, search links and queue links. 1000 milliseconds is usually the best timer value to use so you won't get too many PRE's. The extension does have minimum limits set at 750 milliseconds so it won't go too fast and cause you problems with MTURK. You're responsible for keeping the timers at the correct setting so you don't bombard MTURK servers.
+  * <code>[***Panda Timers***]</code> - By default the panda timer is set at 1000 milliseconds which is equal to 1 second. So this means every 1 second the extension goes out to try to fetch a HIT with a panda link. Every panda job you are collecting will take turns with other jobs each timer cycle. So if you have 5 panda jobs collecting it will take 5 seconds to go through each panda link. It's recommended to keep the amount of panda jobs running as low as possible. Having 25 jobs collecting at once might lower your chance of grabbing a good HIT.
+  * <code>[***Search Timer***]</code> - By default the search timer is set at 950 milliseconds because the PRE limits seem to be a bit lower than panda links. This is the same timer value used on the SearchCrazy page because search jobs and triggers function the same way. Every search job or trigger will be checked on the MTURK search page for each timer cycle. So this means if you had 400 search jobs or triggers they will be checked every 950 milliseconds. This is very different from they way search jobs used to work in the older script and very different from the panda timer. You may change this value on the PandaCrazy page or SearchCrazy page options.
+  * <code>[***Queue Timer***]</code> - By default the queue timer is set at 2000 milliseconds which is about 2 seconds. Every 2 seconds the extension will go to MTURK and grab the HITs you have in your queue so it can show it in the queue watch and have it for reference. Even at 1000 milliseconds it would work fine and not cause PRE's. Usually the extension detects your submitted, returned and abandoned HITs well so this timer doesn't have to be very fast.
   
