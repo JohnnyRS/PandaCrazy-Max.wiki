@@ -21,8 +21,8 @@
     * [What About Search Jobs?](Panda-Cards#what-about-search-jobs---search-jobs-are-now-search-triggers)
   * [Status Log Tabs](PandaUI#status-log-area---shows-queue-watch-accepted-hits-and-job-statuses)
   * [Options](PandaUI-Options#pandaui---options)
-  * [Groupings]
-  * [Timers]
+  * [Groupings](PandaUI#groupings---groups-jobs-for-easy-collecting)
+  * [Timers](PandaUI#timers---how-timers-work)
   * [Card Display](PandaUI-TopButtons#jobs---display-all-jobs-added)
   * [Alarms](PandaUI-Options#alarms-options--)
   * [Import/Export Files]

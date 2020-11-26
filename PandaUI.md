@@ -1,22 +1,24 @@
 ## PandaCrazy Page - PandaUI - 
-* The PandaCrazy Page, PandaUI, is what you see when you click on the PandaCrazy button in the popup icon extension menu. I often will refer to this page as the PandaUI, Panda User Interface. This page is the major workforce of the extension. You must have this page up for anything to work. There are operations being done in the background but everything is shutdown until this page is opened.
+* The PandaCrazy Page, PandaUI, is what you see when you click on the <code>***PandaCrazy***</code> button in the popup icon extension menu. I often will refer to this page as the PandaUI, Panda User Interface. This page is the major workforce of the extension. You must have this page up for anything to work. There are operations being done in the background but everything is shutdown until this page is opened.
 
 ## Page Areas: [[Top Menu](#top-menu)] [[Quick Menu](#quick-menu)] [[Panda Job Cards](#panda-cards)] [[Status Log Area](#log-tabs)]
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Top Menu</code>] - ***Main Buttons and Status displayed.***
 * The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. Under the button row you will see the stats area which shows the stats from the extension. You can click on the text to toggle through a few other stats that you may want to check out.
    * <code>[***Menu Buttons***]</code> - Read more about the button functions on the <code>[[***Menu Button Page***](PandaUI-TopButtons#pandaui---top-menu---buttons)]</code>.
    * <code>[***Status Row***]</code> - Read more about the different stats for displaying on the <code>[[***Stats Page***](PandaUI-Stats#pandaui---top-menu---stats)]</code>.
-<br/><br/><br/><br/>
+
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Quick Menu</code>] - ***Function Buttons for quick access.***
 * The quick menu area is where some of the often used functions will be.
-   * <code>[***Quick Menu Buttons***]</code> - Read more about the quick menu buttons functions on the <code>[[***Quick Menu Page***](PandaUI-TopButtons#pandaui---quick-menu---buttons)]</code>.
-<br/><br/><br/><br/>
+   * <code>[***Quick Menu Buttons***]</code> - Read more about the quick menu button functions on the <code>[[***Quick Menu Page***](PandaUI-TopButtons#pandaui---quick-menu---buttons)]</code>.
+
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Panda Job Cards</code>] - ***A Tabbed Area Showing All Jobs Added.***
@@ -27,7 +29,8 @@
    * <code>[***Deleting Job Cards***]</code> - Read more about deleting cards on the <code>[[***Deleting Job Cards Page***](Panda-Cards#deleting-job-cards---how-to-delete-job-cards)]</code>
    * <code>[***Meaning of Card Colors***]</code> - Read more about the card colors on the <code>[[***Meaning of Card Colors Page***](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)]</code>
    * <code>[***What About Search Jobs?***]</code> - Read more about the search jobs on the <code>[[***What About Search Jobs Page***](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)]</code>
-<br/><br/><br/><br/>
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Status Log Area</code>] - ***Shows Queue Watch, Accepted HITs and Job Statuses.***
@@ -37,16 +40,16 @@
   * <code>[***Status Log***]</code> - This is the tab that will show how the extension is working with each of the jobs. You will see the requester name, pay rate, job mode, number of accepted hits, times it tried to fetch a HIT and the elapsed time it last tried to fetch a HIT. This can really let users understand how each job takes it's turn with the timer. If you stop collecting a job the status will show a purple background and then disappear after a few seconds.
   * <code>[***Captcha Count***]</code> - This shows a counter to the next captcha for users who still see captcha's. This counter can be changed in the options but by default it is at 35. This only helps the user know when a captcha may appear but it can sometimes be hard to predict. You can turn off this text in the general options if you don't need it or don't see captcha's.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Groupings</code>] - ***Groups Jobs for easy collecting.***
 * Groupings are a way for users to group panda jobs together so they can start and stop at once. You can have many groupings with the same jobs too. I like to group HITs that have a low time so I can stop those when I have to step away from my computer. You can also have a group start at a specific time and stop after a certain amount of time has elapsed.
-  * <code>[***Creating Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+  * <code>[***Creating Groupings***]</code> - The fastest way to create a grouping of jobs collecting now is clicking on the down triangle near the <code>***Groupings***</code> button at the top of the page. It will bring up a submenu. Click the <code>***Create Instantly***</code> button and it will bring up a dialog asking if you want to create a grouping with all the jobs collecting now. Click the <code>***Yes***</code> button and it will be created with a default name and description. If no jobs are collecting it will give an error. You can also click on the <code>***Create By Selection***</code> button which brings up a dialog modal showing all the jobs you have added. From here you can select the jobs with the checkbox on the left side. You can also enter in a name and description. Click the <code>***Save Groupings***</code> button to create the grouping.
   * <code>[***Start/Stop Groupings***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
   * <code>[***Auto Start Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Timers</code>] - ***How Timers Work***
@@ -55,3 +58,10 @@
   * <code>[***Search Timer***]</code> - By default the search timer is set at 950 milliseconds because the PRE limits seem to be a bit lower than panda links. This is the same timer value used on the SearchCrazy page because search jobs and triggers function the same way. Every search job or trigger will be checked on the MTURK search page for each timer cycle. So this means if you had 400 search jobs or triggers they will be checked every 950 milliseconds. This is very different from they way search jobs used to work in the older script and very different from the panda timer. You may change this value on the PandaCrazy page or SearchCrazy page options.
   * <code>[***Queue Timer***]</code> - By default the queue timer is set at 2000 milliseconds which is about 2 seconds. Every 2 seconds the extension will go to MTURK and grab the HITs you have in your queue so it can show it in the queue watch and have it for reference. Even at 1000 milliseconds it would work fine and not cause PRE's. Usually the extension detects your submitted, returned and abandoned HITs well so this timer doesn't have to be very fast.
   
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+***
+### [<code>Import and Export Data</code>] - ***Backup Your Data***
+* 
+  * <code>[***Export Data***]</code> - 
+  * <code>[***Import Data***]</code> - 

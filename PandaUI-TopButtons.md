@@ -5,14 +5,14 @@ The buttons at the top can be clicked on to do the basic function or click on th
 
 ---
 ### [<code>Vol:</code>] - ***Volume For Alarms***
-* The volume button will show the volume slider vertically by default. You can move the slider handle to the volume setting you want for the alarms. The volume setting will be saved.
+* The <code>***volume***</code> button will show the volume slider vertically by default. You can move the slider handle to the volume setting you want for the alarms. The volume setting will be saved.
 
 ***
 ### [<code>Jobs</code>] - ***Display All Jobs Added***
 * The Jobs button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. Click the down arrow to show the submenu with the following actions:
    * [<code>***Add***</code>] - Add panda or search jobs here. 
    * [<code>***Stop All***</code>] - Stop all jobs. This will stop any jobs in any of the tabs.
-   * [<code>***Search Jobs***</code>] - Display All Jobs Created. Does the same thing as clicking on the jobs button above.
+   * [<code>***Search Jobs***</code>] - Display All Jobs Created. Does the same thing as clicking on the <code>***jobs***</code> button above.
    * [<code>***Export***</code>] - Export your data to a file. This saves all your jobs, options, alarms, groupings, search triggers, blocked ID's, job history, card positions and tabs.
    * [<code>***Import***</code>] - Imports your data from a file. This imports everything that can be exported into the extension. Will obviously erase all data you have currently so be sure you won't need it. (*Also imports older files from original script.*)
 
@@ -41,10 +41,10 @@ The buttons at the top can be clicked on to do the basic function or click on th
 
 ***
 ### [<code>Options</code>] - ***Change Options***
-* The option button will show the general options you can change. Click the down arrow to show the submenu with the following actions:
+* The <code>***Option***</code> button will show the general options you can change. Click the down arrow to show the submenu with the following actions:
   * [<code>***General***</code>] - Here you can change the general options for the pandaUI page.
   * [<code>***Edit Timers***</code>] - Edit your timer options. This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.
-  * [<code>***Edit Alarms***</code>] - Edit your alarm options. This is where you may change the default alarm sounds to a custom sound you create. You can also mute any alarm or change the alarm to use text to speech with the TTS button.
+  * [<code>***Edit Alarms***</code>] - Edit your alarm options. This is where you may change the default alarm sounds to a custom sound you create. You can also mute any alarm or change the alarm to use text to speech with the <code>***TTS***</code> button.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -74,6 +74,6 @@ These buttons give easy and quick access to functions that users will use a lot.
 
 ***
 ### [<code><a name='search-jobs' class='anchor'></a>Search Jobs</code>] - ***Display All Jobs Added***
-* This button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. This function is the same as the clicking the jobs button at the top.
+* This button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. This function is the same as the clicking the <code>***Jobs</code> button at the top.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
