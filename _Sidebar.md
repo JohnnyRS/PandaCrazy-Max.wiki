@@ -26,7 +26,7 @@
   * [Card Display](PandaUI-TopButtons#jobs---display-all-jobs-added)
   * [Alarms](PandaUI-Options#alarms-options--)
   * [Import/Export Files](PandaUI#import-and-export-data---backup-your-data)
-* [SearchUI Page](SearchUI)
+* [SearchUI Page](SearchUI#searchcrazy-page---searchui--)
   * [Search Triggers](Search-Triggers)
   * [Top Menu]
     * [Buttons]
