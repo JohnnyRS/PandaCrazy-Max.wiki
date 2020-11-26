@@ -11,14 +11,11 @@
 
 ---
 #### &nbsp;&nbsp; 1. <code>[***Menu Buttons***]</code>  
-> The buttons on this page are a bit different than the panda page. Some will be a regular button and others will show a submenu. The filters and sorting button will show a submenu where you can change how the triggers are shown in the trigger card area.  
-
----
-
+* The buttons on this page are a bit different than the panda page. Some will be a regular button and others will show a submenu. The filters and sorting button will show a submenu where you can change how the triggers are shown in the trigger card area.  
   * <code>[***Start Search Button***]</code> - This button is very important to the operation of the search triggers. You must start the search with this button so the extension can check the MTURK search page for any enabled triggers. The searching will not start unless you have the PandaCrazy page opened in another tab. When the button is clicked you will see the button text changed to Stop Search, the status text next to it will show ON and the background color of the top menu changes to green. This is to make it perfectly clear that it is now working.  
   * <code>[***Searching Status Text***]</code> - This is not a button and only shows the current status of the search page. If it shows OFF then it is not doing anything. If it shows ON then it is actively checking the MTURK search page for any enabled triggers it can find.  
   * <code>[***Options Button***]</code> - This button will show a submenu of all the different options available for search triggers. General options deal with how the searching is done and some default values for triggers. The alarms options will give you a way to change the alarm sounded when a custom search trigger is found. The advanced option deals with the memory being used for HITs found and your history. The blocked ID's is where you can add or remove requester and group ID's to be added so they won't be triggered.
-  * <code>[***Add Triggers Button***]</code> -
+  * <code>[***Add Triggers Button***]</code> - This is how you add a regular trigger. When you click this button it will bring up a dialog modal where you can add a requester ID or group ID to the text input. You can also name this trigger anything you would like but by default it will use the ID number instead. You can set any options for this trigger and when you are ready to create it then just push the Add New Search Trigger button.
   * <code>[***Add Custom Trigger Button***]</code> -
   * <code>[***Groupings Button***]</code> -
   * <code>[***Filters Button***]</code> -
@@ -57,9 +54,4 @@
 * When HITs are found from custom search triggers it will be added in this tab at the top. Each HIT will have the requester name, title and price shown in a row. In the front of the title there will be a word in brackets and in a different color that shows which triggered term was found. The term may also be highlighted in the title if it was found in the title but the term may be in the description which isn't shown. At the left side of each HIT there will be a link to the turkerview requester page showing any reviews or ratings other turk users have shared. If you hover over the requester name it will show a tooltip with the MTURK supplied activity level, approval rate and review time of the requester. The buttons on the right side are the panda, once only, search once and search multiple buttons. These buttons will create a panda job on the PandaCrazy page and start collecting. If you want more details for this HIT you can double click on that row to bring up a dialog modal with information for the HIT. From this dialog you can also block this HIT from future triggers with the buttons on the bottom.
 ---
 ##### &nbsp;&nbsp; 6. <code>[***Deleting Triggers***]</code>  
-
-##### Adding a RID or GID trigger:
-* To add a trigger you click on the Triggers button at the top after the Add: word. The two input that need to be filled in is the group ID or the requester ID value for the job and the name of the trigger you want. The options below are optional and will be set with default values.
-
-##### How to delete a trigger:
-* Deleting a trigger can be done the same way as deleing a panda job. Clicking on the X button on the trigger or clicking on all the triggers you want deleted with the [CTRL] button pressed. If you selected multiple triggers to delete then just click on any of the selected triggers X button and it will ask if you want to delete all the selected triggers.
+* 

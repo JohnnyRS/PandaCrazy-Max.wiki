@@ -27,17 +27,16 @@
   * [Alarms](PandaUI-Options#alarms-options--)
   * [Import/Export Files](PandaUI#import-and-export-data---backup-your-data)
 * [SearchUI Page](SearchUI#searchcrazy-page---searchui--)
-  * [Search Triggers](Search-Triggers)
-  * [Top Menu]
-    * [Buttons]
-    * [Stats]
-  * [Trigger Cards]
-    * [Trigger Tabs]
-    * [Requester ID Tab]
-    * [Group ID Tab]
-    * [Custom Search Tab]
-    * [Custom Triggered Hits Tab]
-    * [Triggers Removal]
+  * [Top Menu](SearchUI#top-menu)
+    * [Buttons](SearchUI#-1-menu-buttons)
+    * [Stats](SearchUI#-2-search-status)
+  * [Trigger Cards](SearchUI#search-trigger-cards)
+    * [Trigger Tabs](SearchUI#-1-trigger-tabs)
+    * [Requester ID Triggers](SearchUI#-2-requester-id-triggers)
+    * [Group ID Triggers](SearchUI#-3-group-id-triggers)
+    * [Custom Search Triggers](SearchUI#-4-custom-search-triggers)
+    * [Custom Triggered HITs Tab](SearchUI#-5-custom-triggered-hits-tab)
+    * [Deleting Triggers](SearchUI#-6-deleting-triggers)
   * [Search Options]
   * [Blocked ID's]
 * [External Helpers]
