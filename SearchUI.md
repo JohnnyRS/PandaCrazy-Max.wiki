@@ -24,7 +24,7 @@
 
 ---
 #### &nbsp;&nbsp; 2. <code>[***Search Status***]</code>  
-> Status of the searching.
+> &nbsp;&nbsp;&nbsp;&nbsp; Here is where the stats are shown on how the searching is going. 4 stats are show here to give the user more information of what is happening. Unlike the Pandacrazy stats there is no other stats displayed when clicking on the stats text.
   * <code>[***Elapsed***]</code> - This shows the amount of time elapsed the last time it went to check the MTURK search page in milliseconds. 1000 milliseconds is equal to 1 second. By default this is set at 950 milliseconds. You can change this value in the options if you are getting too many search PRE's. Search triggers share the PRE's with other scripts that use the MTURK search page like Hit Finder, Hit Scraper, or Hit Forker so the timer value may have to be higher if you are using other scripts.
   * <code>[***Fetched***]</code> - This is the amount of times the extension has checked the MTURK search page for any triggered HITs
   * <code>[***Search PRE's***]</code> - Any search PRE's that the extension receives from MTURK will be added here. You may get a lot if you are using other scripts that use the MTURK search page. It is your responsibility to make sure you don't get a lot of PRE's because MTURK would not be pleased if your search timer is too low. Can always change the search timer in the options to make sure you are not bombarding the MTURK servers.
@@ -56,4 +56,17 @@
 * When HITs are found from custom search triggers it will be added in this tab at the top. Each HIT will have the requester name, title and price shown in a row. In the front of the title there will be a word in brackets and in a different color that shows which triggered term was found. The term may also be highlighted in the title if it was found in the title but the term may be in the description which isn't shown. At the left side of each HIT there will be a link to the turkerview requester page showing any reviews or ratings other turk users have shared. If you hover over the requester name it will show a tooltip with the MTURK supplied activity level, approval rate and review time of the requester. The buttons on the right side are the panda, once only, search once and search multiple buttons. These buttons will create a panda job on the PandaCrazy page and start collecting. If you want more details for this HIT you can double click on that row to bring up a dialog modal with information for the HIT. From this dialog you can also block this HIT from future triggers with the buttons on the bottom.
 ---
 ##### &nbsp;&nbsp; 6. <code>[***Deleting Triggers***]</code>  
-* 
+* There are only 2 ways to delete triggers right now. Pressing the X button on the triggers cards will delete that specific trigger. You can also [CTRL] mouse click on the card to select that trigger for deletion. The delete button will have the background change to red and the X color changed to yellow showing that it's now selected. Do that to as many triggers you want deleted then click on any of the delete buttons to have a dialog come up asking if you are sure you want to delete all of the selected triggers. If you agree then click on the Yes button. Any other button will cancel the deletions but not unselect any triggers. You can unselect any trigger by [CTRL] mouse click on the card again. [ALT] mouse clicking will unselect all triggers selected. There is also an unselect button on the delete dialog that shows up.
+
+---
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+### [<code>Search Options</code>]
+>   
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+### [<code>Blocked ID's</code>]
+>   
+
