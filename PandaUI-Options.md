@@ -7,7 +7,7 @@
 
 ***
 ### [<code>General Options</code>]  
-> These options deal with the extension operates and looks on this page.
+> These options deal with how the extension operates and looks on this page.
    * <code>[***Show Help Tooltips***]</code> - Shows helpful tooltips for most buttons, stats and important data. Set this to FALSE if you don't need the help from tooltips anymore. There will be some tooltips which will always show for data info to help the user.
    * <code>[***Disable Queue Watch Color Alert***]</code> - Set this to TRUE if you do not want the background color to change in the queue alert when a hit is close to expiring.
    * <code>[***Disable Queue Watch Alarm***]</code> - Set this to TRUE if you do not want the alarm to sound when a hit is close to expiring.
@@ -23,11 +23,11 @@
 ***
 ### [<code>Timer Options</code>]  
 > These options change the way the timer works when fetching panda links from MTURK.
-   * <code>[***Main Timer***]</code> - 
-   * <code>[***Timer #2***]</code> - 
-   * <code>[***Timer #3***]</code> - 
-   * <code>[***GoHam Timer***]</code> - 
-   * <code>[***Default GoHam Timer Delay***]</code> - 
+   * <code>[***Main Timer***]</code> - This timer is used as the main time duration for fetching panda URLs. The default value is set at 1000 milliseconds which is about 1 second. Every 1 second it will go to a panda URL of one of the jobs being collected. Each panda job takes turns with the timer so all jobs will be checked. The more jobs you have collecting the longer each job will have a chance to fetch a panda URL and less of a chance of accepting a HIT. If you see the PRE value at the top rising quickly then you might have another script running at the same time. Try to find the right timer value for each script so the PRE will stay at 0. The minimum value is 750ms but that will cause more PRE's.
+   * <code>[***Timer #2***]</code> - This second timer is used when you click on the 2 button in the top menu area. This is so you can quickly change the timer when you are having more PRE's. The default value is set at 1400 milliseconds but can be set to anything else above 750ms. It's best to set this higher than the main timer.
+   * <code>[***Timer #3***]</code> - This third timer is used when you click on the 3 button in the top menu area. This is so you can quickly change the timer when you are having more PRE's. The default value is set at 2100 milliseconds but can be set to anything else above 750ms. It's best to set this higher than the second timer.
+   * <code>[***GoHam Timer***]</code> - This is the timer which will be used when the extension goes into GoHam mode for a panda job. When a panda job goes into GoHam mode it will disable all other jobs and then set the main timer used to this value. MTURK has a small time frame that can be used for panda links which won't cause more PRE's. The default value is set at 900ms which seems to work fine for a short time. I wouldn't recommend to lower this value too much but the minimum is limited to 750ms.
+   * <code>[***Default GoHam Timer Delay (seconds)***]</code> - This is the amount of seconds used for any new panda jobs when going into GoHam mode automatically for GoHam delayed mode. This shouldn't be set for too long so it doesn't cause PRE problems. The default is set to 6 seconds but can be changed if needed.
    * <code>[***Search Timer***]</code> - 
    * <code>[***Check Queue Every***]</code> - 
    * <code>[***Timer Increase By***]</code> - 

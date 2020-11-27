@@ -42,9 +42,9 @@ The buttons at the top can be clicked on to do the basic function or click on th
 ***
 ### [<code>Options</code>] - ***Change Options***
 * The <code>***Option***</code> button will show the general options you can change. Click the down arrow to show the submenu with the following actions:
-  * [<code>***General***</code>] - Here you can change the general options for the pandaUI page.
-  * [<code>***Edit Timers***</code>] - Edit your timer options. This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.
-  * [<code>***Edit Alarms***</code>] - Edit your alarm options. This is where you may change the default alarm sounds to a custom sound you create. You can also mute any alarm or change the alarm to use text to speech with the <code>***TTS***</code> button.
+  * [<code>***General***</code>] - Here you can change the general options for the pandaUI page. Read more detail about the options in the [[Options Page](PandaUI-Options#general-options)].
+  * [<code>***Edit Timers***</code>] - Edit your timer options. This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well. Read more detail about the options in the [[Options Page](PandaUI-Options#timer-options)].
+  * [<code>***Edit Alarms***</code>] - Edit your alarm options. This is where you may change the default alarm sounds to a custom sound you create. You can also mute any alarm or change the alarm to use text to speech with the <code>***TTS***</code> button. Read more detail about the options in the [[Options Page](PandaUI-Options#alarm-options)].
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
