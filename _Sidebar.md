@@ -15,6 +15,7 @@
     * [Working with tabs](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)
     * [Adding Job Cards](Panda-Cards#adding-job-cards---how-to-add-new-job-cards)
     * [Card Buttons and Details](Panda-Cards#card-buttons-and-details---how-to-get-the-card-to-work)
+    * [Panda Options](PandaUI-Options#panda-job-options)
     * [Listing All Job Cards](Panda-Cards#listing-all-job-cards---show-all-job-cards-created)
     * [Deleting Job Cards](Panda-Cards#deleting-job-cards---how-to-delete-job-cards)
     * [Card Color Meanings](Panda-Cards#card-color-meanings---what-do-the-colors-represent)
