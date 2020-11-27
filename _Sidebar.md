@@ -30,7 +30,7 @@
 * [SearchUI Page](SearchUI#searchcrazy-page---searchui--)
   * [Top Menu](SearchUI#top-menu)
     * [Buttons](SearchUI#-1-menu-buttons)
-    * [Stats](SearchUI#-2-search-status)
+    * [Stats](SearchUI#-2-search-stats)
   * [Trigger Cards](SearchUI#search-trigger-cards)
     * [Trigger Tabs](SearchUI#-1-trigger-tabs)
     * [Requester ID Triggers](SearchUI#-2-requester-id-triggers)
@@ -38,11 +38,11 @@
     * [Custom Search Triggers](SearchUI#-4-custom-search-triggers)
     * [Custom Triggered HITs Tab](SearchUI#-5-custom-triggered-hits-tab)
     * [Deleting Triggers](SearchUI#-6-deleting-triggers)
-  * [Search Options](SearchUI#search-options)
-  * [Blocked ID's](SearchUI#blocked-ids)
+  * [Search Options](SearchUI-Options#searchcrazy-page---options--)
+  * [Blocked ID's](SearchUI-Options#blocked-ids)
 * [External Helpers](External-Helpers#external-helpers--)
   * [Queue Helper Commands](External-Helpers#queue-helper-commands)
-  * [Forums and MTURK Pages Buttons](External-Helpers#forums-and-mturk-pages-buttons)
+  * [Forums and MTURK Buttons](External-Helpers#forums-and-mturk-pages-buttons)
 # Advanced Options
 * [Search Trigger Automation]
 * [Custom Themes]

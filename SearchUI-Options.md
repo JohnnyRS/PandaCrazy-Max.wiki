@@ -1,6 +1,8 @@
 ## SearchCrazy Page - Options - 
 * There are different options for the SearCrazy page than the PandaCrazy page. The two options that are the same is the search timer and create search triggers so you can change these values on either page. The general options changes the way the searching will work. Many of those options are the default values to use when creating new search triggers or panda jobs. There is only one alarm that is used for this page for now and can be changed to any sound you want. The advanced options deal with how much memory and database space is being used. Blocked ID's are used to block any HITs or requesters you don't want to do especially for custom search triggers.
 
+## Option Details: [[General Options](#general-options)] [[Advanced Options](#advanced-options)] [[Search Alarms](#search-alarms)] [[Blocked ID's](#blocked-ids)]
+
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### [<code>General Options</code>]

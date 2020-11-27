@@ -5,7 +5,7 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
+---
 ### [<code>Queue Helper Commands</code>]
 > The queue helper makes things a lot easier when working through your queue. You will be able to skip HITs that other tabs have opened or have the queue be monitored for any new HITs accepted. There are other options available which can open multiple HITs in your queue at once or skip to a specific HIT. These commands are still being worked on and tested so may not all work right now. The commands below should be added after the url: https://worker.mturk.com/tasks  
 These are the follow commands available:
@@ -15,9 +15,9 @@ These are the follow commands available:
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
+---
 ### [<code>Forums and MTURK Pages Buttons</code>]
-* To make adding panda and search jobs easier to the extension there will be buttons added to some of the MTURK related forums. They are similar to the buttons added by the older script helper. There is one new button that was added for multiple search jobs which will be explained below.
+> To make adding panda and search jobs easier to the extension there will be buttons added to some of the MTURK related forums. They are similar to the buttons added by the older script helper. There is one new button that was added for multiple search jobs which will be explained below.
    * <code>[***P is for Panda Job***]</code> - This button will create a panda job so it makes it faster and easier for you from forums or MTURK pages.
    * <code>[***O is for Panda Job Collecting Only One HIT***]</code> - This button will create a panda job which only accepts one HIT so it makes it faster and easier for you from forums or MTURK pages.
    * <code>[***S is for Search Job collecting Only One HIT***]</code> - This button is very useful for surveys you find on forums or MTURK pages. It will create a search job or trigger which only accepts one HIT so it makes it faster and easier for you.
@@ -25,4 +25,4 @@ These are the follow commands available:
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
+---
