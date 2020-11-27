@@ -49,3 +49,19 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
+***
+### [<code>Panda Job Options</code>] - 
+* .
+   * <code>[***Limit # of GroupID in queue***]</code> - 
+   * <code>[***Limit # of total HITs in queue***]</code> - 
+   * <code>[***Accept Only Once***]</code> - 
+   * <code>[***Daily Accepted HIT limit***]</code> - 
+   * <code>[***Stop Collecting After (minutes)***]</code> - 
+   * <code>[***Stop Collecting After # of Fetches***]</code> - 
+   * <code>[***Force Delayed Ham on Collect***]</code> - 
+   * <code>[***Force Delayed Ham Duration (seconds)***]</code> - 
+   * <code>[***Friendly Requester Name***]</code> - 
+   * <code>[***Friendly HIT Title***]</code> - 
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
