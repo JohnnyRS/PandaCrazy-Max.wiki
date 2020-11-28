@@ -6,7 +6,7 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
+---
 ### [<code>Working with tabs</code>]  
 > In the Panda Jobs area you will see that cards can be separated into tabs. By default there are two tabs created. The Main tab is permanent and can not be renamed or deleted. The 2nd tab is there for an example by showing you can organize daily jobs into a tab. You may delete or rename this tab to what you want. You can also add any new tabs you would like. Cards can also be moved to a different with drag and drop.
    * [<code>***Add New Tab***</code>] - The <code>***+***</code> on the right of all the tabs is the button for adding a new tab. When you click on the button a dialog modal will show up with a text input where you can type in the new title of the tab. You can also keep the provided tab name with a unique number at the end. When you are satisifed just click on the <code>***Add Tab***</code> button.
@@ -16,7 +16,7 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
+---
 ### [<code>Adding Job Cards</code>]  
 > Job cards represent a panda link. You will be able to see all the data of the HIT on the card. There are a few ways of adding jobs to the extension.
    * [<code>***Add New Job Card***</code>] - To add a new job card you just have to click on the <code>***Add Job***</code> button in the quick menu at the top of the page. There is also an <code>***Add***</code> button in the submenu of the job menu. You may also add jobs from MTURK by clicking on the PCM buttons created on HIT pages. There should also be PCM buttons on MTURK related forums when people post HITs they find. 
@@ -28,6 +28,7 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
+---
 ### [<code>Card Buttons and Details</code>]  
 > When you create a job card it will not start collecting unless you tell it to do that. The buttons on the card have a few ways of interacting with it and can change how it is being collected. The requester Name, ID or your friendly name will be displayed at the top of the card. Usually the extension will grab this if it finds a HIT. You can always change this in the Details modal. The Group ID is shown on the top right in a shortened form. Click on the ID to copy the preview URL. Double click on the ID to open up a new window with the preview page for this HIT.
    * [<code>***Collect Button***</code>] - This button will cause the extension to start collecting HITs if any are found. It uses a panda link with the group ID to grab any HITs. The button turns green to show it is collecting.
@@ -40,22 +41,25 @@
       * If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
       * If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
+---  
 ### [<code>Listing All Job Cards</code>]  
 > If you want to see all the jobs you have created even if they are in different tabs there is an easy way of doing this.
    * [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search term for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search term. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
+---  
 ### [<code>Deleting Job Cards</code>]  
 > There will be times you may need to delete a job card. This will remove all data and stats for this HIT. There are 3 ways to delete a job card. You can also delete multiple cards at once too.
    * [<code>***Delete 1 card***</code>] - You can easily delete any job card by clicking on the <code>***X***</code> button on the card you don't want anymore. This will open up a dialog modal asking if you are sure you want to delete this job card. Just click the <code>***Yes***</code> button and it will be removed. Any other button will cancel deleting.
    * [<code>***Delete From Job Listings***</code>] - One way of deleting multiple card fast and easy would be from the job listings dialog modal. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastes way of deleting in some instances.**)
    * [<code>***Delete Multiple Cards***</code>] - A quick way of deleting multiple cards is by pushing the [CTRL] key while clicking on a card. This will select the card by changing the delete button's background color to red. Do this with every card you want deleted. Click on any of the delete boxes in red to delete all the selected cards. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. If you want to unselect a card then just push the [CTRL] key while clicking on the card again. You can also unselect all jobs by pushing the [ALT] key while clicking on any card. There is also an <code>***Unselect All***</code> button on the delete dialog.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
+---  
 ### [<code>Card Color Meanings</code>]  
 > Sometimes you will see the background of the panda card change colors. Each one means something different. The border of the card may change also. Obviously if you are using a theme these colors may have changed so refer to the theme documents.
    * [<code>***Cyan Color***</code>] - This is the color when the panda job is in normal mode.
@@ -66,8 +70,9 @@
    * [<code>***Black Color***</code>] - You have been blocked from this HIT or requester. I haven't been able to test this but it should work.
    * [<code>***Dashed border***</code>] - This hit has been muted so no alarms will be used. Right click on the card to unmute it.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
+---  
 ### [<code>What About Search Jobs?</code>]  
 > This extension will accept search jobs but they function differently than in the older script. The search triggers on the SearchCrazy page are more powerful and easier to use. There are two types of Search Jobs allowed now.
    * [<code>***GID Search Job***</code>] - This refers to a search job that uses a group ID to find HITs on the MTURK search page.
