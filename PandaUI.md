@@ -1,28 +1,29 @@
 ## PandaCrazy Page - PandaUI - 
-* The PandaCrazy Page, PandaUI, is what you see when you click on the <code>***PandaCrazy***</code> button in the popup icon extension menu. I often will refer to this page as the PandaUI, Panda User Interface. This page is the major workforce of the extension. You must have this page up for anything to work. There are operations being done in the background but everything is shutdown until this page is opened.
+> The PandaCrazy Page, PandaUI, is what you see when you click on the <code>***PandaCrazy***</code> button in the popup icon extension menu. I often will refer to this page as the PandaUI, Panda User Interface. This page is the major workforce of the extension. You must have this page up for anything to work. There are operations being done in the background but everything is shutdown until this page is opened.  
 
+<br/><br/><br/><br/>
 ## Page Areas: [[Top Menu](#top-menu)] [[Quick Menu](#quick-menu)] [[Panda Job Cards](#panda-cards)] [[Status Log Area](#log-tabs)]
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
-### [<code>Top Menu</code>] - ***Main Buttons and Status displayed.***
-* The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. Under the button row you will see the stats area which shows the stats from the extension. You can click on the text to toggle through a few other stats that you may want to check out.
+---
+### [<code>Top Menu</code>]  
+> The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. Under the button row you will see the stats area which shows the stats from the extension. You can click on the text to toggle through a few other stats that you may want to check out.  
    * <code>[***Menu Buttons***]</code> - Read more about the button functions on the <code>[[***Menu Button Page***](PandaUI-TopButtons#pandaui---top-menu---buttons)]</code>.
    * <code>[***Status Row***]</code> - Read more about the different stats for displaying on the <code>[[***Stats Page***](PandaUI-Stats#pandaui---top-menu---stats)]</code>.
 
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
-### [<code>Quick Menu</code>] - ***Function Buttons for quick access.***
-* The quick menu area is where some of the often used functions will be.
+---
+### [<code>Quick Menu</code>]  
+> The quick menu area is where some of the often used functions will be.  
    * <code>[***Quick Menu Buttons***]</code> - Read more about the quick menu button functions on the <code>[[***Quick Menu Page***](PandaUI-TopButtons#pandaui---quick-menu---buttons)]</code>.
 
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
-### [<code>Panda Job Cards</code>] - ***A Tabbed Area Showing All Jobs Added.***
-* This is the area which you will be watching a lot because all your jobs added will be stored here. Each panda job you see here is called a job card. Think of them like cards which you can move around in different positions. Cards are just a way for the extension to know the contents inside is separate from other contents. This allows the user to move cards in different positions and drop it in other tabs. By default two tabs are set up and one job card is added for example. You may add, rename or delete tabs when you want. The main tab is permanent and may not be renamed or deleted. I may refer panda job cards as just panda jobs, panda cards or job cards. They all mean the same thing. Each of these cards will represent a panda job with HIT info and stats displayed. On the bottom of the card will be buttons for a user to collect, delete or make it go ham. 
+---
+### [<code>Panda Job Cards</code>]  
+> This is the area which you will be watching a lot because all your jobs added will be stored here. Each panda job you see here is called a job card. Think of them like cards which you can move around in different positions. Cards are just a way for the extension to know the contents inside is separate from other contents. This allows the user to move cards in different positions and drop it in other tabs. By default two tabs are set up and one job card is added for example. You may add, rename or delete tabs when you want. The main tab is permanent and may not be renamed or deleted. I may refer panda job cards as just panda jobs, panda cards or job cards. They all mean the same thing. Each of these cards will represent a panda job with HIT info and stats displayed. On the bottom of the card will be buttons for a user to collect, delete or make it go ham.  
    * <code>[***Working with Tabs***]</code> - Read more about the tabs on the <code>[[***Working with Tabs Page***](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)]</code>
    * <code>[***Adding More Job Cards***]</code> - Read more about adding cards on the <code>[[***Adding More Job Cards Page***](Panda-Cards#adding-more-job-cards---how-to-add-new-job-cards)]</code>
    * <code>[***Listing All Job Cards***]</code> - Read more about listing cards on the <code>[[***Listing All Job Cards Page***](Panda-Cards#listing-all-job-cards---show-all-job-cards-created)]</code>
@@ -32,9 +33,9 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
-### [<code>Status Log Area</code>] - ***Shows Queue Watch, Accepted HITs and Job Statuses.***
-* The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all hits accepted by the extension. The statu log tab shows the current status of each job collecting now.
+---
+### [<code>Status Log Area</code>]  
+> The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all hits accepted by the extension. The statu log tab shows the current status of each job collecting now.  
   * <code>[***Queue Watch***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
   * <code>[***Accepted Tab***]</code> - All the accepted HITs that the extension found will be displayed in this tab. Each accepted hit will show the requester name, group ID, the date/time it was accepted and the title of the HIT. These stats do get saved in the database but are not available to access previous days just yet.
   * <code>[***Status Log***]</code> - This is the tab that will show how the extension is working with each of the jobs. You will see the requester name, pay rate, job mode, number of accepted hits, times it tried to fetch a HIT and the elapsed time it last tried to fetch a HIT. This can really let users understand how each job takes it's turn with the timer. If you stop collecting a job the status will show a purple background and then disappear after a few seconds.
@@ -42,9 +43,9 @@
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-***
-### [<code>Groupings</code>] - ***Groups Jobs for easy collecting.***
-* Groupings are a way for users to group panda jobs together so they can start and stop at once. You can have many groupings with the same jobs too. I like to group HITs that have a low time so I can stop those when I have to step away from my computer. You can also have a group start at a specific time and stop after a certain amount of time has elapsed.
+---
+### [<code>Groupings</code>]  
+> Groupings are a way for users to group panda jobs together so they can start and stop at once. You can have many groupings with the same jobs too. I like to group HITs that have a low time so I can stop those when I have to step away from my computer. You can also have a group start at a specific time and stop after a certain amount of time has elapsed.  
   * <code>[***Creating Groupings***]</code> - The fastest way to create a grouping of jobs collecting now is clicking on the down triangle near the <code>***Groupings***</code> button at the top of the page. It will bring up a submenu. Click the <code>***Create Instantly***</code> button and it will bring up a dialog asking if you want to create a grouping with all the jobs collecting now. Click the <code>***Yes***</code> button and it will be created with a default name and description. If no jobs are collecting it will give an error. You can also click on the <code>***Create By Selection***</code> button which brings up a dialog modal showing all the jobs you have added. From here you can select the jobs with the checkbox on the left side. You can also enter in a name and description. Click the <code>***Save Groupings***</code> button to create the grouping.
   * <code>[***Start/Stop Groupings***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
   * <code>[***Auto Start Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
@@ -52,8 +53,8 @@
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
-### [<code>Timers</code>] - ***How Timers Work***
-* Timers are the most important part of the extension. There are three timers used because of the way MTURK has their PRE limits separate for the panda links, search links and queue links. 1000 milliseconds is usually the best timer value to use so you won't get too many PRE's. The extension does have minimum limits set at 750 milliseconds so it won't go too fast and cause you problems with MTURK. You're responsible for keeping the timers at the correct setting so you don't bombard MTURK servers.
+### [<code>Timers</code>]  
+> Timers are the most important part of the extension. There are three timers used because of the way MTURK has their PRE limits separate for the panda links, search links and queue links. 1000 milliseconds is usually the best timer value to use so you won't get too many PRE's. The extension does have minimum limits set at 750 milliseconds so it won't go too fast and cause you problems with MTURK. You're responsible for keeping the timers at the correct setting so you don't bombard MTURK servers.  
   * <code>[***Panda Timers***]</code> - By default the panda timer is set at 1000 milliseconds which is equal to 1 second. So this means every 1 second the extension goes out to try to fetch a HIT with a panda link. Every panda job you are collecting will take turns with other jobs each timer cycle. So if you have 5 panda jobs collecting it will take 5 seconds to go through each panda link. It's recommended to keep the amount of panda jobs running as low as possible. Having 25 jobs collecting at once might lower your chance of grabbing a good HIT.
   * <code>[***Search Timer***]</code> - By default the search timer is set at 950 milliseconds because the PRE limits seem to be a bit lower than panda links. This is the same timer value used on the SearchCrazy page because search jobs and triggers function the same way. Every search job or trigger will be checked on the MTURK search page for each timer cycle. So this means if you had 400 search jobs or triggers they will be checked every 950 milliseconds. This is very different from they way search jobs used to work in the older script and very different from the panda timer. You may change this value on the PandaCrazy page or SearchCrazy page options.
   * <code>[***Queue Timer***]</code> - By default the queue timer is set at 2000 milliseconds which is about 2 seconds. Every 2 seconds the extension will go to MTURK and grab the HITs you have in your queue so it can show it in the queue watch and have it for reference. Even at 1000 milliseconds it would work fine and not cause PRE's. Usually the extension detects your submitted, returned and abandoned HITs well so this timer doesn't have to be very fast.
@@ -61,7 +62,7 @@
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ***
-### [<code>Import and Export Data</code>] - ***Backup Your Data***
-* 
-  * <code>[***Export Data***]</code> - 
-  * <code>[***Import Data***]</code> - 
+### [<code>Import and Export Data</code>]  
+> Exporting data is a great way to backup your important data or just transfer it to another computer. This extension also allows importing older exported files from the older script from years ago. It's always best to export your data so you won't lose anything.
+  * <code>[***Export Data***]</code> - To export data you click on the down triangle icon near the Jobs button at the top which brings up a submenu. Click on the Export button towards the bottom of the submenu. A dialog modal will display with a checkbox and a button. If you just want to export your data with all options, tabs and search triggers just click on the <code>***Export Your Data To A File***</code> button. This will download the data to a file on your computer with a name starting with PandaCrazyEXP_ and then ending with the date/time. The extension for this file will be a json file. You can bring it up in a text file if you want but you shouldn't edit anything or you might have problems importing it. The checkbox on the dialog is to save your alarm data in the file too. Saving sound data can make your exported files big so if you change any sounds and want to save them then check this checkbox. Usually leaving this unchecked is easiest.
+  * <code>[***Import Data***]</code> - To import data from an exported file you can click on the down triangle icon near the Jobs button at the top which brings up a submenu. Click on the Import button towards the bottom of the submenu. A dialog modal will display with a checkbox, file selection input and and a disabled button. Select a file on your computer with your exported data with the Browser button. The file should start with PandaCrazyEXP_ and has an json extension. You can also import older files created from the old script. Once you select the file the extension will verify the data in the file. If it finds any error it will show an error and you won't be able to import it. If there is no error then the Import Data From File button should be enabled. Click on that button to import your data. All the data you have now will be deleted and replaced with the data in the file so be sure you don't have anything you ndeed. Once your data is loaded into memory the button will change to Importing completed. Click to restart! Once you click on that button it will restart the page and you should see your imported data. Sometimes you just want to load in the alarm sounds and not all your data so if you click on the checkbox it will only delete your alarms and import the sounds from the file. This is a good way of only saving your alarm sounds once and not have to have large files all the time.

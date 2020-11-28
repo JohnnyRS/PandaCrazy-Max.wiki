@@ -24,7 +24,7 @@
   * [Options](PandaUI-Options#pandaui---options)
   * [Groupings](PandaUI#groupings---groups-jobs-for-easy-collecting)
   * [Timers](PandaUI#timers---how-timers-work)
-  * [Card Display](PandaUI-TopButtons#jobs---display-all-jobs-added)
+  * [Card Display](PandaUI-TopButtons#display)
   * [Alarms](PandaUI-Options#alarms-options--)
   * [Import/Export Files](PandaUI#import-and-export-data---backup-your-data)
 * [SearchUI Page](SearchUI#searchcrazy-page---searchui--)
