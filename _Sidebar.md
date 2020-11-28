@@ -43,7 +43,8 @@
 * [External Helpers](External-Helpers#external-helpers--)
   * [Queue Helper Commands](External-Helpers#queue-helper-commands)
   * [Forums and MTURK Buttons](External-Helpers#forums-and-mturk-pages-buttons)
-# Advanced Options
-* [Search Trigger Automation]
-* [Custom Themes]
-* [External Messages]
+# Advanced Topics
+* [Introductions](Advanced-Topics#pandacrazy-max---advanced-topics--)
+* [Search Trigger Automation](Advanced-Topics#search-trigger-automation)
+* [Custom Themes](Advanced-Topics#custom-themes)
+* [External Messages](Advanced-Topics#external-messages)

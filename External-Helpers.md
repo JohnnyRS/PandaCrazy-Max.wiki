@@ -1,5 +1,5 @@
 ## External Helpers - 
-* In the older script there were two helper scripts that made things easier for users when working with the MTURK site. I have now added three helpers that do the same functions inside this extension. One is responsible for handling adding buttons on MTURK pages and MTURK related forums. The second one is responsible for detecting when a user accepts, submits, or returns a HIT. The third deals with helping the user work with hits in their queue. There is also a listener that helps external scripts send messages to the extension.
+> In the older script there were two helper scripts that made things easier for users when working with the MTURK site. I have now added three helpers that do the same functions inside this extension. One is responsible for handling adding buttons on MTURK pages and MTURK related forums. The second one is responsible for detecting when a user accepts, submits, or returns a HIT. The third deals with helping the user work with hits in their queue. There is also a listener that helps external scripts send messages to the extension.
 
 ## Helper Docs: [[Queue Helper Commands](#queue-helper-commands)] [[Forums and MTURK Pages Buttons](#forums-and-mturk-pages-buttons)]
 
