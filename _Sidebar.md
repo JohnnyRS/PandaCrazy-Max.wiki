@@ -9,7 +9,7 @@
   * [Top Menu](PandaUI#top-menu---main-buttons-and-status-displayed)
     * [Buttons](PandaUI-TopButtons#pandaui---top-menu---buttons)
     * [Stats](PandaUI-Stats#pandaui---top-menu---stats)
-  * [Quick Menu](PandaUI#quick-menu---function-buttons-for-quick-access)
+  * [Quick Menu](PandaUI#quick-menu)
     * [Buttons](PandaUI-TopButtons#pandaui---quick-menu---buttons)
   * [Panda Job Cards](PandaUI#panda-job-cards---a-tabbed-area-showing-all-jobs-added)
     * [Working with tabs](Panda-Cards#working-with-tabs---how-tabs-work-with-cards)
@@ -47,4 +47,3 @@
 * [Search Trigger Automation]
 * [Custom Themes]
 * [External Messages]
-* [Custom Alarms]

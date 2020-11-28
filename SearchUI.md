@@ -3,13 +3,14 @@
 
 ## Page Areas: [[Top Menu](#top-menu)] [[Search Trigger Cards](#search-trigger-cards)]
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
 ### [<code>Top Menu</code>]
 > The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. To the right of the top buttons are the stats for the search page. Below the top row are more buttons which lets you control filters, control sorting, add triggers and allow auto accepting of HITs. The background color will be red to show searching is not working and green to show it is now searching.  
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+
 ---
 #### &nbsp;&nbsp; 1. <code>[***Menu Buttons***]</code>  
 > The buttons on this page are are either a regular button or a dropdown button which will show a submenu. The filters and sorting button will show a submenu where you can change how the triggers are shown in the trigger card area.  
