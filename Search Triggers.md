@@ -3,7 +3,7 @@ What are Search Triggers?
 ##### Search triggers are basically the same as the search jobs from the original script. Search triggers are more powerful and there will be 3 types. At this time a user can only add 2 types from the Panda UI. Once the search UI is finished then the 3rd type will be able to be added.
 1. RID Trigger - This is the search job from the original script. It will check for any jobs from a requester and start to collect them. When it first gets added the script will search for any job from the requester on the requester page. After it will only search for HITs from the requester from the mturk search newest page.
 2. GID Trigger - This new search is great for surveys because it searches the group ID on the mturk search newest page and then starts to collect it. When a user starts this search job it will start collecting the panda right away for about 10 seconds. After it will only search on the mturk search newest page.
-3. Custom Trigger - This is the newest search but not available yet. Custom triggers will be able to search for terms in the title or description of a HIT and start collecting them. It can also be limited by the price. There will be limits in place so user queues won't be filled completly with HITs they have no time to finish.
+3. Custom Trigger - This is the newest search but not available yet. Custom triggers will be able to search for words or phrases in the title or description of a HIT and start collecting them. It can also be limited by the price. There will be limits in place so user queues won't be filled completly with HITs they have no time to finish.
 
 ##### The advantages for the new way of searching is:
 * It will be extremely faster than the previous script.

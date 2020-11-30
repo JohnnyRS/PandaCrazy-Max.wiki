@@ -1,5 +1,5 @@
 ## PandaUI - Options
-* There are 3 options in the options sub menu at the top of the page. General options deal with basic functions of the script. Timer options deal with the timer that grabs the MTURK pages looking for hits. Alarm Options deal with what alarms are being sounded and when they sound. You can read about the options set for panda jobs too here.
+* There are 3 options in the options sub menu at the top of the page. General options deal with basic functions of the script. Timer options deal with the timer that grabs the MTURK pages looking for HITs. Alarm Options deal with what alarms are being sounded and when they sound. You can read about the options set for panda jobs too here.
 
 ## Option Details: [[General Options](#general-options)] [[Timer Options](#timer-options)] [[Alarms Options](#alarm-options)] [[Panda Job Options](#panda-job-options)]
 
@@ -9,14 +9,14 @@
 ### [<code>General Options</code>]  
 > These options deal with how the extension operates and looks on this page.
    * <code>[***Show Help Tooltips***]</code> - Shows helpful tooltips for most buttons, stats and important data. Set this to FALSE if you don't need the help from tooltips anymore. There will be some tooltips which will always show for data info to help the user.
-   * <code>[***Disable Queue Watch Color Alert***]</code> - Set this to TRUE if you do not want the background color to change in the queue alert when a hit is close to expiring.
-   * <code>[***Disable Queue Watch Alarm***]</code> - Set this to TRUE if you do not want the alarm to sound when a hit is close to expiring.
+   * <code>[***Disable Queue Watch Color Alert***]</code> - Set this to TRUE if you do not want the background color to change in the queue alert when a HIT is close to expiring.
+   * <code>[***Disable Queue Watch Alarm***]</code> - Set this to TRUE if you do not want the alarm to sound when a HIT is close to expiring.
    * <code>[***Disable Desktop Notifications***]</code> -  Set this to TRUE if you do not want to have notifications shown on your desktop when important events happen in the extension.
    * <code>[***Show Fetch Highlighter on Group ID***]</code> - Set this to FALSE if you do not like the highlighter on the group ID of each job that gets fetched. This was added so users can see how the extension fetches each job individually but some may not like the blinking highlighting.
    * <code>[***Search Job Buttons Create Search Triggers***]</code> - Set this to TRUE if you rather have search triggers created when external search buttons are clicked instead of a search job.
    * <code>[***Disable Captcha Alert***]</code> - Set this to TRUE if you don't get captcha's anymore or if you don't need an alert for it anymore.
    * <code>[***Show Captcha Counter Text***]</code> - Set this to FALSE if you don't need to see the captcha count in the bottom tab area because you don't get captcha's or just don't need it.
-   * <code>[***Captcha Shown After #HITs***]</code> - Set the number of hits that you normally will see a captcha so you can predict your next captcha. This is only useful if you have the captcha counter text shown.
+   * <code>[***Captcha Shown After #HITs***]</code> - Set the number of HITs that you normally will see a captcha so you can predict your next captcha. This is only useful if you have the captcha counter text shown.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 

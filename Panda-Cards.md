@@ -22,7 +22,7 @@
    * [<code>***Add New Job Card***</code>] - To add a new job card you just have to click on the <code>***Add Job***</code> button in the quick menu at the top of the page. There is also an <code>***Add***</code> button in the submenu of the job menu. You may also add jobs from MTURK by clicking on the PCM buttons created on HIT pages. There should also be PCM buttons on MTURK related forums when people post HITs they find. 
    * [<code>***Info Needed to Add***</code>] - Once you click on the <code>***Add Job***</code> button a dialog modal will display with with a required text input box at the top. The text input box accepts any group ID, preview URL, accept URL or panda URL. You may also add search jobs here but it's better to add a search trigger on the SearchCrazy page. To add a search job here you can enter in the requester ID or requester URL and it will automatically create a RID search job.
    * [<code>***Start Collecting***</code>] - The start collecting checkbox will cause the new panda job to start collecting once it is created. If you uncheck it then you will have to push the <code>***Collect***</code> button to start collecting the panda job.
-   * [<code>***Collect Only Once***</code>] - This will limit this job to only collect one hit and then stop. It will not be deleted so if you start collecting again it will only collect another hit and then stop again.
+   * [<code>***Collect Only Once***</code>] - This will limit this job to only collect one HIT and then stop. It will not be deleted so if you start collecting again it will only collect another HIT and then stop again.
    * [<code>***Search Job***</code>] - This will force a panda job into a search job. If you entered in a panda link or group id then the search job created would be a GID search. If you entered in a requester URL or requester ID then a RID search will be created.
    * [<code>***Optional Info***</code>] - The bottom text inputs are not needed but you can fill it in if you have the info so it displays it on the card. Usually the extension will fill everything in if it finds a HIT. You can always add this info later with the <code>***Details***</code> button.
 
@@ -46,7 +46,7 @@
 ---  
 ### [<code>Listing All Job Cards</code>]  
 > If you want to see all the jobs you have created even if they are in different tabs there is an easy way of doing this.
-   * [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search term for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search term. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
+   * [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search word for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search word. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
@@ -64,11 +64,11 @@
 > Sometimes you will see the background of the panda card change colors. Each one means something different. The border of the card may change also. Obviously if you are using a theme these colors may have changed so refer to the theme documents.
    * [<code>***Cyan Color***</code>] - This is the color when the panda job is in normal mode.
    * [<code>***Darker Cyan Color***</code>] - This job is a search job. It can be a RID or GID search job.
-   * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one hit is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
-   * [<code>***Yellow Color***</code>] - This means that a hit has been collected and it will fade back to the normal color in a few seconds.
+   * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one HIT is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
+   * [<code>***Yellow Color***</code>] - This means that a HIT has been collected and it will fade back to the normal color in a few seconds.
    * [<code>***Purple Color***</code>] - This means that you do not have the qualification to this HIT. Maybe it was revoked or you have to qualify for it first.
    * [<code>***Black Color***</code>] - You have been blocked from this HIT or requester. I haven't been able to test this but it should work.
-   * [<code>***Dashed border***</code>] - This hit has been muted so no alarms will be used. Right click on the card to unmute it.
+   * [<code>***Dashed border***</code>] - This HIT has been muted so no alarms will be used. Right click on the card to unmute it.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 

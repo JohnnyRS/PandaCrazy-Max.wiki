@@ -1,8 +1,8 @@
 ## PandaUI - Top Menu - Stats  
-> Under the top menu buttons you will see the stats being displayed. Each stat can be clicked on to toggle through other similar stats.
+> Under the top menu buttons you will see the stats being displayed. Each stat can be clicked on to toggle through other similar stats. You will also see a test that displays if any jobs are collecting or not. Next to that text will be a number showing hoe many jobs are currently collecting. You want to keep this low if at all possible.
 ## Stats: [[Elapsed Time](#elapsed-time)] [[Accepted](#accepted)] [[PRE's](#pres)] [[Panda Jobs](#panda-jobs)] [[Total Earnings](#total-earnings)]  
 
-<br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
 ### [<code>Elapsed Time</code>]  
@@ -12,7 +12,7 @@
    * <code>[***Search Timer set at***]</code> - This will display the current SEARCH timer that the extension is using set up in the timer options. 
    * <code>[***Queue Timer set at***]</code> - This will display the current QUEUE timer that the extension is using set up in the timer options.  
 
-<br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
 ### [<code>Accepted</code>]  
@@ -20,7 +20,7 @@
    * <code>[***Fetched***]</code> - This shows the number of fetches which is when the extension uses a panda link to try to collect a HIT. This number will be larger or equal to the accepted value. 
    * <code>[***Errors***]</code> - If the extension receives any errors from mturk it will display the number of errors it has received here. Should be zero but if mturk is running slow or your connection is slowed down there may be errors.
 
-<br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
 ### [<code>PRE's</code>]  
@@ -28,7 +28,7 @@
    * <code>[***Search PRE's***]</code> - There is a separate PRE counter for search jobs and the triggers on the searchUI. This stat will display the amount of PRE's detected when trying to do a search. This does share PRE's with other scripts that monitor the search page like Hit Finder, Hit forker or Hit Scraper. If this value is too high you may want to change your search timer.
    * <code>[***Total PRE's***]</code> - This will display the total number of PRE's it has received from the panda and search PRE's combined. There is also a queue watch PRE but it doesn't seem to be a problem at this time so it's not counted but it is detected.
 
-<br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
 ### [<code>Panda Jobs</code>]  
@@ -38,7 +38,7 @@
   * <code>[***Returned***]</code> - This shows the detected HITs that has been returned on the mturk page.
   * <code>[***Abandoned***]</code> - This shows the detected abandoned HITs that ran out of time in the queue.  
 
-<br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
 ### [<code>Total Earnings</code>]  
