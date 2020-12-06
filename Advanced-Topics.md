@@ -22,7 +22,8 @@
 
 * Each time you click on the theme buttons it will save the theme you were editing. The theme will also be saved if you click on the Use Current Theme button too. If you close the dialog modal the theme you are editing and current theme may not be saved. Leaving a theme blank will use the default CSS styles. You must click on the Use current Theme to change the current theme. Once a theme is changed you should see the browser flash once and show your new theme. If it doesn't all change you might have to refresh the page.
 
-* The extension allows the user to change many aspects of the interface including colors, sizes, fonts and text for some things. You don't have to change every style in the original CSS file because the theme styles get added to the page which replaces only the styles you change. You shouldn't have to use the !important command for any styles. You may have to use multiple classes or elements to pinpoint which style you want changed. It's best to find a way not to use !important command if at all possible but if all else fails go ahead and use it. Most button text and status text shown can be changed with a CSS variable using the ID name. For example to change the Options Text on the options buttons you would use: --pcm-bPandaOptions: 'New Text Options';  
+* The extension allows the user to change many aspects of the interface including colors, sizes, fonts and text for some things. You don't have to change every style in the original CSS file because the theme styles get added to the page which replaces only the styles you change. You shouldn't have to use the !important command for any styles. You may have to use multiple classes or elements to pinpoint which style you want changed. It's best to find a way not to use !important command if at all possible but if all else fails go ahead and use it. Most button text and status text shown can be changed with a CSS variable using the ID name. For example to change the Options Text on the options buttons you would use:  
+--pcm-bPandaOptions: 'New Text Options';  
 Any of the variables should be placed in a :root element like this:
 ````
   :root {  
@@ -34,9 +35,9 @@ Any of the variables should be placed in a :root element like this:
 <table>
   <thead>
     <tr>
-      <th>Description</th><th>Variable</th><th></th>
-      <th>Description</th><th>Variable</th><th></th>
-      <th>Description</th><th>Variable</th>
+      <th>Description</th><th>Variable Names</th><th></th>
+      <th>Description</th><th>Variable Names</th><th></th>
+      <th>Description</th><th>Variable Names</th>
     </tr>
   </thead>
   <tbody>
