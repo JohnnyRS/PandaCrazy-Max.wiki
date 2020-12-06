@@ -18,6 +18,64 @@
 ### [<code>Custom Themes</code>]
 > This extension allows users to add there own custom themes using CSS. Obviously you should know how to use CSS before even trying to change themes yourself. I also made it so other users could make a theme file and share it with others. The extension allows many changes to how it is displayed and what text is shown on buttons, stats or other important places. I hope this gives the user more freedom to change the way the extension looks to help them work better.  
 
+* Under the options menu you should see a Change Themes submenu button. When you click that there will be a dialog modal shown with a large text box area and 4 buttons on top. These buttons show you the 4 themes that can be saved. You will be able to select any of the 4 themes to use at any time. The textbox area can be used to enter in your own CSS code to be used. Could be very simple with one css style changes or many styles changed which will change the whole look of the user interfaces. For more involved themes it is best to use an external editor to help in the CSS styles. You will be able to load up any CSS file from the browse file button on the bottom. This will only show files with the extension of .css so be sure to name your CSS file with that extension. Once you select a file then Load CSS File should be enabled. Click on that button to show a dialog modal asking if you are sure you want to replace the theme selected with the theme in the loaded file. Click YES and the current theme you have selected will be replaced and saved.
+
+* Each time you click on the theme buttons it will save the theme you were editing. The theme will also be saved if you click on the Use Current Theme button too. If you close the dialog modal the theme you are editing and current theme may not be saved. Leaving a theme blank will use the default CSS styles. You must click on the Use current Theme to change the current theme. Once a theme is changed you should see the browser flash once and show your new theme. If it doesn't all change you might have to refresh the page.
+
+* The extension allows the user to change many aspects of the interface including colors, sizes, fonts and text for some things. You don't have to change every style in the original CSS file because the theme styles get added to the page which replaces only the styles you change. You shouldn't have to use the !important command for any styles. You may have to use multiple classes or elements to pinpoint which style you want changed. It's best to find a way not to use !important command if at all possible but if all else fails go ahead and use it. Most button text and status text shown can be changed with a CSS variable using the ID name. For example to change the Options Text on the options buttons you would use: --pcm-bPandaOptions: 'New Text Options';  
+Any of the variables should be placed in a :root element like this:
+````
+  :root {  
+    --pcm-bPandaOptions: 'New Text Options: ';
+  }
+````
+* If you look at the original CSS file in the code for the extension on github you can see at the top I used some variables to show by example. I may add more variables like this later if I think of something interesting or a user has requested it. I will list the major variables that can be used below. For each variable name below add the -- to represent it as a variable.
+
+<table>
+  <thead>
+    <tr>
+      <th>Description</th><th>Variable</th><th></th>
+      <th>Description</th><th>Variable</th><th></th>
+      <th>Description</th><th>Variable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><sub>Card Detail Button</sub></td>
+      <td><sub><b><u>pcm-detailsButton</u></b></sub></td><td></td>
+      <td><sub>Card Accepted Stat Text</sub></td>
+      <td><sub><b><u>pcm-hitAccepted</u></b></sub></td><td></td>
+      <td><sub>Card Fetched Stat Text</sub></td>
+      <td><sub><b><u>pcm-hitFetched</u></b></sub></td>
+    </tr>
+    <tr>
+      <td><sub>Panda Elapsed Stat</sub></td>
+      <td><sub><b><u>pcm-pandaElapsed</u></b></sub></td><td></td>
+      <td><sub>Total Accepted Stat</sub></td>
+      <td><sub><b><u>pcm-totalAccepted</u></b></sub></td><td></td>
+      <td><sub>Total Panda PRE's Stat</sub></td>
+      <td><sub><b><u>pcm-totalPandaPREs</u></b></sub></td>
+    </tr>
+    <tr>
+      <td><sub>Total Panda Jobs Stat</sub></td>
+      <td><sub><b><u>pcm-totalPandas</u></b></sub></td><td></td>
+      <td><sub>Total Earnings Stat</sub></td>
+      <td><sub><b><u>pcm-totalEarned</u></b></sub></td><td></td>
+      <td><sub>Menu Jobs Button</sub></td>
+      <td><sub><b><u>pcm-bListJobs</u></b></sub></td>
+    </tr>
+    <tr>
+      <td><sub>Menu Display Button</sub></td>
+      <td><sub><b><u>pcm-bCardsDisplay</u></b></sub></td><td></td>
+      <td><sub>Menu groupings Button</sub></td>
+      <td><sub><b><u>pcm-bPandaGroupings</u></b></sub></td><td></td>
+      <td><sub>Menu Options Button</sub></td>
+      <td><sub><b><u>pcm-bPandaOptions</u></b></sub></td>
+    </tr>
+  </tbody>
+</table>
+
+* These are the most common variables but there are more. Any buttons on the panda or search pages can be changed with their ID names as the variable. Most stats shown can be changed like this too.
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
 ---
