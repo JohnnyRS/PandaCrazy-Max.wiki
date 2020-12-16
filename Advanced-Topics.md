@@ -1,7 +1,7 @@
 ## PandaCrazy Max - Advanced Topics -  
 > There are some things that the script can do which will be for more advanced users and this is the section to learn about those. There is also information about the technical details on how things work in the extension for others script writers to use for their projects too.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/> 
 
 ---
 ### [<code>Search Trigger Automation</code>]
@@ -12,11 +12,11 @@
 3. Once those options are setup the way you want then you can allow the extension to start collecting HITs from any custom triggers setup to automate. To do this you click on the Allow Auto button at the top of the page. Once this is on then any HITs that the custom triggers find and have the automation option set to true will create a panda job and start to collect right away. Once it finds the number of HITs allowed to automate it will add all others to the Triggered HITs tab. Any HIT which was automatically collecting will have a green background. From here you can create any panda jobs you want.
 4. Once you submit any HIT that was collected by a custom trigger then it will detect it and will allow another HIT to be automatically collected if it sees any new HIT. This means that it will use the limit number you set to make sure only that amount of HITs will be allowed in your queue. I think this is a good way of making sure you grab HITs quickly but not too quickly that it would cause you to have HITs abandoned due to time running out.  
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Custom Themes</code>]
-> This extension allows users to add there own custom themes using CSS. Obviously you should know how to use CSS before even trying to change themes yourself. I also made it so other users could make a theme file and share it with others. The extension allows many changes to how it is displayed and what text is shown on buttons, stats or other important places. I hope this gives the user more freedom to change the way the extension looks to help them work better.  
+> This extension allows users to add their own custom themes using CSS. Obviously you should know how to use CSS before even trying to change themes yourself. I also made it so other users could make a theme file and share it with others. The extension allows many changes to how it is displayed and what text is shown on buttons, stats or other important places. I hope this gives the user more freedom to change the way the extension looks to help them work better.  
 
 * Under the options menu you should see a Change Themes submenu button. When you click that there will be a dialog modal shown with a large text box area and 4 buttons on top. These buttons show you the 4 themes that can be saved. You will be able to select any of the 4 themes to use at any time. The textbox area can be used to enter in your own CSS code to be used. Could be very simple with one css style changes or many styles changed which will change the whole look of the user interfaces. For more involved themes it is best to use an external editor to help in the CSS styles. You will be able to load up any CSS file from the browse file button on the bottom. This will only show files with the extension of .css so be sure to name your CSS file with that extension. Once you select a file then Load CSS File should be enabled. Click on that button to show a dialog modal asking if you are sure you want to replace the theme selected with the theme in the loaded file. Click YES and the current theme you have selected will be replaced and saved.
 
@@ -77,7 +77,7 @@ Any of the variables should be placed in a :root element like this:
 </table>
 
 * These are the most common variables but there are more. Any buttons on the panda or search pages can be changed with their ID names as the variable. Most stats shown can be changed like this too.
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>External Messages</code>]
