@@ -4,7 +4,7 @@
 <br/><br/><br/><br/><br/>
 ### Panda Job Card Contents: [[Working with Tabs:](#working-with-tabs)] [[Adding Job Cards](#adding-job-cards)] [[Card Buttons and Details](#card-buttons-and-details)] [[Listing All Job Cards](#listing-all-job-cards)] [[Deleting Job Cards](#deleting-job-cards)] [[Card Color Meanings](#card-color-meanings)] [[What About Search Jobs?](#what-about-search-jobs)]
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Working with tabs</code>]  
