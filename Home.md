@@ -1,6 +1,7 @@
 # Panda Crazy Max Home
 
   > This is an extension written in javascript for chrome and Microsoft Edge to help people who are working on MTURK, [Amazon Mechanical Turk](https://worker.mturk.com/), collect HITs so can work on and make money. The full source code is here on Github for anyone to look at and check. You may create your own fork but I can not support or be responsible for any changes you make. It's best to request a change or new feature in the issues area so I can add it in if it's appropriate. The issues area of Github can be used to inform me of bugs also. This wiki should have the full documentation on how the extension will work for new users and advanced users.
+[[images/PCM-Screen1.jpg]]
 
   * You can use these main links to read more documentation or use the sidebar links to find exactly what you need. There is also links to areas of the wiki in the footer at the bottom of the page as well.
     * ##### [[<code>About PandaCrazy Max</code>](#welcome-to-the-pandacrazy-max-wiki)] [[<code>Differences from Original</code>](#major-differences-between-previous-userscript)] [[<code>Quick Start</code>](#quick-start)] [[<code>Privacy Policy</code>](privacy-policy)]
