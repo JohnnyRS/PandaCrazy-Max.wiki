@@ -13,7 +13,7 @@
 6. When a user exports data to a file then that file is the user's responsibility to keep it safe. The creator of this script does not have access to any data, logs or exported file unless the user allows access to the exported file or logs for debugging use.
 7. Data from any forums will only use the specific data for mturk HITs to pass to the extension so it can create panda or search jobs. No other personal information about you on the forums will be used or saved.
 
-## Data Use and Timeframe of Storage:
+## Data Use and time frame of Storage:
 1. The data saved in the browser's database is used to store the HITs the user wants to collect or find. This data will be kept as long as the user keeps it in the extension.
 2. HIT data from MTURK not used by user's saved jobs will be kept for a specific number of days according to the search advanced options. By default this value is 45 days. It also saves any HITs it finds from custom search triggers for a specific number of days according to the search advanced options. By default this value is 10 days.
 3. Any stats being stored for saved jobs will be saved until a user removes that specific job.

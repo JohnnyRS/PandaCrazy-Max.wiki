@@ -6,18 +6,18 @@
 ## Page Areas: [[Top Menu](#top-menu)] [[Quick Menu](#quick-menu)] [[Panda Job Cards](#panda-job-cards)] [[Status Log Area](#status-log-area)]  
 ## PageUI Topics: [[Groupings](#groupings)] [[Timers](#timers)] [[Import and Export Data](#import-and-export-data)]  
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Top Menu</code>]  
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-menu-panda.jpg' width='525'><br><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-status-panda.jpg' width='620'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-menu-panda.jpg' width='525'><br/><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-status-panda.jpg' width='620'></p>
 
 > The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. Under the button row you will see the stats area which shows the stats from the extension. You can click on the text to toggle through a few other stats that you may want to check out.  
    * <code>[***Menu Buttons***]</code> - Read more about the button functions on the <code>[[***PandaUI Top Buttons Page***](PandaUI-TopButtons#pandaui---top-menu---buttons)]</code>.
    * <code>[***Status Row***]</code> - Read more about the different stats for displaying on the <code>[[***PandaUI Stats Page***](PandaUI-Stats#pandaui---top-menu---stats)]</code>.
 
-<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Quick Menu</code>]  
@@ -27,7 +27,7 @@
 > The quick menu area is where some of the often used functions will be.  
    * <code>[***Quick Menu Buttons***]</code> - Read more about the quick menu button functions on the <code>[[***PandaUI Top Buttons Page***](PandaUI-TopButtons#pandaui---quick-menu---buttons)]</code>.
 
-<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Panda Job Cards</code>]  
@@ -43,14 +43,14 @@
    * <code>[***Meaning of Card Colors***]</code> - Read more about the card colors on the <code>[[***Panda Cards Page***](Panda-Cards#card-color-meanings)]</code>
    * <code>[***What About Search Jobs?***]</code> - Read more about the search jobs on the <code>[[***Panda Cards Page***](Panda-Cards#what-about-search-jobs)]</code>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Status Log Area</code>]  
 
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-statusLogs.jpg' width='768'></p>
 
-> The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all HITs accepted by the extension. The statu log tab shows the current status of each job collecting now.  
+> The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all HITs accepted by the extension. The status log tab shows the current status of each job collecting now.  
   * <code>[***Queue Watch***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
   * <code>[***Accepted Tab***]</code> - All the accepted HITs that the extension found will be displayed in this tab. Each accepted HIT will show the requester name, group ID, the date/time it was accepted and the title of the HIT. These stats do get saved in the database but are not available to access previous days just yet.
   * <code>[***Status Log***]</code> - This is the tab that will show how the extension is working with each of the jobs. You will see the requester name, pay rate, job mode, number of accepted HITs, times it tried to fetch a HIT and the elapsed time it last tried to fetch a HIT. This can really let users understand how each job takes it's turn with the timer. If you stop collecting a job the status will show a purple background and then disappear after a few seconds.
@@ -80,6 +80,6 @@
 ### [<code>Import and Export Data</code>]  
 > Exporting data is a great way to backup your important data or just transfer it to another computer. This extension also allows importing older exported files from the older script from years ago. It's always best to export your data so you won't lose anything.
   * <code>[***Export Data***]</code> - To export data you click on the down triangle icon near the <code>***Jobs***</code> button at the top which brings up a submenu. Click on the <code>***Export***</code> button towards the bottom of the submenu. A dialog modal will display with a checkbox and a button. If you just want to export your data with all options, tabs and search triggers just click on the <code>***Export Your Data To A File***</code> button. This will download the data to a file on your computer with a name starting with PandaCrazyEXP_ and then ending with the date/time. The extension for this file will be a json file. You can bring it up in a text file if you want but you shouldn't edit anything or you might have problems importing it. The checkbox on the dialog is to save your alarm data in the file too. Saving sound data can make your exported files big so if you change any sounds and want to save them then check this checkbox. Usually leaving this unchecked is easiest.
-  * <code>[***Import Data***]</code> - To import data from an exported file you can click on the down triangle icon near the <code>***Jobs***</code> button at the top which brings up a submenu. Click on the <code>***Import***</code> button towards the bottom of the submenu. A dialog modal will display with a checkbox, file selection input and a disabled button. Select a file on your computer with your exported data with the <code>***Browse***</code> button. The file should start with PandaCrazyEXP_ and has an json extension. You can also import older files created from the old script. Once you select the file the extension will verify the data in the file. If it finds any error it will show an error and you won't be able to import it. If there is no error, then the <code>***Import Data From File***</code> button should be enabled. Click on that button to import your data. All the data you have now will be deleted and replaced with the data in the file so be sure you don't have anything you ndeed. Once your data is loaded into memory the button will change to Importing completed. Click to restart! Once you click on that button it will restart the page and you should see your imported data. Sometimes you just want to load in the alarm sounds and not all your data so if you click on the checkbox it will only delete your alarms and import the sounds from the file. This is a good way of only saving your alarm sounds once and not have to have large files all the time.
+  * <code>[***Import Data***]</code> - To import data from an exported file you can click on the down triangle icon near the <code>***Jobs***</code> button at the top which brings up a submenu. Click on the <code>***Import***</code> button towards the bottom of the submenu. A dialog modal will display with a checkbox, file selection input and a disabled button. Select a file on your computer with your exported data with the <code>***Browse***</code> button. The file should start with PandaCrazyEXP_ and has an json extension. You can also import older files created from the old script. Once you select the file the extension will verify the data in the file. If it finds any error it will show an error and you won't be able to import it. If there is no error, then the <code>***Import Data From File***</code> button should be enabled. Click on that button to import your data. All the data you have now will be deleted and replaced with the data in the file so be sure you don't have anything you need. Once your data is loaded into memory the button will change to Importing completed. Click to restart! Once you click on that button it will restart the page and you should see your imported data. Sometimes you just want to load in the alarm sounds and not all your data so if you click on the checkbox it will only delete your alarms and import the sounds from the file. This is a good way of only saving your alarm sounds once and not have to have large files all the time.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
