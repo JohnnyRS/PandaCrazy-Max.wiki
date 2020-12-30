@@ -68,10 +68,16 @@
 
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings3.jpg' width='699'></p>
 
-  * <code>[***Start/Stop Groupings***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
-  * <code>[***Auto Start Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
+  * <code>[***Start/Stop Groupings***]</code> - When you click the <code>***Groupings***</code> button or <code>***Start/Stop Groupings***</code> submenu button or <code>***Edit***</code> submenu button then it will show a list of all the groupings you have created in a modal dialog window. To start or stop a grouping you can double click on it and it will change the background color showing that the panda jobs in that grouping are collecting or not collecting now.
+  * <code>[***Edit Groupings***]</code> - Once you are on the Groupings modal dialog you can click the <code>***Edit***</code> button to the right of the name and description of the grouping. This will bring another modal dialog showing the number of jobs in the groupings, name, description, start time, end duration and then the list of all jobs created. The checkboxes to the left will show which jobs are currently in the grouping. You can select or each job you want in the grouping. You can also do a search for a job with the provided text in the title or description of a job. Use the radio buttons to further filter the jobs by search jobs or jobs collecting only once. Once you are done with the edit then click on the <code>***Save Groupings***</code> button.
+  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings2.jpg' width='700'></p>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+* <code>[***Auto Start Groupings***]</code> - You can automatically start a grouping at a specific time and for a set duration.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings4.jpg' width='281'></p>
+
+<br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Timers</code>]  
