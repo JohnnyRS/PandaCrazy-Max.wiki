@@ -61,19 +61,22 @@
 ---
 ### [<code>Groupings</code>]  
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings1.jpg' width='801'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings.jpg' width='264'></p>
 
 > Groupings are a way for users to group panda jobs together so they can start and stop at once. You can have many groupings with the same jobs too. I like to group HITs that have a low time so I can stop those when I have to step away from my computer. You can also have a group start at a specific time and stop after a certain amount of time has elapsed.  
   * <code>[***Creating Groupings***]</code> - The fastest way to create a grouping of jobs collecting now is clicking on the down triangle near the <code>***Groupings***</code> button at the top of the page. It will bring up a submenu. Click the <code>***Create Instantly***</code> button and it will bring up a dialog asking if you want to create a grouping with all the jobs collecting now. Click the <code>***Yes***</code> button and it will be created with a default name and description. If no jobs are collecting it will give an error. You can also click on the <code>***Create By Selection***</code> button which brings up a dialog modal showing all the jobs you have added. From here you can select the jobs with the checkbox on the left side. You can also enter in a name and description. Click the <code>***Save Groupings***</code> button to create the grouping.
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings3.jpg' width='699'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings3.jpg' width='500'></p>
 
   * <code>[***Start/Stop Groupings***]</code> - When you click the <code>***Groupings***</code> button or <code>***Start/Stop Groupings***</code> submenu button or <code>***Edit***</code> submenu button then it will show a list of all the groupings you have created in a modal dialog window. To start or stop a grouping you can double click on it and it will change the background color showing that the panda jobs in that grouping are collecting or not collecting now.
+  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings1.jpg' width='700'></p>
+
   * <code>[***Edit Groupings***]</code> - Once you are on the Groupings modal dialog you can click the <code>***Edit***</code> button to the right of the name and description of the grouping. This will bring another modal dialog showing the number of jobs in the groupings, name, description, start time, end duration and then the list of all jobs created. The checkboxes to the left will show which jobs are currently in the grouping. You can select or each job you want in the grouping. You can also do a search for a job with the provided text in the title or description of a job. Use the radio buttons to further filter the jobs by search jobs or jobs collecting only once. Once you are done with the edit then click on the <code>***Save Groupings***</code> button.
   
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings2.jpg' width='700'></p>
 
-* <code>[***Auto Start Groupings***]</code> - You can automatically start a grouping at a specific time and for a set duration.
+* <code>[***Auto Start Groupings***]</code> - You can automatically start a grouping at a specific time and for a set duration. In the Edit groupings modal dialog you can set the start time by clicking on the text input which will show you an easy way of choosing a time you like. Then you have to set a duration that the jobs will continue collecting. Enter in the number of hours and minutes in the text inputs. The grouping will start at this time every day and end after the hours and minutes has past.
 
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings4.jpg' width='281'></p>
 
