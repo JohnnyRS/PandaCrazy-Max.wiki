@@ -56,12 +56,18 @@
   * <code>[***Status Log***]</code> - This is the tab that will show how the extension is working with each of the jobs. You will see the requester name, pay rate, job mode, number of accepted HITs, times it tried to fetch a HIT and the elapsed time it last tried to fetch a HIT. This can really let users understand how each job takes it's turn with the timer. If you stop collecting a job the status will show a purple background and then disappear after a few seconds.
   * <code>[***Captcha Count***]</code> - This shows a counter to the next captcha for users who still see captcha's. This counter can be changed in the options but by default it is at 35. This only helps the user know when a captcha may appear but it can sometimes be hard to predict. You can turn off this text in the general options if you don't need it or don't see captcha's.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Groupings</code>]  
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings1.jpg' width='801'></p>
+
 > Groupings are a way for users to group panda jobs together so they can start and stop at once. You can have many groupings with the same jobs too. I like to group HITs that have a low time so I can stop those when I have to step away from my computer. You can also have a group start at a specific time and stop after a certain amount of time has elapsed.  
   * <code>[***Creating Groupings***]</code> - The fastest way to create a grouping of jobs collecting now is clicking on the down triangle near the <code>***Groupings***</code> button at the top of the page. It will bring up a submenu. Click the <code>***Create Instantly***</code> button and it will bring up a dialog asking if you want to create a grouping with all the jobs collecting now. Click the <code>***Yes***</code> button and it will be created with a default name and description. If no jobs are collecting it will give an error. You can also click on the <code>***Create By Selection***</code> button which brings up a dialog modal showing all the jobs you have added. From here you can select the jobs with the checkbox on the left side. You can also enter in a name and description. Click the <code>***Save Groupings***</code> button to create the grouping.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings3.jpg' width='699'></p>
+
   * <code>[***Start/Stop Groupings***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
   * <code>[***Auto Start Groupings***]</code> - All the accepted HITs that the extension found will be displayed in this tab.
 
