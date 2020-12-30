@@ -48,12 +48,18 @@
 ---
 ### [<code>Status Log Area</code>]  
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-statusLogs.jpg' width='768'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-QueueWatch.jpg' width='650'></p>
 
 > The bottom area of this page shows the Queue Watch which is probably going to be very useful for you so it is shown by default. There is also an accepted tab showing all HITs accepted by the extension. The status log tab shows the current status of each job collecting now.  
-  * <code>[***Queue Watch***]</code> - This tab is shown by default because it is the most useful out of all the tabs.
+  * <code>[***Queue Watch***]</code> - This tab is shown by default because it is the most useful out of all the tabs. It will show the requester name, pay, time left, description and then will have two links after. The return link will bring up a modal dialog asking if you really want to return the HIT and then will return the HIT. The continue work link will open up a window so you can work on that HIT.
   * <code>[***Accepted Tab***]</code> - All the accepted HITs that the extension found will be displayed in this tab. Each accepted HIT will show the requester name, group ID, the date/time it was accepted and the title of the HIT. These stats do get saved in the database but are not available to access previous days just yet.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-AcceptedLog.jpg' width='500'></p>
+
   * <code>[***Status Log***]</code> - This is the tab that will show how the extension is working with each of the jobs. You will see the requester name, pay rate, job mode, number of accepted HITs, times it tried to fetch a HIT and the elapsed time it last tried to fetch a HIT. This can really let users understand how each job takes it's turn with the timer. If you stop collecting a job the status will show a purple background and then disappear after a few seconds.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-StatusLog.jpg' width='500'></p>
+
   * <code>[***Captcha Count***]</code> - This shows a counter to the next captcha for users who still see captcha's. This counter can be changed in the options but by default it is at 35. This only helps the user know when a captcha may appear but it can sometimes be hard to predict. You can turn off this text in the general options if you don't need it or don't see captcha's.
 
 <br/><br/><br/><br/><br/><br/>
