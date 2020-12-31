@@ -49,17 +49,23 @@
 ## Hit weights removed
 > Weights are no longer needed due to the search job changes. Weights were a way to have a rare HIT skip their turns to give other jobs more chances to grab a HIT. This can be done with a GID, Group ID Search, job and it won't affect the other panda jobs.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 # Quick Start.  
 
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Start1.gif' width='600'></p>
+
 1. This will be a quick start for any new users to get collecting HITs as soon as possible. Once you have the extension installed you should see an icon on the extension bar that have the letters 'PC MAX' on it. Click on that icon and then click on the <code>***Start PandaCrazy***</code>*** button. It should open up a page for you with many buttons at the top. In the middle you will see a tab area where there should be one panda job shown for an example. At the bottom shows your HITs in MTURK queue.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Start2.gif' width='500'></p>
 
 2. If you have a HIT you want to collect then you can either copy that link or get the group ID. To add it to the panda job area just click on the <code>***Add Job***</code> button at the top. When the dialog modal opens up all you have to do is paste the link or group ID to the top text input area. Then click on the <code>***Add new Panda Info***</code> button on the bottom. You should now see your new panda job in the middle area. No jobs are working until you press the <code>***Collect***</code> button on the panda job card. So press that <code>***Collect***</code> button and let it try to collect any HITs it finds. If it finds a HIT you will see it the queue watch on the bottom.
 
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Start3.gif' width='500'></p>
+
 3. Now that you have a HIT in your queue you can either go to MTURK page and start working on that HIT or click on the Continue Work link to the right of the HIT info in the queue watch. This will open up a window where you can complete the HIT and submit it.
 
-4. That was the quick steps to get you started to collect HITs. You may delete the HIT that was added by example by clicking on the <code>***X***</code> button on the panda job card. For more functions the extension can do please click on the documentation links on the sidebar or footer area of this page. There is a lot more this extension can do for you and you have many options that can be changed to fir your style of work.
+4. That was the quick steps to get you started to collect HITs. You may delete the HIT that was added by example by clicking on the <code>***X***</code> button on the panda job card. For more functions the extension can do please click on the documentation links on the sidebar or footer area of this page. There is a lot more this extension can do for you and you have many options that can be changed to fit your style of work.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 

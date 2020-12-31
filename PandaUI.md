@@ -95,7 +95,7 @@
   * <code>[***Search Timer***]</code> - By default the search timer is set at 950 milliseconds because the PRE limits seem to be a bit lower than panda links. This is the same timer value used on the SearchCrazy page because search jobs and triggers function the same way. Every search job or trigger will be checked on the MTURK search page for each timer cycle. So this means if you had 400 search jobs or triggers they will be checked every 950 milliseconds. This is very different from they way search jobs used to work in the older script and very different from the panda timer. You may change this value on the PandaCrazy page or SearchCrazy page options.
   * <code>[***Queue Timer***]</code> - By default the queue timer is set at 2000 milliseconds which is about 2 seconds. Every 2 seconds the extension will go to MTURK and grab the HITs you have in your queue so it can show it in the queue watch and have it for reference. Even at 1000 milliseconds it would work fine and not cause PRE's. Usually the extension detects your submitted, returned and abandoned HITs well so this timer doesn't have to be very fast.
   
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Import and Export Data</code>]  
