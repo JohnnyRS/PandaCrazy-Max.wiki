@@ -19,7 +19,7 @@
 <br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIJobs.jpg' align='left' width='90'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIJobs.jpg' align='left' width='110'>  
 
 ### [<code>Jobs</code>] 
 
@@ -39,13 +39,16 @@
 ### [<code>Display</code>]
 > Clicking on this button will reset the card display to normal. There are three ways for job details to be displayed in a card. Click the down triangle icon to show the submenu with the following actions:
    * [<code>***Normal***</code>] - The normal way shows the Requester Name, Group ID, Price, Title and stats. The stats shown are the amount of HITs accepted and the amount of tries it made to fetch those HITs. Normal buttons displayed on the bottom.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisplayNormal.jpg' width='550'></p>
    * [<code>***Minimal Info***</code>] - This shows the Requester Name, Group ID and the stats. Normal buttons displayed on the bottom.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisplayMin.jpg' width='550'></p>
    * [<code>***One Line Info***</code>] - This will only show the Requester Name and then the Normal buttons on the right with just one letter. C = Collect, H = GoHam, D = Details, X = Delete. Clicking on the card will toggle between displaying the stats and the requester name.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisplayOneLine.jpg' width='550'></p>
 
 <br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIGroupings.jpg' align='left' width='165'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIGroupings.jpg' align='left' width='180'>  
 
 ### [<code>Groupings</code>]
 > Start and stop a group of panda jobs manually or at a certain time. A grouping can be turned off after a certain time also. Click the down triangle icon to show the submenu with the following actions:
@@ -57,7 +60,7 @@
 <br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUITimers.jpg' align='left' width='180'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUITimers.jpg' align='left' width='198'>  
 
 ### [<code>Timer Numbers</code>]
 > There are three different timers that is set in options and these buttons correspond to each timer. Usually the higher the button number the higher the timer will be or you can have it set up differently. These buttons are here for easy access to change the timer when you are getting too many PRE's.
@@ -70,7 +73,7 @@
 <br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIOptions.jpg' align='left' width='110'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIOptions.jpg' align='left' width='120'>  
 
 ### [<code>Options</code>]
 > This button will show the general options that you can change. Click the down triangle icon to show the submenu with the following actions:
@@ -101,7 +104,7 @@
 * ##### [<code>Reset Timer</code>]  
 > This button will reset the timer value to the normal timer value which is set in the timer options. This is used mostly when you have to increase or add to the timer due to a lot of PRE's being added and then have to reset it back. It's probably better to use the 3 buttons at top to change the current timer value to different settings rather than having to reset it all the time. Just set the second and third timers to a higher value from the main and use them at relevant times.
 
-* ##### [<code>List Jobs</code>]  
+* ##### [<code>Search Jobs</code>]  
 > This button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. This function is the same as the clicking the <code>***Jobs***</code> button at the top.
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  

@@ -9,7 +9,7 @@
 ---
 ### [<code>Working with tabs</code>]  
 > In the Panda Jobs area you will see that cards can be separated into tabs. By default there are two tabs created. The Main tab is permanent and can not be renamed or deleted. The 2nd tab is there for an example by showing you can organize daily jobs into a tab. You may delete or rename this tab to what you want. You can also add any new tabs you would like. Cards can also be moved to a different with drag and drop.
-   * [<code>***Add New Tab***</code>] - The <code>***+***</code> on the right of all the tabs is the button for adding a new tab. When you click on the button a dialog modal will show up with a text input where you can type in the new title of the tab. You can also keep the provided tab name with a unique number at the end. When you are satisfied just click on the <code>***Add Tab***</code> button.
+   * [<code>***Add New Tab***</code>] - The <code>***+***</code> on the right of all the tabs is the button for adding a new tab. When you click on the button, a dialog modal will show up with a text input where you can type in the new title of the tab. You can also keep the provided tab name with a unique number at the end. When you are satisfied just click on the <code>***Add Tab***</code> button.
    * [<code>***Delete a Tab***</code>] - Delete any tab by clicking on the red X on the right side of the tab you want deleted. This will bring a dialog with a question for you to answer. If you are sure you want to delete the tab click on the <code>***Yes***</code> button. Any other button clicked will not create the tab and close the dialog modal.
    * [<code>***Rename a Tab***</code>] - Right click on the tab you want to rename and it will show a dialog modal for you to enter the new name. Type in the new name in the text input provided and then click on the <code>***Rename Tab***</code> button.
    * [<code>***Moving Cards to a Tab***</code>] - To move a tab around all you have to do is click and hold mouse button on the card and then drag it to the position you want. Once it is in the position you want then let go of the mouse button and it should drop in place. You can also drag and drop a card to any of the tabs at the top which will drop the card to the tab and add it to the end of the cards.
@@ -19,6 +19,9 @@
 ---
 ### [<code>Adding Job Cards</code>]  
 > Job cards represent a panda link. You will be able to see all the data of the HIT on the card. There are a few ways of adding jobs to the extension.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-AddJobs.jpg' width='550'></p>
+
    * [<code>***Add New Job Card***</code>] - To add a new job card you just have to click on the <code>***Add Job***</code> button in the quick menu at the top of the page. There is also an <code>***Add***</code> button in the submenu of the job menu. You may also add jobs from MTURK by clicking on the PCM buttons created on HIT pages. There should also be PCM buttons on MTURK related forums when people post HITs they find. 
    * [<code>***Info Needed to Add***</code>] - Once you click on the <code>***Add Job***</code> button a dialog modal will display with with a required text input box at the top. The text input box accepts any group ID, preview URL, accept URL or panda URL. You may also add search jobs here but it's better to add a search trigger on the SearchCrazy page. To add a search job here you can enter in the requester ID or requester URL and it will automatically create a RID search job.
    * [<code>***Start Collecting***</code>] - The start collecting checkbox will cause the new panda job to start collecting once it is created. If you uncheck it then you will have to push the <code>***Collect***</code> button to start collecting the panda job.
@@ -31,6 +34,9 @@
 ---
 ### [<code>Card Buttons and Details</code>]  
 > When you create a job card it will not start collecting unless you tell it to do that. The buttons on the card have a few ways of interacting with it and can change how it is being collected. The requester Name, ID or your friendly name will be displayed at the top of the card. Usually the extension will grab this if it finds a HIT. You can always change this in the Details modal. The Group ID is shown on the top right in a shortened form. Click on the ID to copy the preview URL. Double click on the ID to open up a new window with the preview page for this HIT.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaCard.jpg' width='550'></p>
+
    * [<code>***Collect Button***</code>] - This button will cause the extension to start collecting HITs if any are found. It uses a panda link with the group ID to grab any HITs. The button turns green to show it is collecting.
    * [<code>***GoHam Button***</code>] - This button will cause the extension to ignore every other job that is collecting and only collect this job. This will also change the timer used to the GoHam timer which is usually a bit faster. The button will turn green to show it's in GoHam mode and all other <code>***GoHam***</code> buttons will turn grey.
    * [<code>***Delayed GoHam Mode***</code>] - Click and hold the <code>***GoHam***</code> button for a second to put the job in delayed GoHam mode. This button will turn blue to show this mode is on. This mode will automatically go into GoHam mode when a HIT is found. After a specified time in the timer options it will go back to normal mode and allow all other jobs to collect again. By default the amount of time is 6 seconds. This allows a better chance of grabbing any HITs found. Every time it finds a HIT it will reset this time until it finds no HITs in the specified time.
