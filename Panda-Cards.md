@@ -66,7 +66,7 @@
    * [<code>***Delete From Job Listings***</code>] - One way of deleting multiple card fast and easy would be from the job listings dialog modal by clicking on the <code>***Jobs***</code> button at the top. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastest way of deleting in some instances.**)
    * [<code>***Delete Multiple Cards***</code>] - A quick way of deleting multiple cards is by pushing the [CTRL] key while clicking on a card. This will select the card by changing the delete button's background color to red. Do this with every card you want deleted. Click on any of the delete boxes in red to delete all the selected cards. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. If you want to unselect a card then just push the [CTRL] key while clicking on the card again. You can also unselect all jobs by pushing the [ALT] key while clicking on any card. There is also an <code>***Unselect All***</code> button on the delete dialog.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/>
 
 ---  
 ### [<code>Card Color Meanings</code>]  
@@ -75,11 +75,15 @@
    * [<code>***Darker Cyan Color***</code>] - This job is a search job. It can be a RID or GID search job.
    * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one HIT is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
    * [<code>***Yellow Color***</code>] - This means that a HIT has been collected and it will fade back to the normal color in a few seconds.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardCollected.jpg' width='550'></p>
    * [<code>***Purple Color***</code>] - This means that you do not have the qualification to this HIT. Maybe it was revoked or you have to qualify for it first.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardNoQual.jpg' width='222'></p>
    * [<code>***Black Color***</code>] - You have been blocked from this HIT or requester. I haven't been able to test this but it should work.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardBlocked.jpg' width='222'></p>
    * [<code>***Dashed border***</code>] - This HIT has been muted so no alarms will be used. Right click on the card to unmute it.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardMuted.jpg' width='222'></p>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/> 
 
 ---  
 ### [<code>What About Search Jobs?</code>]  
