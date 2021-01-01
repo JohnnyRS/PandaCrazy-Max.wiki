@@ -74,8 +74,9 @@
    * [<code>***Cyan Color***</code>] - This is the color when the panda job is in normal mode.
    * [<code>***Darker Cyan Color***</code>] - This job is a search job. It can be a RID or GID search job.
    * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one HIT is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
-   * [<code>***Yellow Color***</code>] - This means that a HIT has been collected and it will fade back to the normal color in a few seconds.
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardCollected.jpg' width='550'></p>
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardLimited.jpg' width='222'></p>
+  * [<code>***Yellow Color***</code>] - This means that a HIT has been collected and it will fade back to the normal color in a few seconds.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardCollected.jpg' width='222'></p>
    * [<code>***Purple Color***</code>] - This means that you do not have the qualification to this HIT. Maybe it was revoked or you have to qualify for it first.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardNoQual.jpg' width='222'></p>
    * [<code>***Black Color***</code>] - You have been blocked from this HIT or requester. I haven't been able to test this but it should work.
