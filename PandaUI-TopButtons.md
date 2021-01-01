@@ -9,7 +9,7 @@
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ---
-### [<code>Vol:</code>]
+### [<code>Vol:</code>] <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings2.jpg' width='700'>
 > The volume button will show the volume slider vertically by default. You can move the slider handle to the volume setting you want for the alarms. The volume setting will be saved for future times you open up this page.
 
 <br/><br/><br/><br/><br/><br/><br/>
