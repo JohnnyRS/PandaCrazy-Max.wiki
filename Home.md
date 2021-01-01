@@ -67,7 +67,7 @@
 
 4. That was the quick steps to get you started to collect HITs. You may delete the HIT that was added by example by clicking on the <code>***X***</code> button on the panda job card. For more functions the extension can do please click on the documentation links on the sidebar or footer area of this page. There is a lot more this extension can do for you and you have many options that can be changed to fit your style of work.
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DeleteJob.jpg' width='550'></p>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DeleteJob.gif' width='550'></p>  
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 

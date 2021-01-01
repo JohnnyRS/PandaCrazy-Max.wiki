@@ -35,7 +35,7 @@
 ### [<code>Card Buttons and Details</code>]  
 > When you create a job card it will not start collecting unless you tell it to do that. The buttons on the card have a few ways of interacting with it and can change how it is being collected. The requester Name, ID or your friendly name will be displayed at the top of the card. Usually the extension will grab this if it finds a HIT. You can always change this in the Details modal. The Group ID is shown on the top right in a shortened form. Click on the ID to copy the preview URL. Double click on the ID to open up a new window with the preview page for this HIT.
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaCard.jpg' width='550'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaCard.jpg' width='224'></p>
 
    * [<code>***Collect Button***</code>] - This button will cause the extension to start collecting HITs if any are found. It uses a panda link with the group ID to grab any HITs. The button turns green to show it is collecting.
    * [<code>***GoHam Button***</code>] - This button will cause the extension to ignore every other job that is collecting and only collect this job. This will also change the timer used to the GoHam timer which is usually a bit faster. The button will turn green to show it's in GoHam mode and all other <code>***GoHam***</code> buttons will turn grey.
@@ -43,6 +43,9 @@
    * [<code>***Details Button***</code>] - This is the place for you to change the details and options for this HIT. To read more about the options go to <code>[[***Job Card Details Page***]()]</code>
    * [<code>***Delete Button***</code>] - The <code>***X***</code> button will delete the job card with all the data and stats.
    * [<code>***Disable A Job Card***</code>] - You can now disable a panda job by clicking and holding the <code>***Collect***</code> button for a second. The button will change the text to -Disabled- on the button to show it is disabled. This is useful if you need to quickly disable a job that was created by a search job/trigger. To enable a panda job just click and hold the <code>***-Disabled-***</code> button and it should change back to the <code>***Collect***</code> button. You will also see search jobs on the pandaUI page with the <code>***-Disabled-***</code> button which just shows that it's not searching.
+
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisableJob.gif' width='550'></p>
+
    * [<code>***Search Job Functions***</code>] - Search jobs do things differently in this extension. I recommend to move search jobs to the SearchCrazy page and convert them to search triggers instead. Search jobs are all Disabled at first. Click on the <code>***-Disabled-***</code> button to enable the search job.
       * If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
       * If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
