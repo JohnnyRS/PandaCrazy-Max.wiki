@@ -32,7 +32,7 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIDisplay.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIDisplay.jpg' align='left' width='160'>  
 
 ### [<code>Display</code>]
 > Clicking on this button will reset the card display to normal. There are three ways for job details to be displayed in a card. Click the down triangle icon to show the submenu with the following actions:
@@ -43,7 +43,7 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIGroupings.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIGroupings.jpg' align='left' width='160'>  
 
 ### [<code>Groupings</code>]
 > Start and stop a group of panda jobs manually or at a certain time. A grouping can be turned off after a certain time also. Click the down triangle icon to show the submenu with the following actions:
@@ -55,7 +55,7 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUITimers.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUITimers.jpg' align='left' width='160'>  
 
 ### [<code>Timer Numbers</code>]
 > There are three different timers that is set in options and these buttons correspond to each timer. Usually the higher the button number the higher the timer will be or you can have it set up differently. These buttons are here for easy access to change the timer when you are getting too many PRE's.
@@ -68,7 +68,7 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIOptions.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIOptions.jpg' align='left' width='130'>  
 
 ### [<code>Options</code>]
 > This button will show the general options that you can change. Click the down triangle icon to show the submenu with the following actions:
