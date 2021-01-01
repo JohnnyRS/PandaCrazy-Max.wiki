@@ -9,14 +9,20 @@
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ---
-### [<code>Vol:</code>] <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Groupings2.jpg' width='700'>
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIVol.jpg' align='left' width='30'>  
+
+### [<code>Vol:</code>] 
 > The volume button will show the volume slider vertically by default. You can move the slider handle to the volume setting you want for the alarms. The volume setting will be saved for future times you open up this page.
 
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
-### [<code>Jobs</code>]
-> The Jobs button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. Click the down triangle icon to show the submenu with the following actions:
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIJobs.jpg' align='left' width='100'>  
+
+### [<code>Jobs</code>] 
+
+> The Jobs button will open up a dialog modal where it shows all the jobs you have created. This is where you can search for jobs so you can delete or start to collect. Click the down triangle icon to show the submenu with the following actions:  
+  
    * [<code>***Add***</code>] - Add panda or search jobs here. 
    * [<code>***Stop All***</code>] - Stop all jobs. This will stop any jobs in any of the tabs.
    * [<code>***Search Jobs***</code>] - Display All Jobs Created. Does the same thing as clicking on the <code>***jobs***</code> button above.
@@ -26,6 +32,8 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIDisplay.jpg' align='left' width='100'>  
+
 ### [<code>Display</code>]
 > Clicking on this button will reset the card display to normal. There are three ways for job details to be displayed in a card. Click the down triangle icon to show the submenu with the following actions:
    * [<code>***Normal***</code>] - The normal way shows the Requester Name, Group ID, Price, Title and stats. The stats shown are the amount of HITs accepted and the amount of tries it made to fetch those HITs. Normal buttons displayed on the bottom.
@@ -35,6 +43,8 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIGroupings.jpg' align='left' width='100'>  
+
 ### [<code>Groupings</code>]
 > Start and stop a group of panda jobs manually or at a certain time. A grouping can be turned off after a certain time also. Click the down triangle icon to show the submenu with the following actions:
   * [<code>***Start/Stop***</code>] - Display all the groupings you have created so you can start, stop or edit the groupings.
@@ -45,6 +55,8 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUITimers.jpg' align='left' width='100'>  
+
 ### [<code>Timer Numbers</code>]
 > There are three different timers that is set in options and these buttons correspond to each timer. Usually the higher the button number the higher the timer will be or you can have it set up differently. These buttons are here for easy access to change the timer when you are getting too many PRE's.
   * [<code>***Edit Timers***</code>] - Edit your timer options. This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.
@@ -56,6 +68,8 @@
 <br/><br/><br/><br/><br/><br/><br/>
 
 ---
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaUIOptions.jpg' align='left' width='100'>  
+
 ### [<code>Options</code>]
 > This button will show the general options that you can change. Click the down triangle icon to show the submenu with the following actions:
   * [<code>***General***</code>] - Here you can change the general options for the pandaUI page. Read more detail about the options in the [[PandaUI Options Page](PandaUI-Options#general-options)].
