@@ -48,7 +48,10 @@
 
    * [<code>***Search Job Functions***</code>] - Search jobs do things differently in this extension. I recommend to move search jobs to the SearchCrazy page and convert them to search triggers instead. Search jobs are all Disabled at first. Click on the <code>***-Disabled-***</code> button to enable the search job.
       * If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchGidJob.jpg' width='222'></p>  
+
       * If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchJob.jpg' width='222'></p>  
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
 
@@ -72,15 +75,23 @@
 ### [<code>Card Color Meanings</code>]  
 > Sometimes you will see the background of the panda card change colors. Each one means something different. The border of the card may change also. Obviously if you are using a theme these colors may have changed so refer to the theme documents.
    * [<code>***Cyan Color***</code>] - This is the color when the panda job is in normal mode.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaCard.jpg' width='224'></p>  
+
    * [<code>***Darker Cyan Color***</code>] - This job is a search job. It can be a RID or GID search job.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchJob.jpg' width='222'></p>  
+
    * [<code>***Red Color***</code>] - This means that the collecting of this job has stopped because of a limit the user has set. If the only once option is set then this color will show when one HIT is accepted. The color will fade back to the normal color in a few seconds. If you set other limits then it will stay this color until the limit restriction is no longer true.
- <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardLimited.jpg' width='222'></p>
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardLimited.jpg' width='222'></p>  
+
   * [<code>***Yellow Color***</code>] - This means that a HIT has been collected and it will fade back to the normal color in a few seconds.
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardCollected.jpg' width='222'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardCollected.jpg' width='222'></p>  
+
    * [<code>***Purple Color***</code>] - This means that you do not have the qualification to this HIT. Maybe it was revoked or you have to qualify for it first.
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardNoQual.jpg' width='222'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardNoQual.jpg' width='222'></p>  
+
    * [<code>***Black Color***</code>] - You have been blocked from this HIT or requester. I haven't been able to test this but it should work.
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardBlocked.jpg' width='222'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardBlocked.jpg' width='222'></p>  
+
    * [<code>***Dashed border***</code>] - This HIT has been muted so no alarms will be used. Right click on the card to unmute it.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardMuted.jpg' width='222'></p>
 
