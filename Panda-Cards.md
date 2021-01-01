@@ -47,20 +47,20 @@
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisableJob.gif' width='550'></p>
 
    * [<code>***Search Job Functions***</code>] - Search jobs do things differently in this extension. I recommend to move search jobs to the SearchCrazy page and convert them to search triggers instead. Search jobs are all Disabled at first. Click on the <code>***-Disabled-***</code> button to enable the search job.
-      * If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
+   1. If it is a GID search then it will start to collect first by using a panda link for a specified amount of time. The button will change the text to -Collecting-. By default this should be 12 seconds. If it finds any HITs it will create a panda job and reset the collection time. If no HITs are found in the collection time then it starts to search on the search page the same way a search trigger functions. To disable the search job click on the <code>***-Collecting-***</code> or <code>***-Searching-***</code> job and the button will change to -Disabled-.  
  <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchGidJob.jpg' width='222'></p>  
 
-      * If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
+   2. If it is a RID search then it will check the requester page first to see if there are any HITs already available. If no HITs are available then it starts to search the same way as a search trigger. To disable the search job click on the <code>***-Searching-***</code> job and the button will change to -Disabled-.
  <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchJob.jpg' width='222'></p>  
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/>
 
 ---  
 ### [<code>Listing All Job Cards</code>]  
 > If you want to see all the jobs you have created even if they are in different tabs there is an easy way of doing this.
    * [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search word for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search word. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/>
 
 ---  
 ### [<code>Deleting Job Cards</code>]  
