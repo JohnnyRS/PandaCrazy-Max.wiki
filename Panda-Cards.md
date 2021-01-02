@@ -1,5 +1,8 @@
 ## PandaUI - Panda Job Cards
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaJobCards.gif' width='500'></p>
+
 > This is the area which you will be watching a lot because all your jobs added will be stored here. Each panda job you see here is called a job card. Think of them like cards which you can move around in different positions. Cards are just a way for the extension to know the contents inside is separate from other contents. This allows the user to move cards in different positions and drop it in other tabs. By default two tabs are set up and one job card is added for example. You may add, rename or delete tabs when you want. The main tab is permanent and may not be renamed or deleted. I may refer panda job cards as just panda jobs, panda cards or job cards. They all mean the same thing. Each of these cards will represent a panda job with HIT info and stats displayed. On the bottom of the card will be buttons for a user to collect, delete or make it go ham.  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardMoving.gif' width='550'></p>
 
 <br/><br/><br/><br/><br/>
 ### Panda Job Card Contents: [[Working with Tabs:](#working-with-tabs)] [[Adding Job Cards](#adding-job-cards)] [[Card Buttons and Details](#card-buttons-and-details)] [[Listing All Job Cards](#listing-all-job-cards)] [[Deleting Job Cards](#deleting-job-cards)] [[Card Color Meanings](#card-color-meanings)] [[What About Search Jobs?](#what-about-search-jobs)]
@@ -9,10 +12,19 @@
 ---
 ### [<code>Working with tabs</code>]  
 > In the Panda Jobs area you will see that cards can be separated into tabs. By default there are two tabs created. The Main tab is permanent and can not be renamed or deleted. The 2nd tab is there for an example by showing you can organize daily jobs into a tab. You may delete or rename this tab to what you want. You can also add any new tabs you would like. Cards can also be moved to a different with drag and drop.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Tabs.jpg' width='250'></p>
+
    * [<code>***Add New Tab***</code>] - The <code>***+***</code> on the right of all the tabs is the button for adding a new tab. When you click on the button, a dialog modal will show up with a text input where you can type in the new title of the tab. You can also keep the provided tab name with a unique number at the end. When you are satisfied just click on the <code>***Add Tab***</code> button.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TabAdd.jpg' width='500'></p>
+
    * [<code>***Delete a Tab***</code>] - Delete any tab by clicking on the red X on the right side of the tab you want deleted. This will bring a dialog with a question for you to answer. If you are sure you want to delete the tab click on the <code>***Yes***</code> button. Any other button clicked will not create the tab and close the dialog modal.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TabDelete.jpg' width='500'></p>
+
    * [<code>***Rename a Tab***</code>] - Right click on the tab you want to rename and it will show a dialog modal for you to enter the new name. Type in the new name in the text input provided and then click on the <code>***Rename Tab***</code> button.
-   * [<code>***Moving Cards to a Tab***</code>] - To move a tab around all you have to do is click and hold mouse button on the card and then drag it to the position you want. Once it is in the position you want then let go of the mouse button and it should drop in place. You can also drag and drop a card to any of the tabs at the top which will drop the card to the tab and add it to the end of the cards.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TabRename.jpg' width='500'></p>
+
+   * [<code>***Moving Cards to a Tab***</code>] - To move a card to a tab all you have to do is click and hold mouse button on the card and then drag it to the tab you want it in. Once you let go of the mouse button it will change to that tab and add the job card inside it. Every card that gets moved to a tab will be added to end of the job cards in that tab.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardsToTab.gif' width='550'></p>
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
@@ -43,7 +55,6 @@
    * [<code>***Details Button***</code>] - This is the place for you to change the details and options for this HIT. To read more about the options go to <code>[[***Job Card Details Page***]()]</code>
    * [<code>***Delete Button***</code>] - The <code>***X***</code> button will delete the job card with all the data and stats.
    * [<code>***Disable A Job Card***</code>] - You can now disable a panda job by clicking and holding the <code>***Collect***</code> button for a second. The button will change the text to -Disabled- on the button to show it is disabled. This is useful if you need to quickly disable a job that was created by a search job/trigger. To enable a panda job just click and hold the <code>***-Disabled-***</code> button and it should change back to the <code>***Collect***</code> button. You will also see search jobs on the pandaUI page with the <code>***-Disabled-***</code> button which just shows that it's not searching.
-
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisableJob.gif' width='400'></p>
 
    * [<code>***Search Job Functions***</code>] - Search jobs do things differently in this extension. I recommend to move search jobs to the SearchCrazy page and convert them to search triggers instead. Search jobs are all Disabled at first. Click on the <code>***-Disabled-***</code> button to enable the search job.
@@ -108,9 +119,16 @@
 ### [<code>What About Search Jobs?</code>]  
 > This extension will accept search jobs but they function differently than in the older script. The search triggers on the SearchCrazy page are more powerful and easier to use. There are two types of Search Jobs allowed now.
    * [<code>***GID Search Job***</code>] - This refers to a search job that uses a group ID to find HITs on the MTURK search page.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchGidJob.jpg' width='222'></p>  
+
    * [<code>***RID Search Job***</code>] - This refers to a search job that uses a requester ID to find any HITs they drop on the MTURK search page. This is the same thing as the search jobs in the original script.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchJob.jpg' width='222'></p>  
+
    * [<code>***Search Job Collections***</code>] - Search job or triggers will now create a panda job for each HIT it finds if not created before. If the panda job is already created then it will start collecting it. This allows you full control of the HITs being collected by disabling HITs you don't want collected or changing the details for each HIT. This works fine for requesters who only drop 1 or 2 HITs at a time but when there are dozens of HITs dropped at once it can add a lot of jobs at once which may be a problem.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobsFromSearch.jpg' width='550'></p>  
+
    * [<code>***Convert to Search Triggers***</code>] - In the details dialog modal there will be a button at the bottom to quickly move this job to searchUI page and create a search trigger.
    Search triggers are more powerful and is organized better on the searchUI page. But they are basically the same as search triggers anyway.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-MoveToSearch.jpg' width='550'></p>  
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
