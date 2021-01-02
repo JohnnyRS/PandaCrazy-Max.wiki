@@ -14,7 +14,7 @@
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Menu-Panda.jpg' width='525'><br/><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Status-Panda.jpg' width='620'></p>
 
 > The Top Menu area shows the main button menus and the stats from the extension. You will see buttons and dropdown buttons which will show a submenu when you click on the down triangle icon. Each button will do a function that is most desired. The other functions you can do are in the submenu. Under the button row you will see the stats area which shows the stats from the extension. You can click on the text to toggle through a few other stats that you may want to check out.  
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-ElapsedStats.gif' width='550'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-ElapsedStats.gif' width='600'></p>
 
    * <code>[***Menu Buttons***]</code> - Read more about the button functions on the <code>[[***PandaUI Top Buttons Page***](PandaUI-TopButtons#pandaui---top-menu---buttons)]</code>.
    * <code>[***Status Row***]</code> - Read more about the different stats for displaying on the <code>[[***PandaUI Stats Page***](PandaUI-Stats#pandaui---top-menu---stats)]</code>.
