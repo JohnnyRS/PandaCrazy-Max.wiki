@@ -11,22 +11,22 @@
 
 ---
 ### [<code>Working with tabs</code>]  
-> In the Panda Jobs area you will see that cards can be separated into tabs. By default there are two tabs created. The Main tab is permanent and can not be renamed or deleted. The 2nd tab is there for an example by showing you can organize daily jobs into a tab. You may delete or rename this tab to what you want. You can also add any new tabs you would like. Cards can also be moved to a different with drag and drop.
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Tabs.jpg' width='250'></p>
+> In the Panda Jobs area you will see that cards can be separated into tabs. By default there are two tabs created. The Main tab is permanent and can not be renamed or deleted. The 2nd tab is there for an example by showing you can organize daily jobs into a tab. You may delete or rename this tab to what you want. You can also add any new tabs you would like. Cards can also be moved to a different tab with drag and drop.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Tabs.jpg' width='220'></p>
 
    * [<code>***Add New Tab***</code>] - The <code>***+***</code> on the right of all the tabs is the button for adding a new tab. When you click on the button, a dialog modal will show up with a text input where you can type in the new title of the tab. You can also keep the provided tab name with a unique number at the end. When you are satisfied just click on the <code>***Add Tab***</code> button.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TabAdd.jpg' width='500'></p>
 
-   * [<code>***Delete a Tab***</code>] - Delete any tab by clicking on the red X on the right side of the tab you want deleted. This will bring a dialog with a question for you to answer. If you are sure you want to delete the tab click on the <code>***Yes***</code> button. Any other button clicked will not create the tab and close the dialog modal.
+   * [<code>***Delete a Tab***</code>] - Delete any tab by clicking on the red X on the right side of the tab you want deleted. This will bring a dialog with a question for you to answer. If you are sure you want to delete the tab click on the <code>***Yes***</code> button. Any other button clicked will not delete the tab and close the dialog modal.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TabDelete.jpg' width='500'></p>
 
    * [<code>***Rename a Tab***</code>] - Right click on the tab you want to rename and it will show a dialog modal for you to enter the new name. Type in the new name in the text input provided and then click on the <code>***Rename Tab***</code> button.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TabRename.jpg' width='500'></p>
 
-   * [<code>***Moving Cards to a Tab***</code>] - To move a card to a tab all you have to do is click and hold mouse button on the card and then drag it to the tab you want it in. Once you let go of the mouse button it will change to that tab and add the job card inside it. Every card that gets moved to a tab will be added to end of the job cards in that tab.
+   * [<code>***Moving Cards to a Tab***</code>] - To move a card to a tab all you have to do is click and hold mouse button on the card and then drag it to the tab you want it in. Once you let go of the mouse button it will change to that tab and add the job card inside it. Every card that gets moved to a tab will be added to the end of the job cards in that tab.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardsToTab.gif' width='550'></p>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Adding Job Cards</code>]  
@@ -41,16 +41,18 @@
    * [<code>***Search Job***</code>] - This will force a panda job into a search job. If you entered in a panda link or group id then the search job created would be a GID search. If you entered in a requester URL or requester ID then a RID search will be created.
    * [<code>***Optional Info***</code>] - The bottom text inputs are not needed but you can fill it in if you have the info so it displays it on the card. Usually the extension will fill everything in if it finds a HIT. You can always add this info later with the <code>***Details***</code> button.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Card Buttons and Details</code>]  
-> When you create a job card it will not start collecting unless you tell it to do that. The buttons on the card have a few ways of interacting with it and can change how it is being collected. The requester Name, ID or your friendly name will be displayed at the top of the card. Usually the extension will grab this if it finds a HIT. You can always change this in the Details modal. The Group ID is shown on the top right in a shortened form. Click on the ID to copy the preview URL. Double click on the ID to open up a new window with the preview page for this HIT.
+> When you create a job card it will not start collecting unless you tell it to do that. The buttons on the card have a few ways of interacting with it and can change how it is being collected. The requester Name, ID or your friendly name will be displayed at the top of the card. Usually the extension will grab this if it finds a HIT. You can always change this in the details modal dialog. The Group ID is shown on the top right in a shortened form. Click on the ID to copy the preview URL. Double click on the ID to open up a new window with the preview page for this HIT.
 
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaCard.jpg' width='224'></p>
 
    * [<code>***Collect Button***</code>] - This button will cause the extension to start collecting HITs if any are found. It uses a panda link with the group ID to grab any HITs. The button turns green to show it is collecting.
    * [<code>***GoHam Button***</code>] - This button will cause the extension to ignore every other job that is collecting and only collect this job. This will also change the timer used to the GoHam timer which is usually a bit faster. The button will turn green to show it's in GoHam mode and all other <code>***GoHam***</code> buttons will turn grey.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-GoHam.gif' width='300'></p>
+
    * [<code>***Delayed GoHam Mode***</code>] - Click and hold the <code>***GoHam***</code> button for a second to put the job in delayed GoHam mode. This button will turn blue to show this mode is on. This mode will automatically go into GoHam mode when a HIT is found. After a specified time in the timer options it will go back to normal mode and allow all other jobs to collect again. By default the amount of time is 6 seconds. This allows a better chance of grabbing any HITs found. Every time it finds a HIT it will reset this time until it finds no HITs in the specified time.
    * [<code>***Details Button***</code>] - This is the place for you to change the details and options for this HIT. To read more about the options go to <code>[[***Job Card Details Page***]()]</code>
    * [<code>***Delete Button***</code>] - The <code>***X***</code> button will delete the job card with all the data and stats.
@@ -81,7 +83,7 @@
    * [<code>***Delete 1 card***</code>] - You can easily delete any job card by clicking on the <code>***X***</code> button on the card you don't want anymore. This will open up a dialog modal asking if you are sure you want to delete this job card. Just click the <code>***Yes***</code> button and it will be removed. Any other button will cancel deleting.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DeleteJob.gif' width='550'></p>  
 
-   * [<code>***Delete From Job Listings***</code>] - One way of deleting multiple card fast and easy would be from the job listings dialog modal by clicking on the <code>***Jobs***</code> button at the top. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastest way of deleting in some instances.**)
+   * [<code>***Delete From Job Listings***</code>] - One way of deleting multiple jobs fast and easy would be from the job listings dialog modal by clicking on the <code>***Jobs***</code> button at the top. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastest way of deleting in some instances.**)
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobsDelete2.gif' width='500'></p>  
 
    * [<code>***Delete Multiple Cards***</code>] - A quick way of deleting multiple cards is by pushing the [CTRL] key while clicking on a card. This will select the card by changing the delete button's background color to red. Do this with every card you want deleted. Click on any of the delete boxes in red to delete all the selected cards. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. If you want to unselect a card then just push the [CTRL] key while clicking on the card again. You can also unselect all jobs by pushing the [ALT] key while clicking on any card. There is also an <code>***Unselect All***</code> button on the delete dialog.

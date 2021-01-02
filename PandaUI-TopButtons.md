@@ -40,8 +40,10 @@
 > Clicking on this button will reset the card display to normal. There are three ways for job details to be displayed in a card. Click the down triangle icon to show the submenu with the following actions:
    * [<code>***Normal***</code>] - The normal way shows the Requester Name, Group ID, Price, Title and stats. The stats shown are the amount of HITs accepted and the amount of tries it made to fetch those HITs. Normal buttons displayed on the bottom.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisplayNormal.jpg' width='550'></p>
+
    * [<code>***Minimal Info***</code>] - This shows the Requester Name, Group ID and the stats. Normal buttons displayed on the bottom.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisplayMin.jpg' width='550'></p>
+
    * [<code>***One Line Info***</code>] - This will only show the Requester Name and then the Normal buttons on the right with just one letter. C = Collect, H = GoHam, D = Details, X = Delete. Clicking on the card will toggle between displaying the stats and the requester name.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DisplayOneLine.jpg' width='550'></p>
 
@@ -68,7 +70,7 @@
   * [<code>***Increase Timer by***</code>] - A fast way to increase your timer by ms that is set in the timer options which by default is 10ms.
   * [<code>***Decrease Timer by***</code>] - A fast way to decrease your timer by ms that is set in the timer options which by default is 10ms.
   * [<code>***Add ms to Timer***</code>] - A fast way to add ms to the timer when you are getting a lot of PRE's. By default this is set at 650ms but can be changed in the timer options.
-  * [<code>***Reset Timer***</code>] - This is where you can change your 3 personal timers for the script to use. Also you can change the queue watch, search and goHam timers as well.
+  * [<code>***Reset Timer***</code>] - This will reset all the timers back to the timers you have set. Any added milliseconds will be removed.
 
 <br/><br/><br/><br/><br/><br/>
 
