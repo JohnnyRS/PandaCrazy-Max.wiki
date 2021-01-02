@@ -1,5 +1,5 @@
 ## PandaUI - Panda Job Cards
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaJobCards.gif' width='500'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-PandaJobCards.jpg' width='500'></p>
 
 > This is the area which you will be watching a lot because all your jobs added will be stored here. Each panda job you see here is called a job card. Think of them like cards which you can move around in different positions. Cards are just a way for the extension to know the contents inside is separate from other contents. This allows the user to move cards in different positions and drop it in other tabs. By default two tabs are set up and one job card is added for example. You may add, rename or delete tabs when you want. The main tab is permanent and may not be renamed or deleted. I may refer panda job cards as just panda jobs, panda cards or job cards. They all mean the same thing. Each of these cards will represent a panda job with HIT info and stats displayed. On the bottom of the card will be buttons for a user to collect, delete or make it go ham.  
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-CardMoving.gif' width='550'></p>
@@ -129,6 +129,6 @@
 
    * [<code>***Convert to Search Triggers***</code>] - In the details dialog modal there will be a button at the bottom to quickly move this job to searchUI page and create a search trigger.
    Search triggers are more powerful and is organized better on the searchUI page. But they are basically the same as search triggers anyway.
- <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-MoveToSearch.jpg' width='550'></p>  
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-MoveToSearch.jpg' width='250'></p>  
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
