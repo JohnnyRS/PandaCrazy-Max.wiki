@@ -58,6 +58,8 @@
 ---  
 ### [<code>Listing All Job Cards</code>]  
 > If you want to see all the jobs you have created even if they are in different tabs there is an easy way of doing this.
+ <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-ListJobs.jpg' width='550'></p>  
+
    * [<code>***All Job Listings***</code>] - Click on the <code>***Jobs***</code> button at the top menu. A dialog modal showing all the jobs you have will be displayed. At the top you will see some radio buttons which will filter the listing accordingly. You may also enter in a search word for the requester name or title so you filter the listing further. Click the <code>***Search***</code> button once you enter in a search word. The checkboxes on the left side of each job allows you to select the jobs you want deleted. The <code>***Delete Selected***</code> button will delete all selected jobs. You also can start collecting HITs with the <code>***Collect***</code> button or view the job details with the <code>***Details***</code> button.
 
 <br/><br/><br/><br/><br/><br/>
@@ -66,8 +68,13 @@
 ### [<code>Deleting Job Cards</code>]  
 > There will be times you may need to delete a job card. This will remove all data and stats for this HIT. There are 3 ways to delete a job card. You can also delete multiple cards at once too.
    * [<code>***Delete 1 card***</code>] - You can easily delete any job card by clicking on the <code>***X***</code> button on the card you don't want anymore. This will open up a dialog modal asking if you are sure you want to delete this job card. Just click the <code>***Yes***</code> button and it will be removed. Any other button will cancel deleting.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DeleteJob.gif' width='550'></p>  
+
    * [<code>***Delete From Job Listings***</code>] - One way of deleting multiple card fast and easy would be from the job listings dialog modal by clicking on the <code>***Jobs***</code> button at the top. On the left side of each job displayed will be a checkbox. Click on the checkboxes of the jobs you want deleted. The checkbox in the heading of the list will select all jobs displayed. Once you have all jobs selected to delete then push the <code>***Delete Selected***</code> button. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. (**This may not be the fastest way of deleting in some instances.**)
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobsDelete2.gif' width='500'></p>  
+
    * [<code>***Delete Multiple Cards***</code>] - A quick way of deleting multiple cards is by pushing the [CTRL] key while clicking on a card. This will select the card by changing the delete button's background color to red. Do this with every card you want deleted. Click on any of the delete boxes in red to delete all the selected cards. This will show a dialog asking if you are sure you want all the selected jobs deleted. Click on the <code>***Yes***</code> button and they will be removed. Any other button will cancel deleting. If you want to unselect a card then just push the [CTRL] key while clicking on the card again. You can also unselect all jobs by pushing the [ALT] key while clicking on any card. There is also an <code>***Unselect All***</code> button on the delete dialog.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobsDelete3.gif' width='500'></p>  
 
 <br/><br/><br/><br/><br/><br/>
 
