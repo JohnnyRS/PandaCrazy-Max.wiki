@@ -48,7 +48,7 @@
   * <code>[***Returned***]</code> - This shows the detected HITs that has been returned on the mturk page.
   * <code>[***Abandoned***]</code> - This shows the detected abandoned HITs that ran out of time in the queue.  
 
-<br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/>
 
 ---
 ### [<code>Total Earnings</code>]  

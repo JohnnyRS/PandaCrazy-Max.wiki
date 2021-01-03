@@ -1,13 +1,17 @@
 ## PandaUI - Options
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Status-Panda.jpg' width='224'></p>
+
 * There are 3 options in the options sub menu at the top of the page. General options deal with basic functions of the script. Timer options deal with the timer that grabs the MTURK pages looking for HITs. Alarm Options deal with what alarms are being sounded and when they sound. You can read about the options set for panda jobs too here.
 
 ## Option Details: [[General Options](#general-options)] [[Timer Options](#timer-options)] [[Alarms Options](#alarm-options)] [[Panda Job Options](#panda-job-options)]
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>General Options</code>]  
 > These options deal with how the extension operates and looks on this page.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-GeneralOptions.jpg' width='550'></p>
+
    * <code>[***Show Help Tooltips***]</code> - Shows helpful tooltips for most buttons, stats and important data. Set this to FALSE if you don't need the help from tooltips anymore. There will be some tooltips which will always show for data info to help the user.
    * <code>[***Disable Queue Watch Color Alert***]</code> - Set this to TRUE if you do not want the background color to change in the queue alert when a HIT is close to expiring.
    * <code>[***Disable Queue Watch Alarm***]</code> - Set this to TRUE if you do not want the alarm to sound when a HIT is close to expiring.
@@ -18,11 +22,13 @@
    * <code>[***Show Captcha Counter Text***]</code> - Set this to FALSE if you don't need to see the captcha count in the bottom tab area because you don't get captcha's or just don't need it.
    * <code>[***Captcha Shown After #HITs***]</code> - Set the number of HITs that you normally will see a captcha so you can predict your next captcha. This is only useful if you have the captcha counter text shown.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Timer Options</code>]  
 > These options change the way the timer works when fetching panda links from MTURK.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-TimerOptions.jpg' width='550'></p>
+
    * <code>[***Main Timer***]</code> - This timer is used as the main time duration for fetching panda URLs. The default value is set at 1000 milliseconds which is about 1 second. Every 1 second it will go to a panda URL of one of the jobs being collected. Each panda job takes turns with the timer so all jobs will be checked. The more jobs you have collecting the longer each job will have a chance to fetch a panda URL and less of a chance of accepting a HIT. If you see the PRE value at the top rising quickly then you might have another script running at the same time. Try to find the right timer value for each script so the PRE will stay at 0. The minimum value is 750ms but that will cause more PRE's.
    * <code>[***Timer #2***]</code> - This second timer is used when you click on the <code>***2***</code> button in the top menu area. This is so you can quickly change the timer when you are having more PRE's. The default value is set at 1400 milliseconds but can be set to anything else above 750ms. It's best to set this higher than the main timer.
    * <code>[***Timer #3***]</code> - This third timer is used when you click on the <code>***3***</code> button in the top menu area. This is so you can quickly change the timer when you are having more PRE's. The default value is set at 2100 milliseconds but can be set to anything else above 750ms. It's best to set this higher than the second timer.
@@ -35,11 +41,13 @@
    * <code>[***Timer Add Timer By***]</code> - This value is the amount of milliseconds you want added from the timer when you click on the <code>***Add ms to timer***</code> button in the timer submenu. This helps when you are receiving many PRE's at once and need a big boost. You may never use this because using the 3 timer buttons at the top menu is a lot better or using the <code>***Reset Timer***</code> button but is kept from when things were very different on MTURK.
    * <code>[***Default Search Panda Durations***]</code> - This value is the default duration for a GID search job to check for any HITs available using a panda link before it starts to use the MTURK search page. This is only used for search jobs right now but may be used for search triggers in a future update. This will allow the extension to catch a HIT if it was dropped awhile ago and is not on the MTURK search page anymore. By default it is set at 12 seconds to give enough time to check for any HITs available but may be changed.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Alarm Options</code>]  
 > Here is where you can change the alarm sounds to a sound that you would more prefer. You can also change when an alarm will play for a specific pay rate or time allocated on a HIT. Mute button will stop the alarm from playing. TTS button will use a computerized voice to speak a default phrase instead of the alarm. The <code>***Change***</code> button will let you select any sound file on your computer to replace the alarm sound. Click on the <code>***Browse***</code> button to select the file and if it plays then you can click the <code>***Save Audio***</code> button. The change button also allows you to change the alarm back to the default sound by clicking on the <code>***Default Audio***</code> button. You may also change the computerized voice which is used to something else on the bottom.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-AlarmsOptions.jpg' width='550'></p>
+
    * <code>[***Hits Paying less than Alarms***]</code> - There are three different alarms set to play when a HIT is accepted for various levels of payment. The default prices are at $0.02, $0.05 and $0.15. You may change the pay amounts to different values by clicking on the price. Use the change button to select another sound file on your computer to play.
    * <code>[***Hits Paying less than With Short Timer Alarms***]</code> - These three different alarms are used for short alloted time HITs. They are used to get your attention so you do those HITs first before they expire. The default times are 2, 5 and 8 minutes. The price should be the same as the alarm above it so they both work as a pair.
    * <code>[***Hits Paying MORE than Alarm***]</code> - This alarm is used higher paying HITs so it gets your attention and you can get excited for a higher paying HIT. The default price is set at $0.15 but you can change it to a higher value if you would like. I used a longer and exciting sound so I know something good might be waiting for me.
@@ -48,11 +56,13 @@
    * <code>[***Logged out Alarm***]</code> - This alarm will sound when the extension detects that you are logged out of MTURK. I made this sound to be loud and annoying so you can log yourself back in and get more HITs. The extension will pause itself when it is logged off so it's doing nothing at that time.
    * <code>[***Captcha Alert***]</code> - This alarm is for people who get captcha's after a certain amount of HITs. Be sure to fill out the captcha so you can keep on working.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ***
 ### [<code>Panda Job Options</code>]
 > These are all the options that can be changed for the panda jobs to limit how many HITs it accepts or how long it stays on. You can also change the requester name and title to something 
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobOptions.jpg' width='550'></p>
+
    * <code>[***Limit # of GroupID in queue***]</code> - This option will limit the number of HITs it will accept depending on how many HITs with the group ID are in your queue. Many requesters will post a big batch of HITs with a low time allotted. If the extension allows it to accept 25 HITs to fill up your queue then you might not have time to finish all of them. This option will limit the amount of HITs in your queue so you can finish them accurately or allow other HITs to be accepted which may have a better pay rate. If this is a search job or trigger then any panda job created will have this limit automatically set to this value.
    * <code>[***Limit # of total HITs in queue***]</code> - This option will limit the number of HITs allowed in your queue before accepting any more HITs from this panda or search job. This option doesn't care about the group ID of any HITs in your queue. This is useful for HITs which may not be the best paying but if your queue has a couple of HITs then a low paying HIT is better than nothing. If this is a search job or trigger then any panda job created will have this limit automatically set to this value.
    * <code>[***Accept Only Once***]</code> - This option will limit the number of accepted HITs to only one and then stop the job from collecting anymore. If you submit that one HIT and you would like more then just start collecting again and it will accept one more HIT. This is mostly used for surveys where you can only do one HIT. If this is a search job then any panda job created will have this limit automatically set to this value. For search triggers this option is used a bit differently.
