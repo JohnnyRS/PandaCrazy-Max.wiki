@@ -1,5 +1,5 @@
 ## PandaUI - Options
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Status-Panda.jpg' width='224'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Status-Panda.jpg' width='620'></p>
 
 * There are 3 options in the options sub menu at the top of the page. General options deal with basic functions of the script. Timer options deal with the timer that grabs the MTURK pages looking for HITs. Alarm Options deal with what alarms are being sounded and when they sound. You can read about the options set for panda jobs too here.
 
@@ -60,7 +60,7 @@
 
 ***
 ### [<code>Panda Job Options</code>]
-> These are all the options that can be changed for the panda jobs to limit how many HITs it accepts or how long it stays on. You can also change the requester name and title to something 
+> These are all the options that can be changed for the panda jobs to limit how many HITs it accepts or how long it stays on. You can also change the requester name and title to something else.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobOptions.jpg' width='550'></p>
 
    * <code>[***Limit # of GroupID in queue***]</code> - This option will limit the number of HITs it will accept depending on how many HITs with the group ID are in your queue. Many requesters will post a big batch of HITs with a low time allotted. If the extension allows it to accept 25 HITs to fill up your queue then you might not have time to finish all of them. This option will limit the amount of HITs in your queue so you can finish them accurately or allow other HITs to be accepted which may have a better pay rate. If this is a search job or trigger then any panda job created will have this limit automatically set to this value.
