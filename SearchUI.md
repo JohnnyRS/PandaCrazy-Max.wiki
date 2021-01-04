@@ -1,5 +1,5 @@
 ## SearchCrazy Page - SearchUI - 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUI.jpg' width='600'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Screen2.jpg' width='600'></p>
 
 > The SearchCrazy Page, SearchUI, is what you see when you click on the <code>***SearchCrazy***</code> button in the popup icon extension menu. I often will refer to this page as the SearchUI, Search User Interface. This page is new for this extension and it helps organize all the search triggers you have added. Search triggers are the new search jobs from the original script. Due to MTURK changing the way panda, search and queue PRE limits are set at I was able to separate the one timer into 3 different timers. The search triggers do not add to the panda PRE limit and vice versa. Search triggers use one link that checks the MTURK search page for any triggered requester ID, group ID or words it finds. The listing of the triggers can be filtered in different ways so you can find a trigger you want. You must have the PandaCrazy page in another tab for the searching to work correctly.
 
@@ -27,13 +27,13 @@
 <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='100'>  
 
   * <code>[***Options Button***]</code> - This button will bring up the general options dialog modal. Clicking on the down triangle icon next to it will show the submenu with many other different options to change. General options deal with how the searching is done and some default values for triggers. The advanced option deals with the memory being used for HITs found and your history. The alarms options will give you a way to change the alarm sounded when a custom search trigger is found. The blocked ID's is where you can add or remove requester and group ID's to be added so they won't be triggered.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='200'>  
 
   * <code>[***List Button***]</code> - This button will bring up a dialog modal with all the triggers added listed. You can filter the triggers by the top radio buttons or the search text input box. Click on the <code>***Search***</code> button to filter the triggers by the search word. Each trigger row will show the type of trigger, trigger name, trigger ID or main word and the status. To the left of the trigger you will see a checkbox you can use to delete multiple triggers at once. Once you have the triggers you want deleted click on the <code>***Delete Selected***</code> button at the top and it will ask if you are sure you want to delete the selected triggers. Click on the <code>***Yes***</code> button to accept or click on any other button to cancel. Using the <code>***Unselect All***</code> button will unselect all the triggers you have selected.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='200'>  
 
   * <code>[***Add Button***]</code> - This is how you add a regular trigger. When you click this button it will bring up a dialog modal where you can add a requester ID or group ID to the text input. You can also name this trigger anything you would like but by default it will use the ID number instead. You can set any other optional options for this trigger and when you are ready to create it then just push the <code>***Add New Search Trigger***</code> button.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='100'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='200'>  
 
   * <code>[***Add Custom Button***]</code> - The custom search trigger is different than the others so this button will let you create one. When you click on this button it will show a dialog modal with text inputs at the top. You must provide a search word or phrase, a unique name and the minimum pay amount. Be sure to use a good unique name for it so you can remember what the trigger is set for. There are other optional options you can set or leave the default values. When you are ready to create the trigger click on the <code>***Add New Search Trigger***</code> button.
 <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGroupings.jpg' align='left' width='100'>  
@@ -49,7 +49,7 @@
 
   * <code>[***Allow Auto Button***]</code> - This button is an advanced feature which will allow custom search triggers automatically collect HITs with a certain limit.  
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 ---
 #### &nbsp;&nbsp; 2. <code>[***Search Stats***]</code>  
 > Here is where the stats are shown on how the searching is going. 4 stats are show here to give the user more information of what is happening. Unlike the Pandacrazy stats there are no other stats displayed when clicking on the stats text.
@@ -60,7 +60,7 @@
   * <code>[***Search PRE's***]</code> - Any search PRE's that the extension receives from MTURK will be added here. You may get a lot if you are using other scripts that use the MTURK search page. It is your responsibility to make sure you don't get a lot of PRE's because MTURK would not be pleased if your search timer is too low. Can always change the search timer in the options to make sure you are not bombarding the MTURK servers.
   * <code>[***HITs Available***]</code> - This will show the amount of HITs available on the MTURK search page last time it checked. This can be useful to see what days are busier than others.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 ### [<code>Search Trigger Cards</code>]
 > A tabbed area showing all the triggers added. The triggers will be shown according to the filtered and sorting status from the buttons at top. There are 3 permanent tabs to organize the triggers better and one permanent tab to show any triggered HITs that are found from custom triggers. Each trigger card has two buttons on the right side. The first is the details button which will alow changing the options and the name of the trigger. The second is the delete button which allows you to delete triggers similar to the way you delete panda jobs. You may also use the [CTRL] mouse click to select multiple cards for deletion and then click on any of the delete buttons. [ALT] mouse click will deselect all selected cards.  
