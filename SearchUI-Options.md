@@ -1,10 +1,10 @@
 ## SearchCrazy Page - Options - 
-* There are different options for the SearCrazy page than the PandaCrazy page. The two options that are the same is the search timer and create search triggers so you can change these values on either page. The general options changes the way the searching will work. Many of those options are the default values to use when creating new search triggers or panda jobs. There is only one alarm that is used for this page for now and can be changed to any sound you want. The advanced options deal with how much memory and database space is being used. Blocked ID's are used to block any HITs or requesters you don't want to do especially for custom search triggers.
+* There are different options for the SearchCrazy page than the PandaCrazy page. The two options that are the same is the search timer and create search triggers so you can change these values on either page. The general options changes the way the searching will work. Many of those options are the default values to use when creating new search triggers or panda jobs. There is only one alarm that is used for this page for now and can be changed to any sound you want. The advanced options deal with how much memory and database space is being used. Blocked ID's are used to block any HITs or requesters you don't want to do especially for custom search triggers.
 
 ### Option Details: [[General Options](#general-options)] [[Advanced Options](#advanced-options)] [[Search Alarms](#search-alarms)] 
 ### More Options: [[Blocked ID's](#blocked-ids)] [[Search Trigger Options](#search-trigger-options)]
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/>
 
 ---  
 ### [<code>General Options</code>]
@@ -15,7 +15,7 @@
   * <code>[***Default trigger Ham duration***]</code> - This duration value is used when a trigger finds a HIT and creates a panda job. The default is set at 6 seconds. Every HIt that is found will start a panda job collecting in ham mode for this duration and then go back into normal mode. This can give a better chance at grabbing this HIT. You can change the default value for every new trigger here or set it in the trigger options differently.
   * <code>[***Default trigger limit fetches***]</code> - This option is new for this extension. Instead of limiting a panda by a duration this will limit by how many times it has fetched a panda link.For each HIT that is found this value will be set for the new panda job. The default is set to 0 because there is a duration already set. You can set this default value here for each new trigger or set it in each trigger's options differently.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>  
+<br/><br/><br/><br/><br/><br/>
 
 ---  
 ### [<code>Advanced Options</code>]

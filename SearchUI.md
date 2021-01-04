@@ -102,7 +102,17 @@
 
 ---
 ##### &nbsp;&nbsp; 7. <code>[***Deleting Triggers***]</code>  
-* There are 3 ways to delete triggers right now. Pressing the <code>***X***</code> button on the triggers cards will delete that specific trigger. You can also [CTRL] mouse click on the card to select that trigger for deletion. The delete button will have the background change to red and the X color changed to yellow showing that it's now selected. Do that to as many triggers you want deleted then click on any of the delete buttons to have a dialog come up asking if you are sure you want to delete all of the selected triggers. You can also see a listing off all your triggers by clicking on the <code>***List***</code> button at the top. This will bring up the same delete dialog asking if you want to delete the selected triggers. If you agree then click on the <code>***Yes***</code> button. Any other button will cancel the deletions but not unselect any triggers. You can unselect any trigger by [CTRL] mouse click on the card again. [ALT] mouse clicking will unselect all triggers selected. There is also an <code>***Unselect All***</code> button on the delete dialog that shows up.
+* There are 3 ways to delete triggers right now.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIDelete1.gif' width='600'></p>
+
+1. Pressing the <code>***X***</code> button on the triggers cards will open up a modal dialog asking if you want to delete this trigger. Click on the <code>***Yes***</code> button to delete it or any other button to cancel deleting.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIDelete2.gif' width='600'></p>
+
+2. You can also see a listing of all your triggers by clicking on the <code>***List***</code> button at the top. This will bring up a modal dialog showing your trigger listing. Now 
+You can click on the checkboxes to the left of any trigger listed you want to be deleted. Once you have selected all the triggers you want deleted then click on the <code>***Delete Selected***</code> button at the top. A modal dialog will be shown asking if you want the selected triggers to be deleted. Clicking on the <code>***Yes***</code> button will delete all selected triggers or any other button will cancel deleting but won't deselect any triggers.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIDelete3.gif' width='600'></p>
+
+3. You can also [CTRL] mouse click on the card to select that trigger for deletion. The delete button will have the background change to red and the X color changed to yellow showing that it's now selected. Do that to as many triggers you want deleted then click on any of the delete buttons to have a dialog come up asking if you are sure you want to delete all of the selected triggers. Click on the <code>***Yes***</code> button to delete the selected triggers or click on the <code>***Unselect All***</code> button to cancel deleting triggers and unselect all the triggers selected. Clicking on any other button will cancel the delete but won't unselect any trigger. [ALT] mouse clicking a trigger card will unselect all triggers selected also.
 
 ---
 
