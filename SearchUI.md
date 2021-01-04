@@ -21,14 +21,32 @@
 <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIStartSearch.jpg' align='left' width='75'>  
 
   * <code>[***Start Search Button***]</code> - This button is very important to the operation of the search triggers. You must start the search with this button so the extension can check the MTURK search page for any enabled triggers. The searching will not start unless you have the PandaCrazy page opened in another tab and you have at least one search trigger enabled. When the button is clicked you will see the button text changed to Stop Search, the status text next to it will show ON and the background color of the top menu changes to green. This is to make it perfectly clear that it is now working.  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOnOff.jpg' align='left' width='28'>  
+
   * <code>[***Searching Status Text***]</code> - This is not a button and only shows the current status of the search page. If it shows OFF then it is not doing anything. If it shows ON then it is actively checking the MTURK search page for any enabled triggers it can find.  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='210'>  
+
   * <code>[***Options Button***]</code> - This button will bring up the general options dialog modal. Clicking on the down triangle icon next to it will show the submenu with many other different options to change. General options deal with how the searching is done and some default values for triggers. The advanced option deals with the memory being used for HITs found and your history. The alarms options will give you a way to change the alarm sounded when a custom search trigger is found. The blocked ID's is where you can add or remove requester and group ID's to be added so they won't be triggered.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='200'>  
+
   * <code>[***List Button***]</code> - This button will bring up a dialog modal with all the triggers added listed. You can filter the triggers by the top radio buttons or the search text input box. Click on the <code>***Search***</code> button to filter the triggers by the search word. Each trigger row will show the type of trigger, trigger name, trigger ID or main word and the status. To the left of the trigger you will see a checkbox you can use to delete multiple triggers at once. Once you have the triggers you want deleted click on the <code>***Delete Selected***</code> button at the top and it will ask if you are sure you want to delete the selected triggers. Click on the <code>***Yes***</code> button to accept or click on any other button to cancel. Using the <code>***Unselect All***</code> button will unselect all the triggers you have selected.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='200'>  
+
   * <code>[***Add Button***]</code> - This is how you add a regular trigger. When you click this button it will bring up a dialog modal where you can add a requester ID or group ID to the text input. You can also name this trigger anything you would like but by default it will use the ID number instead. You can set any other optional options for this trigger and when you are ready to create it then just push the <code>***Add New Search Trigger***</code> button.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='200'>  
+
   * <code>[***Add Custom Button***]</code> - The custom search trigger is different than the others so this button will let you create one. When you click on this button it will show a dialog modal with text inputs at the top. You must provide a search word or phrase, a unique name and the minimum pay amount. Be sure to use a good unique name for it so you can remember what the trigger is set for. There are other optional options you can set or leave the default values. When you are ready to create the trigger click on the <code>***Add New Search Trigger***</code> button.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGroupings.jpg' align='left' width='250'>  
+
   * <code>[***Groupings Button***]</code> - This button will bring up a list of all the groupings you have created. Clicking on the down triangle icon next to it will bring up  a submenu with other functions you can do with groupings. You can create a grouping by selecting the triggers you want or all the enabled or disabled triggers. This is also where you can start, stop or edit any grouping.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIFilters.jpg' align='left' width='175'>  
+
   * <code>[***Filters Button***]</code> - You may filter which triggers are shown in the card area by clicking on any of the options in the submenu. You can show only the enabled, disabled or all the trigger cards if you want.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUISorting.jpg' align='left' width='200'>  
+
   * <code>[***Sorting Button***]</code> - This button will show a submenu where you can decide how the trigger cards are sorted when displaying them. The sorting options are by the date added, the number of found HITs or by the last time a HIT was found. You can also reverse the sorting order by clicking on the selected sorting option which changes the triangle icon to show which direction it will sort by.
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIAllowAuto.jpg' align='left' width='80'>  
+
   * <code>[***Allow Auto Button***]</code> - This button is an advanced feature which will allow custom search triggers automatically collect HITs with a certain limit.  
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
