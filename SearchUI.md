@@ -91,9 +91,13 @@
 
 ---
 ##### &nbsp;&nbsp; 5. <code>[***Custom Triggered HITs Tab***]</code>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggered.jpg' width='550'></p>
+
 * When HITs are found from custom search triggers it will be added in this tab at the top. Each HIT will have the requester name, title and price shown in a row. In the front of the title there will be a word in brackets and in a different color that shows which triggered name was found. The triggered name may also be highlighted in the title if it was found in the title but the word may be in the description which isn't shown. At the left side of each HIT there will be a link to the turkerview requester page showing any reviews or ratings other turk users have shared. If you hover over the requester name it will show a tooltip with the MTURK supplied activity level, approval rate and review time of the requester. The buttons on the right side are the panda, once only, search once and search multiple buttons. These buttons will create a panda job on the PandaCrazy page and start collecting. If you want more details for this HIT you can double click on that row to bring up a dialog modal with information for the HIT. From this dialog you can also block this HIT from future triggers with the buttons on the bottom.
 ---
 ##### &nbsp;&nbsp; 6. <code>[***Trigger Stats***]</code>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIFound.jpg' width='600'></p>
+
 * The trigger cards are smaller than panda jobs so it can only show a few info for the user. The only thing on a trigger card that is shown is the trigger name. This will usually be enough for most people but there is a way to show stats and all HITs found instead of the details dialog modal. Just click on any card once and it will show a button and stat numbers. The first number is the number of Found HITs it has in it's history. The second number is the total number of HITs it has found since it was created. Clicking on the <code>***Found HITs***</code> button will bring up a dialog modal showing all the HITs it has found saved in it's history database. This is limited by a value in the search advanced options. From the dialog modal you can easily block any HITs by clicking on the <code>***Block HIT***</code> button.
 
 ---
