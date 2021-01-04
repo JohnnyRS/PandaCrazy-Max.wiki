@@ -67,24 +67,26 @@
 
 ---
 ##### &nbsp;&nbsp; 1. <code>[***Trigger Tabs***]</code>  
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIRID.jpg' width='550'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITabs.jpg' width='500'></p>
 
 * There are 3 tabs for each type of trigger that can be created. The first is for requester ID's, the second is for group ID's and the third is for custom triggers. The number shown in the tab on the right side is the number of enabled triggers and the number of triggers in total of that type. You may not add, delete or rename any of these tabs. You may not move any card around in different positions or different tabs. 
 
 ---
 ##### &nbsp;&nbsp; 2. <code>[***Requester ID Triggers***]</code>  
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGID.jpg' width='550'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIRID.jpg' width='550'></p>
 
 * These triggers are also called RID triggers. They will trigger on any HIT from the requester ID it is looking for. This is very similar to the original search job but it will be using the MTURK search page instead of the requester page. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.
 
 ---
 ##### &nbsp;&nbsp; 3. <code>[***Group ID Triggers***]</code>  
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUICustom.jpg' width='550'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGID.jpg' width='550'></p>
 
 * These triggers are also called GID triggers. They will trigger on any HIT that has the group ID it is looking for. This is useful for taking the place of a panda job which may not be needed. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.  
 
 ---
 ##### &nbsp;&nbsp; 4. <code>[***Custom Search Triggers***]</code>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUICustom.jpg' width='550'></p>
+
 * These triggers are new and a very powerful way to find HITs. They will trigger on any HIT that has the added words or phrases in the title or description of any HITs which has the price above the set minimum price for the trigger. These triggers act differently than the other triggers because it won't automatically create or collect panda jobs. Any triggered HITs from these triggers will sound an alarm and add the HIT details to the Custom Triggered HITs Tab. You can add any HIT found to the PandaCrazy page from that tab if you would like. There is also an automatic way of adding HITs with limits but that will be explained in the advanced section. 
 
 ---
