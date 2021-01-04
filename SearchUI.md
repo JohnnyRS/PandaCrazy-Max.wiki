@@ -1,5 +1,5 @@
 ## SearchCrazy Page - SearchUI - 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUI.jpg' width='550'></p>
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUI.jpg' width='600'></p>
 
 > The SearchCrazy Page, SearchUI, is what you see when you click on the <code>***SearchCrazy***</code> button in the popup icon extension menu. I often will refer to this page as the SearchUI, Search User Interface. This page is new for this extension and it helps organize all the search triggers you have added. Search triggers are the new search jobs from the original script. Due to MTURK changing the way panda, search and queue PRE limits are set at I was able to separate the one timer into 3 different timers. The search triggers do not add to the panda PRE limit and vice versa. Search triggers use one link that checks the MTURK search page for any triggered requester ID, group ID or words it finds. The listing of the triggers can be filtered in different ways so you can find a trigger you want. You must have the PandaCrazy page in another tab for the searching to work correctly.
 
@@ -24,25 +24,25 @@
 <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOnOff.jpg' align='left' width='28'>  
 
   * <code>[***Searching Status Text***]</code> - This is not a button and only shows the current status of the search page. If it shows OFF then it is not doing anything. If it shows ON then it is actively checking the MTURK search page for any enabled triggers it can find.  
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='210'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='100'>  
 
   * <code>[***Options Button***]</code> - This button will bring up the general options dialog modal. Clicking on the down triangle icon next to it will show the submenu with many other different options to change. General options deal with how the searching is done and some default values for triggers. The advanced option deals with the memory being used for HITs found and your history. The alarms options will give you a way to change the alarm sounded when a custom search trigger is found. The blocked ID's is where you can add or remove requester and group ID's to be added so they won't be triggered.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='200'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='100'>  
 
   * <code>[***List Button***]</code> - This button will bring up a dialog modal with all the triggers added listed. You can filter the triggers by the top radio buttons or the search text input box. Click on the <code>***Search***</code> button to filter the triggers by the search word. Each trigger row will show the type of trigger, trigger name, trigger ID or main word and the status. To the left of the trigger you will see a checkbox you can use to delete multiple triggers at once. Once you have the triggers you want deleted click on the <code>***Delete Selected***</code> button at the top and it will ask if you are sure you want to delete the selected triggers. Click on the <code>***Yes***</code> button to accept or click on any other button to cancel. Using the <code>***Unselect All***</code> button will unselect all the triggers you have selected.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='200'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='100'>  
 
   * <code>[***Add Button***]</code> - This is how you add a regular trigger. When you click this button it will bring up a dialog modal where you can add a requester ID or group ID to the text input. You can also name this trigger anything you would like but by default it will use the ID number instead. You can set any other optional options for this trigger and when you are ready to create it then just push the <code>***Add New Search Trigger***</code> button.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIOptions.jpg' align='left' width='200'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITriggers.jpg' align='left' width='100'>  
 
   * <code>[***Add Custom Button***]</code> - The custom search trigger is different than the others so this button will let you create one. When you click on this button it will show a dialog modal with text inputs at the top. You must provide a search word or phrase, a unique name and the minimum pay amount. Be sure to use a good unique name for it so you can remember what the trigger is set for. There are other optional options you can set or leave the default values. When you are ready to create the trigger click on the <code>***Add New Search Trigger***</code> button.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGroupings.jpg' align='left' width='250'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGroupings.jpg' align='left' width='100'>  
 
   * <code>[***Groupings Button***]</code> - This button will bring up a list of all the groupings you have created. Clicking on the down triangle icon next to it will bring up  a submenu with other functions you can do with groupings. You can create a grouping by selecting the triggers you want or all the enabled or disabled triggers. This is also where you can start, stop or edit any grouping.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIFilters.jpg' align='left' width='175'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIFilters.jpg' align='left' width='80'>  
 
   * <code>[***Filters Button***]</code> - You may filter which triggers are shown in the card area by clicking on any of the options in the submenu. You can show only the enabled, disabled or all the trigger cards if you want.
-<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUISorting.jpg' align='left' width='200'>  
+<img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUISorting.jpg' align='left' width='80'>  
 
   * <code>[***Sorting Button***]</code> - This button will show a submenu where you can decide how the trigger cards are sorted when displaying them. The sorting options are by the date added, the number of found HITs or by the last time a HIT was found. You can also reverse the sorting order by clicking on the selected sorting option which changes the triangle icon to show which direction it will sort by.
 <img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIAllowAuto.jpg' align='left' width='80'>  
@@ -53,6 +53,8 @@
 ---
 #### &nbsp;&nbsp; 2. <code>[***Search Stats***]</code>  
 > Here is where the stats are shown on how the searching is going. 4 stats are show here to give the user more information of what is happening. Unlike the Pandacrazy stats there are no other stats displayed when clicking on the stats text.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIStats.jpg' width='320'></p>
+
   * <code>[***Elapsed***]</code> - This shows the amount of time elapsed the last time it went to check the MTURK search page in milliseconds. 1000 milliseconds is equal to 1 second. By default this is set at 950 milliseconds. You can change this value in the options if you are getting too many search PRE's. Search triggers share the PRE's with other scripts that use the MTURK search page like Hit Finder, Hit Scraper, or Hit Forker so the timer value may have to be higher if you are using other scripts.
   * <code>[***Fetched***]</code> - This is the amount of times the extension has checked the MTURK search page for any triggered HITs.
   * <code>[***Search PRE's***]</code> - Any search PRE's that the extension receives from MTURK will be added here. You may get a lot if you are using other scripts that use the MTURK search page. It is your responsibility to make sure you don't get a lot of PRE's because MTURK would not be pleased if your search timer is too low. Can always change the search timer in the options to make sure you are not bombarding the MTURK servers.
@@ -65,14 +67,20 @@
 
 ---
 ##### &nbsp;&nbsp; 1. <code>[***Trigger Tabs***]</code>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIRID.jpg' width='550'></p>
+
 * There are 3 tabs for each type of trigger that can be created. The first is for requester ID's, the second is for group ID's and the third is for custom triggers. The number shown in the tab on the right side is the number of enabled triggers and the number of triggers in total of that type. You may not add, delete or rename any of these tabs. You may not move any card around in different positions or different tabs. 
 
 ---
 ##### &nbsp;&nbsp; 2. <code>[***Requester ID Triggers***]</code>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIGID.jpg' width='550'></p>
+
 * These triggers are also called RID triggers. They will trigger on any HIT from the requester ID it is looking for. This is very similar to the original search job but it will be using the MTURK search page instead of the requester page. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.
 
 ---
 ##### &nbsp;&nbsp; 3. <code>[***Group ID Triggers***]</code>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUICustom.jpg' width='550'></p>
+
 * These triggers are also called GID triggers. They will trigger on any HIT that has the group ID it is looking for. This is useful for taking the place of a panda job which may not be needed. When a HIT is found it will create a panda job on the PandaCrazy page and start collecting. If there is already a job created then it will just start collecting it automatically.  
 
 ---
