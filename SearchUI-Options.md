@@ -51,7 +51,7 @@
 <br/><br/><br/><br/><br/><br/>
 
 ### [<code>Search Trigger Options</code>]
-> When you click on the details button on a search trigger it will show some options. Some of the options on the bottom part are used when a panda job is created.
+> When you click on the details button on a search trigger it will show some options. There are two tabs shown. Trigger options deals with how the trigger will operate and the Panda Job Options deals with the panda jobs that the trigger creates. When a panda job is used it will use those options for each new panda job.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITrigOptions.jpg' width='600'></p>
 
   * <code>[***Group or Requester ID***]</code> - This will not show up on custom search triggers because they don't use ID's for searching. You will see the group or requester ID here for this trigger for reference.
@@ -64,6 +64,8 @@
   * <code>[***Excluded Group ID's***]</code> - This will show the group ID's that will be skipped for this trigger only. Other triggers may accept HITs with this group ID so be sure that is what you want. You can us global blocked ID's in the options menu at the top to block ID's for all triggers. Clicking on the <code>***Add Group ID***</code> button will bring up a dialog modal where you can add or remove ID's to the select input box. Clicking on the <code>***Add Group ID***</code> button will bring up a dialog modal with a text input field. Just enter your ID there and click <code>***Add Group ID***</code> button. To remove an ID just select it in the select input box and then click on the <code>***Remove Selected***</code> button.
   * <code>[***Automatic Collect Hits***]</code> - This option will only be shown for custom search triggers. It is used to allow this trigger to automatically start collecting any HITs it finds with a limit. Read more about automation in the advanced topics section.
   * <code>[***Auto Collect HITs Limit***]</code> - This option will only be shown for custom search triggers. This is the number of HITs allowed to be automatically collected when this trigger finds some HITs as long as the Automatic Collect HIts option above is true. Read more about automation in the advanced topics section.
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUITrigOptions2.jpg' width='600'></p>
+
   * <code>[***Limit # of Group ID in Queue***]</code> - This option gets used for any panda jobs created by this trigger. For example if a requester drops a dozens of HITs at once but only allows a user to submit 2 or 3 from each HIT then this limits the amount of HITs accepted for each HIT.
   * <code>[***Limit # of Total Hits in Queue***]</code> - This option gets used for any panda jobs created by this trigger. This would be good if you want to make sure your queue has space for other HITs that may drop.
   * <code>[***Accept Only Once***]</code> - This option gets used for any panda jobs created by this trigger. This is usually used for surveys but can be used for anything you want one HIT accepted.
