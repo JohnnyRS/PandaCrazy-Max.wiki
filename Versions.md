@@ -7,6 +7,7 @@
 - Problems with loading rules for searches have been fixed.
 - Some small errors in coding has been fixed.
 - Small fix to delay going to next hit after submit or return.
+- Added version number and version history link to help page.
 
 <br><br>
 ## Older Versions:
