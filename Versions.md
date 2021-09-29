@@ -1,16 +1,57 @@
 # Version History
 
 ## Newest Version:
-##### Version 0.9.31
-- Bug fixed for search Triggers collecting only once.
-- Panda page search jobs will find older HITs first when enabled.
-- Queue Alert mute checkbox added back to log panel on bottom.
-- Fixed a problem with wrong total earnings when using multiple tabs.
+##### Version 0.9.36 (Submitted to Chrome Store)
+- Fixed a bug when changing the search alarms on the search page.
+- Fixed a bug due to not checking for a regular panda job before displaying a search job warning.
+- Fixed a rare bug when stopping a job but data is not in memory.
 
 <br><br>
 
 ## Older Versions:
 <sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+
+##### Version 0.9.35
+- Fixed a bug where search jobs was not returning back to disabled.
+- Makes sure it disables the correct search trigger or search job.
+- Will only show the requester search button on RID search jobs now.
+- Will now be able to change the search min reward from panda page general options as well as on the search page general options.
+- Fixed a bug when changing search options turned searching off.
+- Fixed a database syntax error found by mm2048.
+- Fixed a few errors due to not error checking for nulls.
+
+##### Version 0.9.34
+- After a requester search it will check the search button status just in case user turned off searching after enabling a trigger.
+
+##### Version 0.9.33
+- Fixed an error warning when database couldn't find data to delete.
+- Allows a user to change the min reward for search triggers.
+- Should be able to change trigger min rewards to $0.00.
+- Will display the approval percentage from MTURK in the Custom Triggered HITs tab.
+- Added advanced search jobs to the general options to allow requester search jobs instead of using the regular MTURK search page.
+- When advanced search jobs is on, a new button is added to the search jobs with a R letter so a user can toggle the search job to use requester search page.
+- Enabling a search trigger when searching is on will do a requester search first so it can find old HITs and then go back to only looking for newer HITs.
+- Fixed some bugs with the ham duration of a panda created from search triggers.
+- Fixed a bug when using fetches or seconds for panda's created from search triggers.
+- Fixed a bug for search jobs if there is a duplicated enabled search trigger. The search triggers will take control of an equal search job.
+- Added warning when changing min reward of searches so a user knows the search general option for minreward needs to be changed too.
+- Fixed a problem when creating a panda but not temporary blocking that GID so not to waste processing power.
+- Starting and stopping search should be more reliable when using search jobs on panda page too.
+- Changed the Captcha detection code so it may work better now. It should pause and bring up a modal with instructions.
+- Added stats support for future addition so users can export their stats. (Not working yes for users.)
+
+##### Version 0.9.32
+- Search triggers exclude and include words uppercase bug fixed.
+- Search triggers accepting only one HIT should be more accurate.
+- HITs found from search triggers will be searched as fast as possible.
+- Added another error checker for Queue ham mode.
+- Fixed a UI error where Mute Alarm was shown in wrong tabs.
+
+##### Version 0.9.31 (Submitted to Chrome Store)
+- Bug fixed for search Triggers collecting only once.
+- Panda page search jobs will find older HITs first when enabled.
+- Queue Alert mute checkbox added back to log panel on bottom.
+- Fixed a problem with wrong total earnings when using multiple tabs.
 
 ##### Version 0.9.30 (Submitted to Chrome Store)
 <sup><sub>(This may not be your current version depending on when chrome updates the extension for you.)</sub></sup>
@@ -34,5 +75,5 @@
 - Starts collecting job if ham button is put in to delayed mode.
 - Now should detect return button if using new mts versions.
 - Will display panda buttons on assigned hits with new mts version.
-- Panda buttons fix for changing options on mturk pages.
+- Panda buttons fix for changing options on MTURK pages.
 

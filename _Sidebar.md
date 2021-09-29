@@ -1,6 +1,7 @@
 # PandaCrazy Max Overview
 * [Home](home#panda-crazy-max-home)
 * [Version Updates](Versions)
+* [Version 0.9.36 Additions](Additions)
 * [About PandaCrazy Max](home#welcome-to-the-pandacrazy-max-wiki)
 * [Differences from Original](home#major-differences-between-previous-userscript)
 * [Quick Start](home#quick-start)
