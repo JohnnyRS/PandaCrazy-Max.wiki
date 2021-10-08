@@ -1,15 +1,24 @@
 # Version History
 
 ## Newest Version:
-##### Version 0.9.36 (Submitted to Chrome Store)
-- Fixed a bug when changing the search alarms on the search page.
-- Fixed a bug due to not checking for a regular panda job before displaying a search job warning.
-- Fixed a rare bug when stopping a job but data is not in memory.
+
+##### Version 0.9.37 (Submitted to Chrome Store)
+- Fixed a bug when detecting a captcha and changed some code.
+- Fixed some confusion with temporary duration and fetches.
+- Can now change temporary duration and fetches in search options.
+- Triggers with temporary duration and fetches at 0 will default to 12 seconds temporary duration.
+- Fixed a bug when a panda was collected from a custom search trigger.
+- Fixed a bug when sorting rewards from a list of HITs found.
 
 <br><br>
 
 ## Older Versions:
 <sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+
+##### Version 0.9.36 (Submitted to Chrome Store)
+- Fixed a bug when changing the search alarms on the search page.
+- Fixed a bug due to not checking for a regular panda job before displaying a search job warning.
+- Fixed a rare bug when stopping a job but data is not in memory.
 
 ##### Version 0.9.35
 - Fixed a bug where search jobs was not returning back to disabled.
