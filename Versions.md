@@ -2,6 +2,19 @@
 
 ## Newest Version:
 
+##### Version 0.9.38 (Submitted to Chrome Store)
+- Search triggers now has the duration and fetches zeroed out once.
+- Added new database of search results saving for future stats use.
+- Changed duration in search triggers where it should be in minutes.
+- When adding a trigger the temporary duration and fetches are shown.
+- Fixed a few limits when user edits options.
+- Removed a panda stop when there is only one available HIT.
+
+<br><br>
+
+## Older Versions:
+<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+
 ##### Version 0.9.37 (Submitted to Chrome Store)
 - Fixed a bug when detecting a captcha and changed some code.
 - Fixed some confusion with temporary duration and fetches.
@@ -9,11 +22,6 @@
 - Triggers with temporary duration and fetches at 0 will default to 12 seconds temporary duration.
 - Fixed a bug when a panda was collected from a custom search trigger.
 - Fixed a bug when sorting rewards from a list of HITs found.
-
-<br><br>
-
-## Older Versions:
-<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
 
 ##### Version 0.9.36 (Submitted to Chrome Store)
 - Fixed a bug when changing the search alarms on the search page.
