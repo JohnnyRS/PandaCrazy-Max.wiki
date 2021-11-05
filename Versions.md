@@ -2,6 +2,36 @@
 
 ## Newest Version:
 
+##### Version 0.9.41 (Submitted to Chrome Store)
+- Fixed a major bug where parsing search results was slowing the system.
+- Fixed a bug when setting search stats.
+- When deleting hits the yes button will be disabled until all deleted.
+- Max temporary search duration and fetches changed to 6 hours.
+- Redone detection if panda crazy is running already.
+
+<br><br>
+
+## Older Versions:
+<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+
+##### Version 0.9.40
+- Fixed a volume bug where it wasn't assigning the user volume at start
+- Fixed an error when closing alarm options before done playing alarms.
+- Can now show elapsed time of fetch on search page by clicking on the elapsed text stat.
+- Can now show elapsed time of panda fetch on panda page by clicking on the elapsed text stat.
+- Moved the alarms from the background to the foreground.
+- Alarms from search page sends broadcast messages to prepare for MV3.
+- Added search option to force JSON or HTML return from MTURK.
+- If MTURK or connection is slow it will try one more fetch and then skip fetches until it receives a response back from MTURK.
+- History database should be updated correctly now.
+- Search results are now being saved in the database for future stats.
+- Detects new version on chrome store better.
+
+##### Version 0.9.39 (Submitted to Chrome Store)
+- Moved some Class files to new folders for better organization.
+- Changed alarms global variable to theAlarms to be more unique.
+- Fixed a bug when editing search job options with wrong limits.
+
 ##### Version 0.9.38 (Submitted to Chrome Store)
 - Search triggers now has the duration and fetches zeroed out once.
 - Added new database of search results saving for future stats use.
@@ -9,11 +39,6 @@
 - When adding a trigger the temporary duration and fetches are shown.
 - Fixed a few limits when user edits options.
 - Removed a panda stop when there is only one available HIT.
-
-<br><br>
-
-## Older Versions:
-<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
 
 ##### Version 0.9.37 (Submitted to Chrome Store)
 - Fixed a bug when detecting a captcha and changed some code.
