@@ -2,17 +2,32 @@
 
 ## Newest Version:
 
+##### Version 0.9.43 (Submitted to Chrome Store)
+- Triggered HITs panda buttons fixed in found HITs modal.
+- Fixed the status button in search triggers list.
+- More updates for MV3 preparation.
+
+<br><br>
+
+## Older Versions:
+<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+
+##### Version 0.9.42
+- Using HITs updated time instead of creation time for faster process.
+- Makes sure job from queue timer is enabled to fix stuck jobs.
+- Fixed a bug when creating a search job using the wrong duration.
+- Fixed a bug when deleting a search job but not waiting for disabling.
+- Fixes any durations under a minute which should not be accepted.
+- Removed saving search results in history database for testing.
+- Bug fixed where a search trigger can not be deleted.
+- Search page using BroadcastChannel for future MV3 use.
+
 ##### Version 0.9.41 (Submitted to Chrome Store)
 - Fixed a major bug where parsing search results was slowing the system.
 - Fixed a bug when setting search stats.
 - When deleting hits the yes button will be disabled until all deleted.
 - Max temporary search duration and fetches changed to 6 hours.
 - Redone detection if panda crazy is running already.
-
-<br><br>
-
-## Older Versions:
-<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
 
 ##### Version 0.9.40
 - Fixed a volume bug where it wasn't assigning the user volume at start
