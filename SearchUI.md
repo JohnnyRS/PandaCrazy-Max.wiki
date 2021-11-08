@@ -52,10 +52,13 @@
 <br/><br/><br/><br/><br/><br/><br/>
 ---
 #### &nbsp;&nbsp; 2. <code>[***Search Stats***]</code>  
-> Here is where the stats are shown on how the searching is going. 4 stats are show here to give the user more information of what is happening. Unlike the Pandacrazy stats there are no other stats displayed when clicking on the stats text.
+> Here is where the stats are shown on how the searching is going. 4 stats are show here to give the user more information of what is happening. Unlike the PandaUI stats most stats do not have other stats to be shown when clicking on the stats text.
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-SearchUIStats.jpg' width='320'></p>
 
   * <code>[***Elapsed***]</code> - This shows the amount of time elapsed the last time it went to check the MTURK search page in milliseconds. 1000 milliseconds is equal to 1 second. By default this is set at 950 milliseconds. You can change this value in the options if you are getting too many search PRE's. Search triggers share the PRE's with other scripts that use the MTURK search page like Hit Finder, Hit Scraper, or Hit Forker so the timer value may have to be higher if you are using other scripts.
+    >Clicking on the Elapsed stat text will show the Fetch Elapsed stat:
+
+    * <code>[***Fetch Elapsed:***]</code> - This will display how many milliseconds it took from sending MTURK a search request and receiving a response.
   * <code>[***Fetched***]</code> - This is the amount of times the extension has checked the MTURK search page for any triggered HITs.
   * <code>[***Search PRE's***]</code> - Any search PRE's that the extension receives from MTURK will be added here. You may get a lot if you are using other scripts that use the MTURK search page. It is your responsibility to make sure you don't get a lot of PRE's because MTURK would not be pleased if your search timer is too low. Can always change the search timer in the options to make sure you are not bombarding the MTURK servers.
   * <code>[***HITs Available***]</code> - This will show the amount of HITs available on the MTURK search page last time it checked. This can be useful to see what days are busier than others.

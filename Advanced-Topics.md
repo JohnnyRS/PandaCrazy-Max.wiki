@@ -15,6 +15,17 @@
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ---
+### [<code>Slowness Detection</code>]
+> A slowness detection has been built into this extension so it will stop bombarding MTURK website all at once. Once a slowness is detected every request is skipped until MTURK sends a response to a previous request. The slowness can be caused by your internet connection being slow or MTURK being down. If your internet connection is a bit you might want to raise the timers a bit if the script is constantly getting slow responses. You may check how many milliseconds it takes for a response to arrive from MTURK by clicking on the Elapsed stat text on Panda Page or Fetch Elapsed stat text on the search page. This is what will happen if a slowness is detected:
+  > First request is sent to MTURK but a response hasn't been received yet. (slowness detected)
+  > Second request is sent even after no response from first request so it gives MTURK one more chance to respond.
+  > Third request gets skipped UNTIL the first request gets a response back. (Now any new requests are skipped)
+  > MTURK sends a response back so now the extension can send any NEW requests.
+
+> This should keep the extension time to parse through all the responses from MTURK if your connection is slow and stop bombarding MTURK with requests when the site is slow or down.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
 ### [<code>Custom Themes</code>]
 > This extension allows users to add their own custom themes using CSS. Obviously you should know how to use CSS before even trying to change themes yourself. I also made it so other users could make a theme file and share it with others. The extension allows many changes to how it is displayed and what text is shown on buttons, stats or other important places. I hope this gives the user more freedom to change the way the extension looks to help them work better.  
 

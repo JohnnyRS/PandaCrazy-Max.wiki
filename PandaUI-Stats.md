@@ -15,6 +15,7 @@
    * <code>[***Ham Timer set at***]</code> - This will display the current HAM timer that the extension is using set up in the timer options. 
    * <code>[***Search Timer set at***]</code> - This will display the current SEARCH timer that the extension is using set up in the timer options. 
    * <code>[***Queue Timer set at***]</code> - This will display the current QUEUE timer that the extension is using set up in the timer options.  
+   * <code>[***Fetched Elapsed***]</code> - This will display how many milliseconds it took from sending MTURK a panda request and receiving a response.  
 
 <br/><br/><br/><br/><br/><br/>
 
