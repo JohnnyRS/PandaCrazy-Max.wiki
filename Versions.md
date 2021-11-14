@@ -2,15 +2,33 @@
 
 ## Newest Version:
 
-##### Version 0.9.43 (Submitted to Chrome Store)
-- Triggered HITs panda buttons fixed in found HITs modal.
-- Fixed the status button in search triggers list.
-- More updates for MV3 preparation.
+##### Version 0.9.45 (Submitted to Chrome Store)
+- Turning off search job didn't turn off searching correctly.
+- Requester search jobs should update fetch more accurately.
 
 <br><br>
 
 ## Older Versions:
 <sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+
+##### Version 0.9.44
+- Fixed adding search triggers from external pages with enabled on.
+- Fixed a bug to make search PRE and total PRE stat on panda page work.
+- Options with no money value will show _.__ instead of null.
+- Parsing search results should be faster now.
+- Fixed a problem for a requester search job not finding all HITs.
+- Search page will not start when panda page is not running.
+- Search page will stop if panda page closed and restart when it starts.
+- Search triggers has the temporary options in the trigger option tab.
+- Removed temporary options from the panda tab to the trigger tab.
+- Added an option to hold the ham duration for panda jobs from triggers.
+- Fixed a bug when deleting triggers and the tabs don't get updated.
+- Added a duplicate detection for timers now.
+
+##### Version 0.9.43 (Submitted to Chrome Store)
+- Triggered HITs panda buttons fixed in found HITs modal.
+- Fixed the status button in search triggers list.
+- More updates for MV3 preparation.
 
 ##### Version 0.9.42
 - Using HITs updated time instead of creation time for faster process.
