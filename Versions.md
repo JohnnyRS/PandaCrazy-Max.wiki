@@ -2,14 +2,46 @@
 
 ## Newest Version:
 
-##### Version 0.9.45 (Submitted to Chrome Store)
-- Turning off search job didn't turn off searching correctly.
-- Requester search jobs should update fetch more accurately.
+##### Version 0.9.49
+- Added the stats page to download stats or view.
+- Fixed up the stats in the database to record more.
+- Added a cache to database stats so it won't save all at once.
 
 <br><br>
 
 ## Older Versions:
-<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup> 
+<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
+
+##### Version 0.9.48
+- Manifest version changed to 3 so it will still work in the 2023.
+- Using newer versions of Jquery and bootstrap.
+- May work in firefox with firefox manifest file.
+- Fixed a bug using the wrong search panda duration option value.
+- Search options only changes when user accepts changes.
+- Search options get loaded before search data loaded.
+- Will show a warning for disconnection or MTURK down.
+- Groupings should work better with start and end times.
+- Added an advanced menu for pandaUI to change advanced options.
+- User can now change debugging log and error levels in advanced menu.
+
+##### Version 0.9.47
+- Fixed a wrong variable that was used with RID search triggers.
+- Lowered the time allowed to send same HIT to panda page.
+
+##### Version 0.9.46
+- Fixed Triggered HITs alarm to be used now at the start.
+- Fixed a bug where temp duration couldn't be over 3600 seconds.
+- Add trigger bug fixed where temp duration and fetch not used.
+- Added please wait messages where loading from database can be slow.
+- Search jobs and triggers will show # HITs found and accepted.
+- Fixed a bug where ranges didn't get copied over to the search page.
+- When options are not in limits it will show red letters when typing.
+- Min and Max values show as money if dealing with money now.
+- More options will have minimum and maximum values.
+
+##### Version 0.9.45 (Submitted to Chrome Store)
+- Turning off search job didn't turn off searching correctly.
+- Requester search jobs should update fetch more accurately.
 
 ##### Version 0.9.44
 - Fixed adding search triggers from external pages with enabled on.
