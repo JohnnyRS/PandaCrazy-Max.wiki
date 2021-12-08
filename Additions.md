@@ -1,3 +1,23 @@
+# Version 1.0.0 Additions
+> Some big changes in the background and new stats page has been added.
+
+* ### The extension is now running on the NEW MV3 chrome manifest version.
+  * Chrome has announced that all extension must be using manifest version 3 in the future. They will be phasing out the MV2 support next year and in 2023 all extension must be running on MV3. When I made this extension I used many things from MV2 that was removed in MV3 so I needed to change it as soon as possible to find any big problems. Now it is running very well under MV3 which means this extension will run for many years as is. Many javascript libraries being used have been updated to a newer version for security. Also in the future this extension may find it's way to firefox too.
+
+* ### Stats page has now been added.
+  * This page may be changing as time goes on but for now it will allow you to download the search results HITs that it has seen on MTURK. You must have the search advanced option on to have All MTURK HITs be stored for the extension to save anything. This option may slow things down but with all the saving being done in one transaction it shouldn't be a big problem. When there is data to be downloaded the page will display all the dates it has saved and show how many HITs it has recorded. For now it's limited to 7 days.
+  * The downloaded file will be in a CSV format which can be read by any database program. Because it will have all the HITs seen while the search page is running you can see trends or the most active requesters. At this time you will have to use the data on your own. The extension only records the data and lets you download it but maybe in the future I can make something to show the stats more clearly.
+
+* ### Database caching has now been added.
+  * This should make the extension faster when saving data to the database. This is implemented in the history, search and stats database. It will save all the data changes and save them all at once in one transaction at a later time, usually around every 40 seconds to 90 seconds. These times can be changed in the search advanced options if you want. These caches will be saved if you close the panda crazy page as well but may not be saved if there is a crash. This should make things faster by lowering CPU usage and disk drive usage.
+
+* ### Search jobs and triggers will show number of HITs found and accepted.
+  * On the search job card you will now see stats: Acc: for accepted HITs, Hits: for HITs found and Fetch: for number of fetches. This will help you know how productive a search job is. Search triggers will show the accepted and found HITs when showing the stats by clicking on a trigger card.
+
+* ### Debugging message levels can now be changed.
+  * There is now an advanced menu on the panda crazy page which will allow you to change the debug messages shown on the browser console. By default it is set to 0 to show only major failure messages. The different levels will show you every time it sends a request to MTURK or shows the queue timer process. This can help if something is wrong and it will be easier for me to find what might be causing the problem.
+
+<br><br><br><br><br>
 # Version 0.9.36 Additions
 
 > This version has changed some actions and added more features. I will try to explain these so it can be easier to use.

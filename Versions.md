@@ -2,15 +2,18 @@
 
 ## Newest Version:
 
-##### Version 0.9.49
-- Added the stats page to download stats or view.
-- Fixed up the stats in the database to record more.
-- Added a cache to database stats so it won't save all at once.
+##### Version 1.0.0 (Submitted to Chrome Store)
+- Upgraded to major version because of major changes and stability.
 
 <br><br>
 
 ## Older Versions:
 <sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
+
+##### Version 0.9.49
+- Added the stats page to download stats or view.
+- Fixed up the stats in the database to record more.
+- Added a cache to database stats so it won't save all at once.
 
 ##### Version 0.9.48
 - Manifest version changed to 3 so it will still work in the 2023.
