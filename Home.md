@@ -5,7 +5,7 @@
 
   * You can use these main links to read more documentation or use the sidebar links to find exactly what you need. There is also links to areas of the wiki in the footer at the bottom of the page as well.
     * ##### [[<code>About PandaCrazy Max</code>](#welcome-to-the-pandacrazy-max-wiki)] [[<code>Differences from Original</code>](#major-differences-between-previous-userscript)] [[<code>Quick Start</code>](#quick-start)] [[<code>Privacy Policy</code>](privacy-policy)]
-    * ##### [[<code>PandaUI Page</code>](PandaUI#pandacrazy-page---pandaui--)] [[<code>SearchUI Page</code>](SearchUI#searchcrazy-page---searchui--)] [[<code>External Helpers</code>](External-Helpers#external-helpers--)] [[<code>Advanced Topics</code>]]  
+    * ##### [[<code>PandaUI Page</code>](PandaUI#pandacrazy-page---pandaui--)] [[<code>SearchUI Page</code>](SearchUI#searchcrazy-page---searchui--)] [[<code>External Helpers</code>](External-Helpers#external-helpers--)] [[<code>Advanced Topics</code>]]
 
 <br/><br/><br/><br/><br/><br/>
 
@@ -21,7 +21,7 @@
 
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Screen2.jpg' width='600'></p>
 
-  * The extension does save stats and HITs history in a database on your computer for future use. You may also export all of your job and trigger data to a file so you can transfer it to another computer or have a backup for emergencies. The alarm sounds can all be changed to a mp3 sound you want if you don't like the default sounds.
+  * The extension does save stats and HITs history in a database on your computer for use on the stats page. You may also export all of your job and trigger data to a file so you can transfer it to another computer or have a backup for emergencies. The alarm sounds can all be changed to a mp3 sound you want if you don't like the default sounds.
 
 <br/><br/><br/><br/><br/><br/>
 
@@ -42,8 +42,8 @@
 * I recommend understanding how search triggers work and move all search jobs to the SearchCrazy page. I added buttons on the search job detail dialog to make moving jobs to triggers easy and fast. You can also have all search jobs created externally instantly create a search trigger instead with an option in the general options menu.
 
 <br/><br/><br/><br/><br/><br/>
-## Search Job HIT Collections  
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobsFromSearch.jpg' width='550'></p>  
+## Search Job HIT Collections
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-JobsFromSearch.jpg' width='550'></p>
 
 > The previous way of collecting HITs from a search job was done in the background. This worked fine and it would work with this new extension as well but I though of giving the user more control over which HIT gets collected over others. Search job or triggers will now create a panda job for each HIT it finds if not created before. If the panda job is already created then it will start collecting it. This allows you full control of the HITs being collected by disabling HITs you don't want collected or changing the details for each HIT. This works fine for requesters who only drop 1 or 2 HITs at a time but when there are dozens of HITs dropped at once it can add a lot of jobs at once which may be a problem. For now this is the way it works but may be changed if needed in the future.
 
@@ -53,7 +53,7 @@
 
 <br/><br/><br/><br/><br/><br/>
 
-# Quick Start.  
+# Quick Start.
 
 <p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-Start1.gif' width='600'></p>
 
@@ -69,7 +69,7 @@
 
 4. That was the quick steps to get you started to collect HITs. You may delete the HIT that was added by example by clicking on the <code>***X***</code> button on the panda job card. For more functions the extension can do please click on the documentation links on the sidebar or footer area of this page. There is a lot more this extension can do for you and you have many options that can be changed to fit your style of work.
 
-<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DeleteJob.gif' width='550'></p>  
+<p align='center'><img src='https://github.com/JohnnyRS/PandaCrazy-Max/wiki/images/PCM-DeleteJob.gif' width='550'></p>
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
