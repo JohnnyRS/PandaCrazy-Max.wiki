@@ -2,13 +2,29 @@
 
 ## Newest Version:
 
-##### Version 1.0.0 (Submitted to Chrome Store)
-- Upgraded to major version because of major changes and stability.
+##### Version 1.0.1 (Submitted to Chrome Store)
+- Saving stats now will be saved in a file with csv as the extension.
+- Fixed a bug where commas in requester name or title broke csv file.
+- Fixed a bug where newlines in titles broke csv file.
+- Can now display basic stats daily on the stats page.
+- Warns of stats loading delay and high memory usage on stats page.
+- In minimum display, panda jobs will show HIT numbers on status row.
+- When dealing with stats database it will pause timers when busy.
+- Fixed panda buttons on discordapp and slack websites.
+- Resets earning when midnight is reached.
+- Fixed it so changing forum options will work correctly now.
+- Will compare current date to MTURK date to find if it's a new day.
+- Fixed it so there is only one new day check instead of two.
+- Fixed a rare problem when a group ID from a removed once panda job is
+	still being temporary blocked for search jobs and triggers.
 
 <br><br>
 
 ## Older Versions:
 <sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
+
+##### Version 1.0.0 (Submitted to Chrome Store)
+- Upgraded to major version because of major changes and stability.
 
 ##### Version 0.9.49
 - Added the stats page to download stats or view.
