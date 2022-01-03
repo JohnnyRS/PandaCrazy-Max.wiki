@@ -2,6 +2,28 @@
 
 ## Newest Version:
 
+##### Version 1.0.3 (Submitted to Chrome and Firefox Store)
+- Now can add panda's from any page with a contextmenu. (right click)
+- Now can add a custom search with a contextmenu. (right click)
+- New option to enable or disable custom search contextmenu.
+- Fixed a bug that throttled all timers to 1000ms after moving to mv3.
+- When muting alarms the alarm will stop if currently playing.
+- On stats page the close button on the modal is now removed.
+- Makes sure user entered search values are in lowercase and trimmed.
+- When it is paused and logged off it should return back to being paused once it is logged back in.
+
+<br><br>
+
+## Older Versions:
+<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
+
+##### Version 1.0.2 (Submitted to Chrome and Firefox Store)
+- Removed close button from modal windows when not needed.
+- Asking for notification permission should work in firefox.
+- Input ranges should look better in firefox now.
+- Overwatch and hitHelper should work with PCM in firefox now.
+- Hoping extension will be added to firefox store before next year.
+
 ##### Version 1.0.1 (Submitted to Chrome Store)
 - Saving stats now will be saved in a file with csv as the extension.
 - Fixed a bug where commas in requester name or title broke csv file.
@@ -15,13 +37,7 @@
 - Fixed it so changing forum options will work correctly now.
 - Will compare current date to MTURK date to find if it's a new day.
 - Fixed it so there is only one new day check instead of two.
-- Fixed a rare problem when a group ID from a removed once panda job is
-	still being temporary blocked for search jobs and triggers.
-
-<br><br>
-
-## Older Versions:
-<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
+- Fixed a rare problem when a group ID from a removed once panda job is still being temporary blocked for search jobs and triggers.
 
 ##### Version 1.0.0 (Submitted to Chrome Store)
 - Upgraded to major version because of major changes and stability.
