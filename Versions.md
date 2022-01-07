@@ -2,6 +2,18 @@
 
 ## Newest Version:
 
+##### Version 1.0.4 (Submitted to Chrome and Firefox Store)
+- Fixed a rare bug which may cause two timeouts in one timer.
+- Fixed a database slowdown after each search page results.
+- Fixed a slowness bug when adding multiple panda jobs at once.
+- Fixed a bug if job positions got saved with an undefined value.
+- Now deletes old HITs in history at load time.
+
+<br><br>
+
+## Older Versions:
+<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
+
 ##### Version 1.0.3 (Submitted to Chrome and Firefox Store)
 - Now can add panda's from any page with a contextmenu. (right click)
 - Now can add a custom search with a contextmenu. (right click)
@@ -11,11 +23,6 @@
 - On stats page the close button on the modal is now removed.
 - Makes sure user entered search values are in lowercase and trimmed.
 - When it is paused and logged off it should return back to being paused once it is logged back in.
-
-<br><br>
-
-## Older Versions:
-<sup><sub>(Some versions may not have been updated to chrome extension.)</sub></sup>
 
 ##### Version 1.0.2 (Submitted to Chrome and Firefox Store)
 - Removed close button from modal windows when not needed.
